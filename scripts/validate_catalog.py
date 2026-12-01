@@ -98,7 +98,13 @@ def validate_catalog(catalog_path: Path, schema_path: Path) -> tuple[list[str], 
 
     verified_count = 0
     draft_count = 0
-    ukrainian_count = 0
+    ukrainian_free_count = 0
+    ukrainian_weights_count = 0
+    global_count = 0
+
+    for ref_idx, ref in enumerate(data.get("references", [])):
+        if isinstance(ref, dict) and isinstance(ref.get("url"), str):
+            check_url(ref["url"], f"references[{ref_idx}].url", errors)
 
     for idx, entry in enumerate(fonts):
         if not isinstance(entry, dict):
@@ -171,8 +177,13 @@ def validate_catalog(catalog_path: Path, schema_path: Path) -> tuple[list[str], 
         elif status == "draft":
             draft_count += 1
 
-        if entry.get("country_of_origin") == "Ukraine":
-            ukrainian_count += 1
+        og = entry.get("origin_group")
+        if og == "ukrainian_free":
+            ukrainian_free_count += 1
+        elif og == "ukrainian_free_weights":
+            ukrainian_weights_count += 1
+        elif og == "global_non_russian":
+            global_count += 1
 
         # 5. Pairing references
         pairs_with = entry.get("pairs_with", [])
@@ -189,7 +200,9 @@ def validate_catalog(catalog_path: Path, schema_path: Path) -> tuple[list[str], 
         "total": len(fonts),
         "verified": verified_count,
         "draft": draft_count,
-        "ukrainian_origin": ukrainian_count,
+        "ukrainian_free": ukrainian_free_count,
+        "ukrainian_free_weights": ukrainian_weights_count,
+        "global_non_russian": global_count,
     }
     return errors, stats
 
@@ -229,7 +242,8 @@ def main(argv: list[str] | None = None) -> int:
     print(
         f"[OK] {args.catalog} is valid "
         f"({stats['total']} fonts: {stats['verified']} verified, {stats['draft']} draft; "
-        f"{stats['ukrainian_origin']} from Ukraine)."
+        f"{stats['ukrainian_free']} UA free + {stats['ukrainian_free_weights']} UA free weights + "
+        f"{stats['global_non_russian']} global non-Russian)."
     )
     return 0
 

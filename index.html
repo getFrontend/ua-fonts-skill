@@ -3,12 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ukrainian Type — Каталог українських шрифтів для ШІ-агентів</title>
+  <title>Ukrainian Type — 147 українських і неросійських вебшрифтів для ШІ-агентів</title>
   <meta
     name="description"
-    content="Open-source Agent Skill та інтерактивний шрифтовий зразківник: українські й повнокириличні шрифти замість шаблонних Inter і Roboto, з перевіркою гліфів ґ є і ї ʼ та ліцензій."
+    content="Open-source Agent Skill та інтерактивний шрифтовий зразківник: 147 українських (62) і перевірених неросійських (85) вебшрифтів із перевіркою гліфів ґ є і ї ʼ та ліцензій."
   />
-  <!-- Load only the UI display & body editorial pair upfront (Arsenal + Fixel Display + IBM Plex Mono) -->
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/arsenal@latest/index.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/arsenal@latest/700.css" />
@@ -19,13 +18,15 @@
   <header class="masthead">
     <div class="container masthead__inner">
       <div class="masthead__brand">
-        <span class="masthead__index">ЗРАЗКІВНИК №01</span>
+        <span class="masthead__index">ЗРАЗКІВНИК · 2026–2027</span>
         <a href="#top" class="masthead__title">Ukrainian Type</a>
       </div>
       <nav class="masthead__nav" aria-label="Навігація">
-        <a href="#compare">До і після</a>
+        <a href="#overview">Огляд 147</a>
+        <a href="#picks">З чого почати</a>
         <a href="#catalog">Каталог</a>
-        <a href="#install">Встановлення</a>
+        <a href="#rules">Виключення і правила</a>
+        <a href="#sources">Джерела</a>
         <a href="https://github.com/getFrontend/ua-fonts-skill" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         <button
           type="button"
@@ -45,41 +46,41 @@
     <section class="hero" id="compare">
       <div class="container hero__grid">
         <div class="hero__intro">
-          <p class="eyebrow">OPEN-SOURCE AGENT SKILL · БЕЗ ШРИФТОВИХ ФАЙЛІВ У РЕПО</p>
+          <p class="eyebrow">OPEN-SOURCE AGENT SKILL · 62 УКРАЇНСЬКИХ · 85 НЕРОСІЙСЬКИХ</p>
           <h1 class="hero__headline">
-            ШІ-агент нарешті знає<br />
-            <em>українські шрифти</em>,<br />
-            а не лише Inter і Roboto.
+            <span class="hero__num" id="hero-num">147</span>
+            українських і&nbsp;неросійських вебшрифтів<br />
+            для <em>ваших сайтів і&nbsp;ШІ-агентів</em>.
           </h1>
           <p class="hero__lead">
-            Скіл <code>ukrainian-type</code> вчить агента підбирати характерні українські та повнокириличні
-            гарнітури — зокрема рукописні — завантажувати їх лише з канонічних джерел, перевіряти
-            ліцензію та тестувати реальні гліфи <strong>ґ, є, і, ї, ʼ</strong> через <code>check_glyphs.py</code>.
+            Скіл <code>ukrainian-type</code> вчить ШІ-агента обирати характерні українські та перевірені
+            неросійські гарнітури замість шаблонних кирилізацій (ParaType, Cyreal), завантажувати їх
+            лише з&nbsp;канонічних джерел і&nbsp;перевіряти реальні гліфи <strong>ґ, є, і, ї, ʼ</strong> через <code>check_glyphs.py</code>.
           </p>
 
           <div class="hero__actions">
-            <a href="#catalog" class="btn btn--primary">Відкрити каталог (<span id="hero-total">…</span>)</a>
+            <a href="#catalog" class="btn btn--primary">Відкрити каталог (<span id="hero-total">147</span>)</a>
             <button type="button" class="btn btn--secondary" id="copy-install-btn">
-              Скопіювати команду встановлення
+              npx skills add getFrontend/ua-fonts-skill
             </button>
           </div>
 
           <dl class="hero__stats" id="hero-stats">
             <div>
-              <dt>Гарнітур у каталозі</dt>
+              <dt>Усього в каталозі</dt>
               <dd id="stat-total">—</dd>
             </div>
             <div>
-              <dt>Українських дизайнерів</dt>
+              <dt>Українських (повні + ваги)</dt>
               <dd id="stat-ua">—</dd>
             </div>
             <div>
-              <dt>Перевірено скриптом</dt>
+              <dt>Перевірено бінарно</dt>
               <dd id="stat-verified">—</dd>
             </div>
             <div>
-              <dt>Рукописних</dt>
-              <dd id="stat-handwriting">—</dd>
+              <dt>Без РФ-сліду</dt>
+              <dd>100%</dd>
             </div>
           </dl>
         </div>
@@ -88,10 +89,10 @@
           <div class="comparator__header">
             <span class="comparator__title">ДО І ПІСЛЯ СКІЛУ</span>
             <div class="comparator__tabs" role="tablist" aria-label="Сценарії порівняння">
-              <button type="button" class="comp-tab is-active" role="tab" aria-selected="true" data-scenario="bakery">Пекарня</button>
+              <button type="button" class="comp-tab is-active" role="tab" aria-selected="true" data-scenario="tech">Стартап</button>
+              <button type="button" class="comp-tab" role="tab" aria-selected="false" data-scenario="bakery">Пекарня</button>
               <button type="button" class="comp-tab" role="tab" aria-selected="false" data-scenario="doc">Документ</button>
               <button type="button" class="comp-tab" role="tab" aria-selected="false" data-scenario="kids">Зошит</button>
-              <button type="button" class="comp-tab" role="tab" aria-selected="false" data-scenario="tech">Стартап</button>
             </div>
           </div>
 
@@ -99,7 +100,7 @@
             <article class="comp-card comp-card--before">
               <div class="comp-card__bar">
                 <span class="stamp stamp--before">ДО · ТИПОВИЙ АГЕНТ</span>
-                <span class="comp-card__meta" id="before-meta">Arial / системний гротеск</span>
+                <span class="comp-card__meta" id="before-meta"></span>
               </div>
               <div class="comp-card__stage" id="before-stage"></div>
               <p class="comp-card__note" id="before-note"></p>
@@ -118,22 +119,84 @@
       </div>
     </section>
 
-    <!-- Sticky Type Tester & Filters -->
+    <!-- Chart + Top Picks Section (inspired by the 147 deep research report) -->
+    <section class="insights" id="overview">
+      <div class="container insights__grid">
+        <figure class="chart-panel">
+          <p class="eyebrow">СТРУКТУРА КАТАЛОГУ · КЛІКНІТЬ ПО СМУЖЦІ ДЛЯ ФІЛЬТРУ</p>
+          <h2 class="insights__title">Понад 42% каталогу складають українські шрифти</h2>
+          <div id="category-chart" class="chart-box" aria-label="Розподіл 147 перевірених вебшрифтів за категоріями"></div>
+          <figcaption class="chart-caption">
+            Актуальний зріз на грудень 2026 — 2027 роки. Дані будуються напряму з <code>data/fonts.json</code> (39 повністю безкоштовних українських + 23 українські з безкоштовними вагами + 85 перевірених неросійських світових).
+          </figcaption>
+        </figure>
+
+        <div class="picks-panel" id="picks">
+          <p class="eyebrow">ШВИДКИЙ СТАРТ · 2026–2027</p>
+          <h2 class="insights__title">З чого почати вибір</h2>
+          <div class="picks-grid">
+            <article class="pick-item">
+              <h3>Інтерфейси, SaaS та бізнес</h3>
+              <p>
+                Серед українських лідери — <a href="#catalog" data-quick-search="Fixel">Fixel</a> (MacPaw × AlfaBravo) та свіжий
+                <a href="#catalog" data-quick-search="Road UI">Road UI</a> (2024, «Агенти змін»). Для прямого CDN Google Fonts / Fontsource:
+                <a href="#catalog" data-quick-search="Commissioner">Commissioner</a>,
+                <a href="#catalog" data-quick-search="Onest">Onest</a>,
+                <a href="#catalog" data-quick-search="Geologica">Geologica</a> та
+                <a href="#catalog" data-quick-search="Geist">Geist</a>.
+              </p>
+            </article>
+            <article class="pick-item">
+              <h3>Медіа, блоги й редакційні сайти</h3>
+              <p>
+                Для українського характеру обирайте <a href="#catalog" data-quick-search="Arsenal">Arsenal</a> +
+                <a href="#catalog" data-quick-search="Arsenal SC">Arsenal SC</a> або контрастну антикву
+                <a href="#catalog" data-quick-search="Nyght Serif">Nyght Serif</a>. Серед неросійських Google Fonts найсильніші —
+                <a href="#catalog" data-quick-search="Source Serif 4">Source Serif 4</a>,
+                <a href="#catalog" data-quick-search="Bitter">Bitter</a>,
+                <a href="#catalog" data-quick-search="Spectral">Spectral</a> і польська
+                <a href="#catalog" data-quick-search="Brygada 1918">Brygada 1918</a>.
+              </p>
+            </article>
+            <article class="pick-item">
+              <h3>Код, таблиці та сміливі заголовки</h3>
+              <p>
+                Замість JetBrains Mono й Fira Code (РФ-слід) беріть
+                <a href="#catalog" data-quick-search="Geist Mono">Geist Mono</a>,
+                <a href="#catalog" data-quick-search="IBM Plex Mono">IBM Plex Mono</a> або
+                <a href="#catalog" data-quick-search="Cascadia Code">Cascadia Code</a>. Для hero-екранів —
+                <a href="#catalog" data-quick-search="Unbounded">Unbounded</a>,
+                <a href="#catalog" data-quick-search="Handjet">Handjet</a> та
+                <a href="#catalog" data-quick-search="Kyiv*Type Titling">Kyiv*Type Titling</a>.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Type Tester & Clean Single-Row Filters -->
     <section class="controls" id="catalog" aria-label="Тестер тексту та фільтри каталогу">
       <div class="container">
         <div class="tester">
-          <label for="sample-input" class="tester__label">
-            Власний український текст — миттєво оновлює всі зразки:
-          </label>
           <div class="tester__row">
             <input
               type="text"
               id="sample-input"
               class="tester__input"
               value="«Чуєш їх, доцю, га? Кумедна ж ти, прощайся без ґольфів!»"
-              placeholder="Введіть свій український текст…"
+              placeholder="Введіть власний український текст — миттєво оновлює всі зразки…"
+              aria-label="Власний український текст для зразків"
               autocomplete="off"
               spellcheck="false"
+            />
+            <input
+              type="search"
+              id="search-input"
+              class="tester__search"
+              placeholder="Пошук шрифту або автора…"
+              aria-label="Пошук за назвою, автором або призначенням"
+              autocomplete="off"
             />
             <button type="button" id="reset-sample" class="btn btn--ghost">Панграма</button>
           </div>
@@ -149,21 +212,20 @@
         <div class="filter-bar">
           <div class="category-tabs" role="tablist" aria-label="Категорії шрифтів">
             <button type="button" class="cat-tab is-active" role="tab" aria-selected="true" data-tab="all">Усі</button>
-            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="ukrainian">Українські автори</button>
+            <button type="button" class="cat-tab cat-tab--ua" role="tab" aria-selected="false" data-tab="ukrainian">Українські (62)</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="ukrainian-free">Повні UA (39)</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="ukrainian-weights">Окремі ваги UA (23)</button>
             <button type="button" class="cat-tab cat-tab--highlight" role="tab" aria-selected="false" data-tab="handwriting">Рукописні</button>
             <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="sans">Гротески</button>
             <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="serif">Антикви</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="mono">Моно</button>
             <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="display">Акцидентні</button>
-            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="mono-slab">Моно й брускові</button>
           </div>
 
           <div class="filter-bar__right">
-            <select id="mood-select" class="mood-select" aria-label="Фільтр за настроєм">
-              <option value="all">Настрій: усі</option>
-            </select>
             <label class="toggle-check">
               <input type="checkbox" id="verified-only" />
-              <span>Лише перевірені</span>
+              <span>Лише перевірені бінарно</span>
             </label>
             <span class="result-count" id="result-count" aria-live="polite">Завантаження…</span>
           </div>
@@ -179,7 +241,44 @@
       </div>
     </section>
 
-    <!-- Quick Installation Band -->
+    <!-- Exclusions & Technical Rules Band -->
+    <section class="rules-band" id="rules">
+      <div class="container">
+        <p class="eyebrow">ПРОЗОРИЙ АУДИТ ПОХОДЖЕННЯ ТА ЛІЦЕНЗІЙ</p>
+        <h2 class="rules-band__title">Чому популярних шрифтів немає у списку та як підключати правильно</h2>
+        <div class="rules-grid">
+          <div class="rules-col">
+            <h3>Відсіяно через російський слід (автор або кирилізація)</h3>
+            <p>
+              Багато відомих шрифтів Google Fonts мають західного автора латиниці, але їхню кирилицю малювали чи консультували російські студії
+              (<a href="https://suspilne.media/culture/402152-google-font-dodav-srift-vid-rosijskoi-kompanii-paratype/" target="_blank" rel="noopener noreferrer">ParaType</a>,
+              Cyreal / Alexei Vanyashin, CSTM Fonts, Denis Masharov, Jovanny Lemonad). Усі вони виключені з каталогу:
+            </p>
+            <ul class="clean-list" id="exclusions-list"></ul>
+          </div>
+          <div class="rules-col">
+            <h3>Технічні та ліцензійні правила для сайту</h3>
+            <ul class="clean-list">
+              <li><strong>Локальний WOFF2 замість платного CDN Rentafont:</strong> на <a href="https://rentafont.com.ua/font_bundle/945/bezkoshtovni-shryfty-na-rentafont" target="_blank" rel="noopener noreferrer">Rentafont</a> завантаження безкоштовних шрифтів безоплатне, але їхній вебхостинг («Замовити Web») платний. Завантажуйте файли й підключайте локально через <code>@font-face</code> у форматі WOFF2.</li>
+              <li><strong>Обережно з CC BY-ND 4.0:</strong> <em>Road UI, Road UA, Kyiv*Type, NAMU, UAF Memory, DR Refunk FREE</em> заборонено модифікувати чи жорстко сабсетити (видаляти гліфи) — використовуйте оригінальні вебфайли та вказуйте авторство.</li>
+              <li><strong>Перевіряйте Web-ліцензію для промо- та демо-накреслень:</strong> для <em>Otoiwo Grotesk</em> безкоштовні Extra Light позначені як Desktop, а <em>Epoch YP Demo</em> та <em>Vernyhora Demo</em> — демо-версії. Для <em>Zakon Text (2026)</em> перевіряйте ліцензію в архіві перед комерційним вебом (<a href="https://dou.ua/forums/topic/62997/" target="_blank" rel="noopener noreferrer">обговорення DOU</a>).</li>
+              <li><strong>Реальна перевірка <code>check_glyphs.py</code>:</strong> під час бінарного аудиту 86 пакетів Fontsource наш скрипт виявив, що 10 шрифтів Google Fonts (зокрема <em>Bellota</em>, <em>DotGothic16</em>, <em>Rampart One</em>, <em>Train One</em>, <em>Reggae One</em>, <em>Hachi Maru Pop</em>) не мають <code>Є І Ї Ґ</code> у WOFF2 — вони чесно позначені червоно-жовтим попередженням у каталозі.</li>
+              <li><strong>Аудит готового сайту:</strong> перевірити власний сайт на наявність російських шрифтів можна українським сервісом і розширенням <a href="https://shryftoriz.online/" target="_blank" rel="noopener noreferrer">Шрифторіз</a>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sources & Installation Band -->
+    <section class="sources-band" id="sources">
+      <div class="container">
+        <p class="eyebrow">ДЖЕРЕЛА ТА МЕТОДОЛОГІЯ</p>
+        <h2 class="rules-band__title">Джерела каталогу</h2>
+        <ol class="sources-list" id="sources-list"></ol>
+      </div>
+    </section>
+
     <section class="install-band" id="install">
       <div class="container install-band__grid">
         <div>
@@ -187,7 +286,7 @@
           <h2>Підключіть <code>ukrainian-type</code> за одну команду</h2>
           <p>
             Скіл відповідає відкритому стандарту <a href="https://agentskills.io/specification" target="_blank" rel="noopener noreferrer">Agent Skills</a>
-            і працює в Claude Code, Cursor, Codex, OpenCode та інших агентах.
+            і працює в Claude Code, Cursor, Codex, OpenCode та 75+ інших агентах.
           </p>
         </div>
         <div class="install-band__code">
@@ -208,8 +307,8 @@ python3 scripts/check_glyphs.py path/to/font.woff2</code></pre>
   <footer class="footer">
     <div class="container footer__inner">
       <p>
-        <strong>Ukrainian Type</strong> — відкритий каталог і Agent Skill.
-        Файли шрифтів не зберігаються в репозиторії; зразки підвантажуються ледаче з канонічних CDN (jsDelivr / Fontsource / MacPaw/Fixel).
+        <strong>Ukrainian Type</strong> — відкритий каталог із 147 гарнітур і Agent Skill.
+        Файли шрифтів не зберігаються в репозиторії; живі зразки підвантажуються ледаче з канонічних CDN (jsDelivr / Fontsource / GitHub).
       </p>
       <p class="footer__meta">
         Код: MIT · Дані каталогу: CC BY 4.0 ·

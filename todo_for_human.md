@@ -1,64 +1,45 @@
 # Human Verification Checklist (`todo_for_human.md`)
 
 > **Policy:** An AI agent MUST NEVER set `license.verified_by_human: true` on its own.
-> Every item below lists the exact checks a human maintainer should perform before flipping `verified_by_human: true`, setting `verified_date: "YYYY-MM-DD"`, or promoting a `draft` font to `status: "verified"` in [`data/fonts.json`](data/fonts.json).
+> Catalog v2.0.0 contains **147 fonts**: **80 programmatically verified** on real WOFF2 binaries (`status: "verified"`) and **67 `draft`** entries (57 Ukrainian author/Rentafont fonts awaiting local archive check + 10 Google Fonts where `check_glyphs.py` detected missing Ukrainian glyphs in Fontsource WOFF2).
 
 ---
 
-## 1. Human License Sign-Off for Programmatically Verified Fonts (14 fonts)
+## 1. Priority Binary Findings — 10 Google Fonts Missing Ukrainian Glyphs in Fontsource WOFF2
 
-These fonts already passed `scripts/check_glyphs.py` on real binaries from canonical GitHub/Fontsource repos and had their `OFL.txt` / `LICENSE.txt` read programmatically. A human still needs to sign off on `verified_by_human: true` and `verified_date`:
+During our automated WOFF2 audit of all 86 Fontsource packages, `scripts/check_glyphs.py` discovered **10 fonts from Google Fonts that lack `Є, І, Ї, Ґ` or Cyrillic in their Fontsource WOFF2 binaries**. They remain in `data/fonts.json` as `status: "draft"` with explicit warning badges so humans can decide whether to replace them, check newer upstream TTF releases, or remove them:
 
-| ID | Family | SPDX | License Source | Glyph Check Caveats |
-| --- | --- | --- | --- | --- |
-| `arsenal` | Arsenal | OFL-1.1 | https://github.com/alexeiva/Arsenal/blob/master/OFL.txt | 100% OK (33+33, `ʼ`, `́`, `₴`) |
-| `arsenal-sc` | Arsenal SC | OFL-1.1 | https://github.com/google/fonts/blob/main/ofl/arsenalsc/OFL.txt | 100% OK (33+33, `ʼ`, `́`, `₴`) |
-| `fixel` | Fixel | OFL-1.1 | https://github.com/MacPaw/Fixel/blob/main/OFL.txt | 33+33 OK, `’` & `₴` OK; missing `ʼ` (U+02BC) & `́` (U+0301) in v1.000 |
-| `playpen-sans` | Playpen Sans | OFL-1.1 | https://github.com/google/fonts/blob/main/ofl/playpensans/OFL.txt | 100% OK (33+33, `ʼ`, `́`, `₴`) |
-| `caveat` | Caveat | OFL-1.1 | https://github.com/google/fonts/blob/main/ofl/caveat/OFL.txt | 100% OK (33+33, `ʼ`, `́`, `₴`) |
-| `pacifico` | Pacifico | OFL-1.1 | https://github.com/google/fonts/blob/main/ofl/pacifico/OFL.txt | 100% OK (33+33, `ʼ`, `́`, `₴`) |
-| `amatic-sc` | Amatic SC | OFL-1.1 | https://github.com/google/fonts/blob/main/ofl/amaticsc/OFL.txt | 100% OK (33+33, `ʼ`, `́`, `₴`) |
-| `pangolin` | Pangolin | OFL-1.1 | https://github.com/google/fonts/blob/main/ofl/pangolin/OFL.txt | 100% OK (33+33, `ʼ`, `́`, `₴`) |
-| `bad-script` | Bad Script | OFL-1.1 | https://github.com/google/fonts/blob/main/ofl/badscript/OFL.txt | 100% OK (33+33, `ʼ`, `́`, `₴`) |
-| `marck-script` | Marck Script | OFL-1.1 | https://github.com/google/fonts/blob/main/ofl/marckscript/OFL.txt | 33+33 OK, `’` OK; missing `ʼ` (U+02BC), `́`, `₴` |
-| `neucha` | Neucha | OFL-1.1 | https://github.com/google/fonts/blob/main/ofl/neucha/OFL.txt | 33+33 OK, `’` OK; missing `ʼ` (U+02BC), `́`, `₴` |
-| `comforter` | Comforter | OFL-1.1 | https://github.com/google/fonts/blob/main/ofl/comforter/OFL.txt | 33+33 OK, `ʼ` & `́` OK; missing optional `₴` |
-| `ibm-plex-mono` | IBM Plex Mono | OFL-1.1 | https://github.com/IBM/plex/blob/master/LICENSE.txt | 100% OK (33+33, `ʼ`, `́`, `₴`) |
-| `bitter` | Bitter | OFL-1.1 | https://github.com/google/fonts/blob/main/ofl/bitter/OFL.txt | 100% OK (33+33, `ʼ`, `́`, `₴`) |
+| ID | Family | Missing in Fontsource WOFF2 | Action Needed |
+| --- | --- | --- | --- |
+| `ibm-plex-sans-condensed` | IBM Plex Sans Condensed | No `cyrillic` subset in Fontsource package | Check upstream `IBM/plex` GitHub release for Cyrillic Condensed WOFF2 |
+| `azeret-mono` | Azeret Mono | No `cyrillic` subset in Fontsource package | Check upstream Displaay GitHub release for Cyrillic support |
+| `pixelify-sans` | Pixelify Sans | Missing uppercase `І`, `О`, `П` | Verify full Google Fonts TTF; remove or report upstream if broken |
+| `bellota-text` | Bellota Text | Missing `Є є І і Ї ї Ґ ґ` (Russian Cyrillic only) | Consider removing from Ukrainian web catalog |
+| `bellota` | Bellota | Missing `Є є І і Ї ї Ґ ґ` (Russian Cyrillic only) | Consider removing from Ukrainian web catalog |
+| `dotgothic16` | DotGothic16 | Missing `Є є І і Ї ї Ґ ґ` | Consider removing from Ukrainian web catalog |
+| `rampart-one` | Rampart One | Missing `Є є І і Ї ї Ґ ґ` | Consider removing from Ukrainian web catalog |
+| `train-one` | Train One | Missing `Є є І і Ї ї Ґ ґ` | Consider removing from Ukrainian web catalog |
+| `reggae-one` | Reggae One | Missing `Є є І і Ї ї Ґ ґ` | Consider removing from Ukrainian web catalog |
+| `hachi-maru-pop` | Hachi Maru Pop | Missing `Є є І і Ї ї Ґ ґ` | Consider removing from Ukrainian web catalog |
 
 ---
 
-## 2. Draft Ukrainian Fonts Requiring Binary Download, Glyph Check & Legal Review (15 fonts)
+## 2. Human License Sign-Off for 80 Programmatically Verified Fonts
 
-These Ukrainian-designed fonts live on official foundry portals, government announcements, or login-gated Rentafont/MyFonts pages where automated binary download was not performed. For each font:
-1. Download the official archive from the canonical source URL.
-2. Read the bundled `LICENSE` / EULA file and confirm commercial & webfont (`@font-face` WOFF2) permissions.
-3. Run `python3 scripts/check_glyphs.py <file>` and record the `glyph_check` block in `data/fonts.json`.
-4. Promote `status` to `"verified"` once complete, and update `license.verified_by_human` / `verified_date`.
+All **80 `status: "verified"`** entries passed 33/33 uppercase + 33/33 lowercase Ukrainian letter checks on real WOFF2 binaries (`Fixel`, `Road UI`, `Road UA`, `Arsenal`, `Arsenal SC`, `Hack`, + 74 Fontsource Google Fonts).
 
-- [ ] **`nyght-serif`** — Download v0.5 from https://www.tunera.xyz/fonts/nyght-serif/ (or https://gitlab.com/mkobuzan/nyght-serif/), verify `OFL.txt`, run `check_glyphs.py`.
-- [ ] **`zakon-text`** — Replace temporary announcement URL with the permanent official Ministry of Culture of Ukraine (`mcsc.gov.ua`) page for Zakon Text; read the official beta license text in the folder (confirm commercial use vs state-only terms; keep `Zakon Decor` & `Zakon Letterpress` excluded as closed-license); run `check_glyphs.py` on `Zakon Text` OTF/TTF.
-- [ ] **`e-ukraine`** & **`e-ukraine-head`** — Reconcile the licensing discrepancy: Rentafont and Ministry portal pages state `CC-BY-4.0`, while Dmytro Rastvortsev's 2022 Medium post states free use for government and non-commercial charitable purposes. Check the LICENSE/NOTICE inside the official Ministry of Digital Transformation archive and run `check_glyphs.py`.
-- [ ] **`kyiv-type-sans`** & **`kyiv-type-serif`** — Download from https://rentafont.com/fonts/kyiv-type-sans / MyFonts ($0.00), confirm bundled Freeware EULA allows self-hosted `@font-face` commercial use, run `check_glyphs.py`.
-- [ ] **`kobzar-ks`** — Download OTF from https://rentafont.com/fonts/kobzarks, read Kyivstar's Kobzar KS EULA (verify commercial & web-embedding clauses), run `check_glyphs.py`.
-- [ ] **`bandera-text`** — Verify MyFonts license terms for the two `$0.00` weights (`Medium` & `Medium Italic`) on https://www.myfonts.com/collections/bandera-text-cyrillic-font-andrijtype (desktop vs webfont pricing may differ!), run `check_glyphs.py`.
-- [ ] **`volja`** — Download Regular & Stencil from https://rentafont.com/fonts/volja, check Marchela Mozhyna's bundled license text for commercial/web embedding, run `check_glyphs.py` (expect full Ukrainian 33+33 letters; note `ы`/`ё` are intentionally Tryzub).
-- [ ] **`namu`** — Download from https://rentafont.com/fonts/namu-pro, confirm `CC-BY-ND-4.0` archive terms (especially whether WOFF2 conversion without glyph changes is allowed under `ND`), run `check_glyphs.py`.
-- [ ] **`ermilov`** — Download free `Ermilov Bold` from https://rentafont.com/fonts/ermilov (do not confuse with paid `Ermilov Pro`), verify commercial webfont terms, run `check_glyphs.py`.
-- [ ] **`kharkiv-tone`** — Download from https://rentafont.com/fonts/kharkiv-tone, confirm commercial & webfont terms in the archive, run `check_glyphs.py`.
-- [ ] **`misto`** — Download from https://rentafont.com/fonts/misto-font, inspect the custom Freeware EULA (including the geographic restriction forbidding use in Russia), run `check_glyphs.py`.
-- [ ] **`mariupol`** — Download from https://rentafont.com/fonts/mariupol, inspect the free license terms for web embedding, run `check_glyphs.py`.
-- [ ] **`irpin-type`** — Download free Regular & Bold cuts from https://rentafont.com/fonts/irpin-type, verify commercial webfont terms (and document paid weights cleanly), run `check_glyphs.py`.
+- [ ] Review `OFL.txt` / `LICENSE` / `CC-BY-ND-4.0` terms and flip `license.verified_by_human: true` + `verified_date: "YYYY-MM-DD"`.
+- [ ] Note `U+02BC` (`ʼ`) caveats already recorded in `data/fonts.json` (`Fixel v1.000`, `Hack v3.003`, `Wix Madefor Text/Display`, `Yanone Kaffeesatz`, `Ruda`, `Advent Pro`, `Anonymous Pro`, `Gabriela`, `Kablammo` — all have `’` `U+2019` and full 33+33 Ukrainian letters, but omit `ʼ` `U+02BC`).
 
 ---
 
-## 3. Additional Ukrainian Font Candidates to Research Next
+## 3. 57 Ukrainian Draft Entries Requiring Local Download, EULA Check & `check_glyphs.py`
 
-Worth investigating from *Шрифтова Абетка української ідентичності* (`abetkaua.com`), Rentafont's free Ukrainian collection, and Luc Devroye's Ukrainian index:
+For each Ukrainian font hosted on Rentafont, Tunera, Kyiv Type Foundry, or author sites:
+1. Download the official archive locally (never commit binaries to this repo; remember Rentafont free download is free while Rentafont CDN hosting is paid).
+2. Read the bundled `LICENSE` / EULA and confirm **commercial web (`@font-face` WOFF2)** rights (pay special attention to `CC-BY-ND-4.0` no-modification rules, Desktop-only promo weights like `Otoiwo Grotesk`, Demo cuts like `Epoch YP` and `Vernyhora`, and `Zakon Text` 2026 beta terms).
+3. Run `python3 scripts/check_glyphs.py <file>` and add `glyph_check` + promote `status: "verified"` in `data/fonts.json`.
 
-- [ ] **Lutsk Type** (Inner Space / Kyrylo Tkachov — verify exact author & license on https://rentafont.com/fonts/lutsk-type)
-- [ ] **Kyiv Region Type** (Dmytro Rastvortsev, 2021 — verify free/commercial license on Rentafont)
-- [ ] **UAF Sans** & **UAF Memory** (Dmytro Rastvortsev — verify whether open for civilian/public use or restricted to Armed Forces of Ukraine!)
-- [ ] **Dnipro City** (Andrii Shevchenko & Kyrylo Tkachov — verify free municipal license)
-- [ ] **Zvin Serif**, **Mak**, **Univermag**, **Grunt Grotesk** (check official author pages & licenses — avoid non-canonical download portals)
-- [ ] **Country of origin** for the 11 international OFL-1.1 fonts currently marked `country_of_origin: null` (fill only from official foundry/author pages)
+- [ ] **Ukrainian fully free drafts (34):** `kyiv-type-sans`, `kyiv-type-serif`, `kyiv-type-titling`, `e-ukraine`, `work-sans-tsanko`, `mariupol`, `mars-type`, `nyght-serif`, `zakon-text`, `murs-memes`, `ktf-metro`, `uaf-memory`, `murs-gothic-wide-dark`, `nastup`, `brinky-mono`, `namu-pro`, `namu-old-style`, `namu-art-nouveau`, `namu-modernism`, `kyiv-region-type`, `dr-refunk-free`, `volja`, `holos`, `it-gaby-play`, `kavun`, `kharkiv-tone`, `misto`, `ermilov`, `lutsk-type`, `lugatype`, `kobzar-ks`, `koziyar`, `rutenia`, `propysy`.
+- [ ] **Ukrainian free individual weights drafts (23):** `anglecia-pro`, `cy-grotesk-std`, `cy-grotesk`, `prostir-sans`, `grunt-grotesk`, `mak`, `irpin-type`, `fiorina-title`, `fiorina-text`, `fiorina-grande`, `accia-sans`, `accia-flare`, `accia-piano`, `accia-moderato`, `accia-forte`, `otoiwo-grotesk`, `geraldton`, `mazzard-m`, `zerno`, `dr-krapka-square`, `alexer-pro`, `epoch-yp`, `vernyhora`.
+- [ ] **Charity candidate (optional note):** `Цибулька` by Anna Maslik (open license via 500 UAH donation — decide whether to add a `charity` license tier).
