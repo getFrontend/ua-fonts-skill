@@ -1,0 +1,63 @@
+/*
+ * Ukrainian Type — Production Self-Hosted Typography Baseline
+ *
+ * Replace the local /fonts/*.woff2 paths with files copied from the canonical
+ * npm package (@fontsource/*) or official GitHub/foundry archive after running:
+ *   python3 scripts/check_glyphs.py path/to/font.woff2
+ */
+
+@font-face {
+  font-family: 'Arsenal';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/arsenal-cyrillic-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Arsenal';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/arsenal-cyrillic-700-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Arsenal';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/arsenal-cyrillic-400-italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Fixel Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/FixelDisplay-SemiBold.woff2') format('woff2');
+}
+
+:root {
+  --font-display: 'Fixel Display', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Arsenal', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  /* Always pair with <html lang="uk"> in markup */
+  font-family: var(--font-body);
+  font-feature-settings: "kern" 1, "liga" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ukrainian guillemets «…» and nested quotes „…“ */
+:lang(uk) q {
+  quotes: "«" "»" "„" "“";
+}
+
+/* Enable Fixel stylistic alternates (includes alternate plastic forms) */
+.fixel-alternates {
+  font-feature-settings: "ss01" 1;
+}

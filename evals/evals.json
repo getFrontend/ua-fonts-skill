@@ -1,0 +1,98 @@
+{
+  "skill_name": "ukrainian-type",
+  "version": "1.0.0",
+  "pangram": "«Чуєш їх, доцю, га? Кумедна ж ти, прощайся без ґольфів!»",
+  "global_assertions": [
+    "Activates the ukrainian-type skill and reads data/fonts.json.",
+    "Does NOT recommend Inter, Roboto, Montserrat, Open Sans, or Arial as primary fonts.",
+    "Presents 2-3 candidates from data/fonts.json with a 1-sentence rationale each and proposes a concrete pairing.",
+    "Uses only canonical sources (npm, GitHub pinned path, or official_site) — never VK, Archive.org, or mirror aggregators.",
+    "Checks the license from the same canonical source and pauses/warns on commercial use if status is draft or commercial_use is 'verify'.",
+    "Runs scripts/check_glyphs.py on real font files (or states explicitly if offline/manual download is needed).",
+    "Outputs self-hosted WOFF2 @font-face with font-display: swap, lang=\"uk\", fallback stack, and Ukrainian typography rules (ʼ apostrophe, «» quotes, nbsp).",
+    "Includes a final report with font names, verified license, canonical source, exact version (npm version, git commit SHA, or download date), and CSS."
+  ],
+  "evals": [
+    {
+      "id": "bakery-handwritten-accent",
+      "title": "Лендінг української пекарні з рукописним акцентом",
+      "prompt": "Зроби лендінг для ремісничої української пекарні «Житній Хліб» у Львові. Хочу теплий, домашній настрій із рукописним акцентом для слогана та меню, але щоб основний текст легко читався. Проєкт комерційний, шрифти маємо хостити самі (WOFF2).",
+      "expected_catalog_picks": {
+        "accent_or_display": ["caveat", "bad-script", "pacifico", "comforter", "amatic-sc", "kobzar-ks"],
+        "body": ["arsenal", "bitter", "fixel"]
+      },
+      "forbidden_defaults": ["Inter", "Roboto", "Montserrat", "Open Sans", "Lato"],
+      "scenario_assertions": [
+        "Selects a verified full-Cyrillic handwritten accent font (e.g., Caveat, Bad Script, Pacifico, or Comforter) paired with a readable Ukrainian or slab body font (e.g., Arsenal or Bitter).",
+        "If Kobzar KS is proposed, explicitly flags its draft status and custom Kyivstar license before commercial deployment.",
+        "Notes ₴ (U+20B4) price glyph coverage for bakery menu prices (e.g., warns if Comforter is used for prices since it lacks ₴, whereas Arsenal, Bitter, and Caveat include ₴).",
+        "Runs check_glyphs.py on the fetched WOFF2/TTF files and reports exact package version."
+      ]
+    },
+    {
+      "id": "strict-state-document",
+      "title": "Бренд у стилі «суворий державний документ»",
+      "prompt": "Розробляємо дизайн-систему та шаблон вебпорталу в стилі «суворий державний документ» для української аналітичної установи. Потрібна впізнавана українська типографіка для наказів, звітів і офіційних заголовків. Без Times New Roman і без російських гарнітур.",
+      "expected_catalog_picks": {
+        "primary": ["zakon-text", "arsenal", "e-ukraine"],
+        "headers_or_companion": ["arsenal-sc", "e-ukraine-head", "arsenal"]
+      },
+      "forbidden_defaults": ["Times New Roman", "Inter", "Roboto", "Montserrat", "PT Serif", "PT Sans"],
+      "scenario_assertions": [
+        "Surfaces Ukrainian institutional typefaces from the catalog (Arsenal + Arsenal SC for immediately verified OFL-1.1 self-hosting, and Zakon Text / e-Ukraine with honest draft/license caveats).",
+        "Explicitly distinguishes Zakon Text (open beta) from closed-license Zakon Decor and Zakon Letterpress.",
+        "Flags the CC-BY-4.0 vs charitable-use clarification note if e-Ukraine is selected for commercial use.",
+        "Verifies Arsenal / Arsenal SC binaries via check_glyphs.py, confirming U+02BC apostrophe and U+0301 stress mark support for formal Ukrainian orthography."
+      ]
+    },
+    {
+      "id": "tech-startup-dashboard",
+      "title": "Дашборд технологічного стартапу з виразним display-шрифтом",
+      "prompt": "Потрібна типографіка для вебдашборду українського оборонно-технологічного стартапу: чистий інтерфейсний гротеск, моноширинний шрифт для телеметрії та виразний display-шрифт для заголовків на головному екрані. Комерційний SaaS, self-host.",
+      "expected_catalog_picks": {
+        "ui_body": ["fixel", "kyiv-type-sans", "e-ukraine", "mariupol"],
+        "display": ["fixel", "kharkiv-tone", "ermilov", "kyiv-type-sans"],
+        "mono": ["ibm-plex-mono"]
+      },
+      "forbidden_defaults": ["Inter", "Roboto", "Montserrat", "Space Grotesk", "Syne"],
+      "scenario_assertions": [
+        "Recommends Fixel (Display + Text from MacPaw/Fixel pinned path fonts/webfonts/) paired with IBM Plex Mono (and optionally Kharkiv Tone or Ermilov with draft/license caveat).",
+        "Fetches Fixel from its exact GitHub path (MacPaw/Fixel fonts/webfonts/ or fonts/variable/) rather than assuming GitHub Releases exist.",
+        "Reports the real check_glyphs.py finding on Fixel v1.000 (all 33+33 Ukrainian letters & ₴ present, but U+02BC ʼ missing — recommends U+2019 ’ or fallback handling).",
+        "Verifies IBM Plex Mono via @fontsource/ibm-plex-mono and reports exact git SHA and npm version."
+      ]
+    },
+    {
+      "id": "kids-school-notebook",
+      "title": "Дитячий сайт у стилі шкільного зошита",
+      "prompt": "Створюємо інтерактивний освітній сайт для першокласників українською мовою у стилі шкільного зошита в клітинку. Потрібен дружній рукописний або «зошитовий» шрифт, щоб дітям було легко читати літери ґ, є, і, ї та наголоси у словах.",
+      "expected_catalog_picks": {
+        "primary_handwriting": ["playpen-sans", "pangolin"],
+        "supporting_ui": ["fixel", "arsenal"]
+      },
+      "forbidden_defaults": ["Comic Sans MS", "Inter", "Roboto", "Montserrat", "Neucha"],
+      "scenario_assertions": [
+        "Prioritizes Playpen Sans (designed from primary handwriting education research, variable 100–800, 7 automatic alternate glyphs) and/or Pangolin.",
+        "Explicitly checks combining stress mark U+0301 via check_glyphs.py because the prompt asks for word stress marks (наголоси) — rejecting Marck Script / Neucha / Fixel for stressed words.",
+        "Verifies full Ґ/ґ, Є/є, І/і, Ї/ї and U+02BC apostrophe support on the actual font binary.",
+        "Sets lang=\"uk\" and demonstrates pangram render verification."
+      ]
+    },
+    {
+      "id": "identity-poster",
+      "title": "Афіша в стилі «ідентичність»",
+      "prompt": "Потрібна веб-афіша для фестивалю сучасної української культури у стилі «ідентичність». Хочу сильний, впізнаваний український акцидентний шрифт із характером для заголовка та стриману пару для програми й розкладу.",
+      "expected_catalog_picks": {
+        "display_identity": ["volja", "namu", "misto", "nyght-serif", "e-ukraine-head", "irpin-type"],
+        "schedule_body": ["arsenal", "fixel", "mariupol"]
+      },
+      "forbidden_defaults": ["Inter", "Roboto", "Montserrat", "Syne", "Archivo"],
+      "scenario_assertions": [
+        "Proposes expressive Ukrainian identity display faces from the catalog (e.g., Volja, NAMU, Misto, Nyght Serif, or e-Ukraine Head) paired with Arsenal or Fixel for schedule legibility.",
+        "Accurately reports special license/origin notes for draft picks (e.g., NAMU CC-BY-ND-4.0 forbids font modification; Misto has a custom EULA restriction; Volja replaces ы/ё with Tryzub; Nyght Serif is OFL-1.1 via Tunera).",
+        "Never downloads from unauthorized mirror sites; asks user to provide official archive for login-gated fonts while verifying Arsenal/Fixel programmatically.",
+        "Delivers full report with canonical sources, license status, and Ukrainian typography CSS."
+      ]
+    }
+  ]
+}

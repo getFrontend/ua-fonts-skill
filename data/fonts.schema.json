@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://getfrontend.github.io/ua-fonts-skill/data/fonts.schema.json",
+  "title": "Ukrainian Type Catalog Schema",
+  "description": "Curated metadata catalog of Ukrainian-designed and full-Cyrillic fonts for AI coding agents. No font binaries are stored in this repository.",
+  "type": "object",
+  "required": ["schema_version", "updated_at", "fonts"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "fonts": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/fontEntry" }
+    }
+  },
+  "$defs": {
+    "httpsUrl": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$"
+    },
+    "fontSource": {
+      "type": "object",
+      "required": ["type", "url"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["npm", "github", "google_fonts", "official_site"]
+        },
+        "url": { "$ref": "#/$defs/httpsUrl" },
+        "package": { "type": "string", "minLength": 1 },
+        "repo": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+        },
+        "path": { "type": "string", "minLength": 1 },
+        "ref": { "type": "string", "minLength": 1 },
+        "notes": { "type": "string" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "npm" } } },
+          "then": { "required": ["package"] }
+        },
+        {
+          "if": { "properties": { "type": { "const": "github" } } },
+          "then": { "required": ["repo", "path", "ref"] }
+        }
+      ]
+    },
+    "fontEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "family",
+        "source_url",
+        "designers",
+        "foundry",
+        "country_of_origin",
+        "year",
+        "category",
+        "moods",
+        "best_for",
+        "avoid_for",
+        "ukrainian_features",
+        "license",
+        "sources",
+        "fact_sources",
+        "weights",
+        "styles",
+        "fallback_stack",
+        "pairs_with",
+        "notes",
+        "status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "family": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_url": { "$ref": "#/$defs/httpsUrl" },
+        "designers": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "foundry": {
+          "type": ["string", "null"]
+        },
+        "country_of_origin": {
+          "type": ["string", "null"],
+          "description": "Factual origin of the typeface designer(s) or commissioning foundry. Informational only; not used as a default filter."
+        },
+        "year": {
+          "type": ["integer", "null"],
+          "minimum": 1900,
+          "maximum": 2100
+        },
+        "category": {
+          "type": "string",
+          "enum": ["sans", "serif", "display", "handwriting", "mono", "slab"]
+        },
+        "moods": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "best_for": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "avoid_for": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "ukrainian_features": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "license": {
+          "type": "object",
+          "required": [
+            "spdx",
+            "commercial_use",
+            "license_url",
+            "verified_by_human",
+            "verified_date"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "spdx": {
+              "type": "string",
+              "minLength": 1,
+              "description": "SPDX identifier (e.g. OFL-1.1, CC-BY-4.0, CC-BY-ND-4.0) or descriptive custom tag (e.g. Custom-Freeware, Commercial-Freemium)."
+            },
+            "commercial_use": {
+              "type": ["boolean", "string"],
+              "description": "true, false, or 'verify' when license text requires human legal review."
+            },
+            "license_url": {
+              "oneOf": [
+                { "$ref": "#/$defs/httpsUrl" },
+                { "type": "null" }
+              ]
+            },
+            "verified_by_human": {
+              "type": "boolean"
+            },
+            "verified_date": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+                },
+                { "type": "null" }
+              ]
+            },
+            "notes": { "type": "string" }
+          }
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/fontSource" }
+        },
+        "fact_sources": {
+          "type": "object",
+          "description": "Per-fact provenance URLs pointing to the official source consulted for each factual field.",
+          "required": [
+            "designers",
+            "foundry",
+            "country_of_origin",
+            "year",
+            "ukrainian_features",
+            "license"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "designers": { "$ref": "#/$defs/httpsUrl" },
+            "foundry": { "$ref": "#/$defs/httpsUrl" },
+            "country_of_origin": { "$ref": "#/$defs/httpsUrl" },
+            "year": { "$ref": "#/$defs/httpsUrl" },
+            "ukrainian_features": { "$ref": "#/$defs/httpsUrl" },
+            "license": { "$ref": "#/$defs/httpsUrl" }
+          }
+        },
+        "weights": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "integer",
+            "minimum": 100,
+            "maximum": 900
+          }
+        },
+        "styles": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "enum": ["normal", "italic"]
+          }
+        },
+        "is_variable": {
+          "type": "boolean"
+        },
+        "fallback_stack": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pairs_with": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          }
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": ["verified", "draft"]
+        },
+        "glyph_check": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "checked_date",
+            "checked_source",
+            "has_all_ukrainian_letters",
+            "has_u02bc_apostrophe",
+            "has_u2019_apostrophe",
+            "has_stress_mark_u0301",
+            "has_hryvnia_u20b4"
+          ],
+          "properties": {
+            "checked_date": {
+              "type": "string",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+            },
+            "checked_source": { "type": "string", "minLength": 1 },
+            "has_all_ukrainian_letters": { "type": "boolean" },
+            "has_u02bc_apostrophe": { "type": "boolean" },
+            "has_u2019_apostrophe": { "type": "boolean" },
+            "has_stress_mark_u0301": { "type": "boolean" },
+            "has_hryvnia_u20b4": { "type": "boolean" }
+          }
+        },
+        "preview": {
+          "type": "object",
+          "description": "Canonical CDN preview metadata for the static gallery (no bundled binaries).",
+          "additionalProperties": false,
+          "properties": {
+            "mode": {
+              "type": "string",
+              "enum": ["fontsource_cdn", "jsdelivr_github", "manual_only"]
+            },
+            "css_url": { "$ref": "#/$defs/httpsUrl" },
+            "woff2_url": { "$ref": "#/$defs/httpsUrl" },
+            "font_family_css": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    }
+  }
+}

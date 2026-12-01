@@ -1,0 +1,20 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Catalog metadata in `data/fonts.json` and `data/fonts.schema.json` is licensed
+under the Creative Commons Attribution 4.0 International License.
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Summary (not a substitute for the license):
+- Share: copy and redistribute the catalog data in any medium or format.
+- Adapt: remix, transform, and build upon the catalog data for any purpose,
+  including commercially.
+- Attribution: you must give appropriate credit to the Ukrainian Type project
+  (https://github.com/getFrontend/ua-fonts-skill), provide a link to the
+  license, and indicate if changes were made.
+
+Notice:
+This license covers ONLY the curated metadata in `data/`. Every typeface
+described in `data/fonts.json` remains subject to its own upstream license
+(such as OFL-1.1, CC-BY-4.0, CC-BY-ND-4.0, or author EULA).

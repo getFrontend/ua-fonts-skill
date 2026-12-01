@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ukrainian Type — Каталог українських шрифтів для ШІ-агентів</title>
+  <meta
+    name="description"
+    content="Open-source Agent Skill та інтерактивний шрифтовий зразківник: українські й повнокириличні шрифти замість шаблонних Inter і Roboto, з перевіркою гліфів ґ є і ї ʼ та ліцензій."
+  />
+  <!-- Load only the UI display & body editorial pair upfront (Arsenal + Fixel Display + IBM Plex Mono) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/arsenal@latest/index.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/arsenal@latest/700.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@latest/index.css" />
+  <link rel="stylesheet" href="gallery/styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead__inner">
+      <div class="masthead__brand">
+        <span class="masthead__index">ЗРАЗКІВНИК №01</span>
+        <a href="#top" class="masthead__title">Ukrainian Type</a>
+      </div>
+      <nav class="masthead__nav" aria-label="Навігація">
+        <a href="#compare">До і після</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#install">Встановлення</a>
+        <a href="https://github.com/getFrontend/ua-fonts-skill" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <button
+          type="button"
+          id="theme-toggle"
+          class="btn-icon"
+          aria-label="Перемкнути світлу або темну тему"
+          title="Перемкнути тему"
+        >
+          <span class="theme-toggle__label" id="theme-label">Темна</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Editorial Hero + Interactive Before / After -->
+    <section class="hero" id="compare">
+      <div class="container hero__grid">
+        <div class="hero__intro">
+          <p class="eyebrow">OPEN-SOURCE AGENT SKILL · БЕЗ ШРИФТОВИХ ФАЙЛІВ У РЕПО</p>
+          <h1 class="hero__headline">
+            ШІ-агент нарешті знає<br />
+            <em>українські шрифти</em>,<br />
+            а не лише Inter і Roboto.
+          </h1>
+          <p class="hero__lead">
+            Скіл <code>ukrainian-type</code> вчить агента підбирати характерні українські та повнокириличні
+            гарнітури — зокрема рукописні — завантажувати їх лише з канонічних джерел, перевіряти
+            ліцензію та тестувати реальні гліфи <strong>ґ, є, і, ї, ʼ</strong> через <code>check_glyphs.py</code>.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#catalog" class="btn btn--primary">Відкрити каталог (<span id="hero-total">…</span>)</a>
+            <button type="button" class="btn btn--secondary" id="copy-install-btn">
+              Скопіювати команду встановлення
+            </button>
+          </div>
+
+          <dl class="hero__stats" id="hero-stats">
+            <div>
+              <dt>Гарнітур у каталозі</dt>
+              <dd id="stat-total">—</dd>
+            </div>
+            <div>
+              <dt>Українських дизайнерів</dt>
+              <dd id="stat-ua">—</dd>
+            </div>
+            <div>
+              <dt>Перевірено скриптом</dt>
+              <dd id="stat-verified">—</dd>
+            </div>
+            <div>
+              <dt>Рукописних</dt>
+              <dd id="stat-handwriting">—</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="comparator" aria-label="Порівняння до і після застосування скілу">
+          <div class="comparator__header">
+            <span class="comparator__title">ДО І ПІСЛЯ СКІЛУ</span>
+            <div class="comparator__tabs" role="tablist" aria-label="Сценарії порівняння">
+              <button type="button" class="comp-tab is-active" role="tab" aria-selected="true" data-scenario="bakery">Пекарня</button>
+              <button type="button" class="comp-tab" role="tab" aria-selected="false" data-scenario="doc">Документ</button>
+              <button type="button" class="comp-tab" role="tab" aria-selected="false" data-scenario="kids">Зошит</button>
+              <button type="button" class="comp-tab" role="tab" aria-selected="false" data-scenario="tech">Стартап</button>
+            </div>
+          </div>
+
+          <div class="comparator__split">
+            <article class="comp-card comp-card--before">
+              <div class="comp-card__bar">
+                <span class="stamp stamp--before">ДО · ТИПОВИЙ АГЕНТ</span>
+                <span class="comp-card__meta" id="before-meta">Arial / системний гротеск</span>
+              </div>
+              <div class="comp-card__stage" id="before-stage"></div>
+              <p class="comp-card__note" id="before-note"></p>
+            </article>
+
+            <article class="comp-card comp-card--after">
+              <div class="comp-card__bar">
+                <span class="stamp stamp--after">ПІСЛЯ · UKRAINIAN-TYPE</span>
+                <span class="comp-card__meta" id="after-meta"></span>
+              </div>
+              <div class="comp-card__stage" id="after-stage"></div>
+              <p class="comp-card__note" id="after-note"></p>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Sticky Type Tester & Filters -->
+    <section class="controls" id="catalog" aria-label="Тестер тексту та фільтри каталогу">
+      <div class="container">
+        <div class="tester">
+          <label for="sample-input" class="tester__label">
+            Власний український текст — миттєво оновлює всі зразки:
+          </label>
+          <div class="tester__row">
+            <input
+              type="text"
+              id="sample-input"
+              class="tester__input"
+              value="«Чуєш їх, доцю, га? Кумедна ж ти, прощайся без ґольфів!»"
+              placeholder="Введіть свій український текст…"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button type="button" id="reset-sample" class="btn btn--ghost">Панграма</button>
+          </div>
+          <div class="tester__presets" aria-label="Швидкі пресети тексту">
+            <button type="button" class="preset-chip" data-text="«Чуєш їх, доцю, га? Кумедна ж ти, прощайся без ґольфів!»">Панграма</button>
+            <button type="button" class="preset-chip" data-text="Мʼята, обʼєкт, подвірʼя — 250 ₴ · Ґґ Єє Іі Її">Апостроф і ₴</button>
+            <button type="button" class="preset-chip" data-text="Житній хліб на заквасці щоранку о сьомій у Львові">Пекарня</button>
+            <button type="button" class="preset-chip" data-text="Постанова № 4764-IX «Про українську типографіку»">Офіційний документ</button>
+            <button type="button" class="preset-chip" data-text="Їжак і ґава вивчають абетку в зошиті в клітинку">Шкільний зошит</button>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="category-tabs" role="tablist" aria-label="Категорії шрифтів">
+            <button type="button" class="cat-tab is-active" role="tab" aria-selected="true" data-tab="all">Усі</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="ukrainian">Українські автори</button>
+            <button type="button" class="cat-tab cat-tab--highlight" role="tab" aria-selected="false" data-tab="handwriting">Рукописні</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="sans">Гротески</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="serif">Антикви</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="display">Акцидентні</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="mono-slab">Моно й брускові</button>
+          </div>
+
+          <div class="filter-bar__right">
+            <label class="toggle-check">
+              <input type="checkbox" id="verified-only" />
+              <span>Лише перевірені скриптом</span>
+            </label>
+            <span class="result-count" id="result-count" aria-live="polite">Завантаження…</span>
+          </div>
+        </div>
+
+        <div class="mood-bar" id="mood-bar" aria-label="Фільтр за настроєм"></div>
+      </div>
+    </section>
+
+    <!-- Font Specimen Ledger -->
+    <section class="catalog-section">
+      <div class="container">
+        <div id="catalog-error" class="notice notice--error" hidden></div>
+        <div id="specimen-list" class="specimen-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Quick Installation Band -->
+    <section class="install-band" id="install">
+      <div class="container install-band__grid">
+        <div>
+          <p class="eyebrow">ВСТАНОВЛЕННЯ СКІЛУ</p>
+          <h2>Підключіть <code>ukrainian-type</code> за одну команду</h2>
+          <p>
+            Скіл відповідає відкритому стандарту <a href="https://agentskills.io/specification" target="_blank" rel="noopener noreferrer">Agent Skills</a>
+            і працює в Claude Code, Cursor, Codex, OpenCode та інших агентах.
+          </p>
+        </div>
+        <div class="install-band__code">
+          <div class="code-box">
+            <span class="code-box__label">Через відкритий CLI (рекомендовано)</span>
+            <pre><code>npx skills add getFrontend/ua-fonts-skill</code></pre>
+          </div>
+          <div class="code-box">
+            <span class="code-box__label">Перевірка реального шрифтового файлу</span>
+            <pre><code>pip install -r requirements.txt
+python3 scripts/check_glyphs.py path/to/font.woff2</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>
+        <strong>Ukrainian Type</strong> — відкритий каталог і Agent Skill.
+        Файли шрифтів не зберігаються в репозиторії; зразки підвантажуються ледаче з канонічних CDN (jsDelivr / Fontsource / MacPaw/Fixel).
+      </p>
+      <p class="footer__meta">
+        Код: MIT · Дані каталогу: CC BY 4.0 ·
+        <a href="data/fonts.json">data/fonts.json</a> ·
+        <a href="todo_for_human.md">Чекліст перевірки</a>
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="gallery/app.js" defer></script>
+</body>
+</html>

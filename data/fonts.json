@@ -1,0 +1,1948 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-01",
+  "fonts": [
+    {
+      "id": "arsenal",
+      "family": "Arsenal",
+      "source_url": "https://github.com/alexeiva/Arsenal",
+      "designers": ["Andrij Shevchenko"],
+      "foundry": "AndrijType",
+      "country_of_origin": "Ukraine",
+      "year": 2011,
+      "category": "sans",
+      "moods": ["editorial", "formal", "civic", "refined", "warm", "literary"],
+      "best_for": [
+        "official documents",
+        "long-form Ukrainian body text",
+        "cultural institutions",
+        "editorial articles",
+        "business correspondence"
+      ],
+      "avoid_for": [
+        "ultra-dense data tables",
+        "brutalist oversized display posters"
+      ],
+      "ukrainian_features": [
+        "Winner of the 2011 Mystetskyi Arsenal Ukrainian Type Design Competition",
+        "Full Ukrainian alphabet including Ґ/ґ, Є/є, І/і, Ї/ї",
+        "Includes U+02BC modifier apostrophe (ʼ), U+0301 combining stress mark, and U+20B4 hryvnia sign (₴)",
+        "True italic with lyrical Ukrainian letterform proportions and stylistic sets ss01, ss02"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/alexeiva/Arsenal/blob/master/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL.txt verified programmatically from alexeiva/Arsenal master; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/arsenal",
+          "url": "https://fontsource.org/fonts/arsenal"
+        },
+        {
+          "type": "github",
+          "repo": "alexeiva/Arsenal",
+          "path": "fonts/ttf/Arsenal-Regular.ttf",
+          "ref": "e34db566b2f5de986eea9b36986d602015d80615",
+          "url": "https://github.com/alexeiva/Arsenal/tree/e34db566b2f5de986eea9b36986d602015d80615/fonts"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Arsenal"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/alexeiva/Arsenal/blob/master/AUTHORS.txt",
+        "foundry": "https://github.com/alexeiva/Arsenal/blob/master/README.md",
+        "country_of_origin": "https://github.com/alexeiva/Arsenal/blob/master/README.md",
+        "year": "https://github.com/alexeiva/Arsenal/blob/master/README.md",
+        "ukrainian_features": "https://github.com/alexeiva/Arsenal/blob/master/README.md",
+        "license": "https://github.com/alexeiva/Arsenal/blob/master/OFL.txt"
+      },
+      "weights": [400, 700],
+      "styles": ["normal", "italic"],
+      "is_variable": false,
+      "fallback_stack": "'Arsenal', 'Helvetica Neue', Arial, sans-serif",
+      "pairs_with": ["arsenal-sc", "nyght-serif", "caveat", "volja", "kobzar-ks"],
+      "notes": "Economical narrow semi-grotesque with noticeable contrast. Passed check_glyphs.py 100% on Arsenal-Regular.ttf v2.001 (33/33 upper, 33/33 lower, 8/8 required punctuation, 5/5 optional including stress mark and ₴).",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:alexeiva/Arsenal@e34db566b2f5de986eea9b36986d602015d80615:fonts/ttf/Arsenal-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/arsenal@latest/index.css",
+        "font_family_css": "'Arsenal', sans-serif"
+      }
+    },
+    {
+      "id": "arsenal-sc",
+      "family": "Arsenal SC",
+      "source_url": "https://fonts.google.com/specimen/Arsenal+SC",
+      "designers": ["Andrij Shevchenko"],
+      "foundry": "AndrijType",
+      "country_of_origin": "Ukraine",
+      "year": 2024,
+      "category": "display",
+      "moods": ["formal", "civic", "editorial", "ceremonial", "refined"],
+      "best_for": [
+        "document headers",
+        "section kickers and labels",
+        "institution names",
+        "certificates and titles"
+      ],
+      "avoid_for": [
+        "long paragraphs of body text"
+      ],
+      "ukrainian_features": [
+        "Small-caps sibling of Arsenal by Andrij Shevchenko",
+        "Full Ukrainian alphabet mapped to uppercase and small-caps lowercase glyphs",
+        "Includes U+02BC apostrophe (ʼ), U+0301 combining stress mark, and U+20B4 hryvnia sign (₴)"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/google/fonts/blob/main/ofl/arsenalsc/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from google/fonts and Fontsource metadata; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/arsenal-sc",
+          "url": "https://fontsource.org/fonts/arsenal-sc"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Arsenal+SC"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://fonts.google.com/specimen/Arsenal+SC",
+        "foundry": "https://fonts.google.com/specimen/Arsenal+SC",
+        "country_of_origin": "https://fonts.google.com/specimen/Arsenal+SC",
+        "year": "https://github.com/google/fonts/blob/main/ofl/arsenalsc/METADATA.pb",
+        "ukrainian_features": "https://fonts.google.com/specimen/Arsenal+SC",
+        "license": "https://github.com/google/fonts/blob/main/ofl/arsenalsc/OFL.txt"
+      },
+      "weights": [400, 700],
+      "styles": ["normal", "italic"],
+      "is_variable": false,
+      "fallback_stack": "'Arsenal SC', 'Arsenal', Arial, sans-serif",
+      "pairs_with": ["arsenal", "zakon-text", "bitter"],
+      "notes": "Small-caps companion to Arsenal. Passed check_glyphs.py 100% on ArsenalSC-Regular.ttf v2.001 (33/33 upper, 33/33 lower, 8/8 punctuation, 5/5 optional).",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/arsenalsc/ArsenalSC-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/arsenal-sc@latest/index.css",
+        "font_family_css": "'Arsenal SC', sans-serif"
+      }
+    },
+    {
+      "id": "fixel",
+      "family": "Fixel",
+      "source_url": "https://github.com/MacPaw/Fixel",
+      "designers": [
+        "Kyrylo Tkachov",
+        "Marchela Mozhyna",
+        "Serhii Makarenko",
+        "Zakhar Kryvoshyia",
+        "Mariia Vainshtein"
+      ],
+      "foundry": "MacPaw / AlfaBravo",
+      "country_of_origin": "Ukraine",
+      "year": 2023,
+      "category": "sans",
+      "moods": ["tech", "modern", "clean", "product", "friendly", "confident"],
+      "best_for": [
+        "SaaS dashboards and web apps",
+        "startup landing pages",
+        "bilingual Ukrainian/English interfaces",
+        "headings (Fixel Display) and UI body (Fixel Text)"
+      ],
+      "avoid_for": [
+        "historical or ceremonial legal documents",
+        "texts requiring combining stress marks (U+0301)"
+      ],
+      "ukrainian_features": [
+        "Includes alternate Tryzub glyph designed by Nil Khasevych (1949)",
+        "Optical Display and Text subfamilies plus variable font (wdth 87.5–100, wght 100–900)",
+        "Dynamic stylistic alternates (ss01) rooted in Ukrainian graphic culture",
+        "Includes U+20B4 hryvnia sign (₴)"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/MacPaw/Fixel/blob/main/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL.txt verified programmatically from MacPaw/Fixel main; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "github",
+          "repo": "MacPaw/Fixel",
+          "path": "fonts/webfonts",
+          "ref": "514fd02ea7d70668ed3dd09fb2674ba6f70d61ee",
+          "url": "https://github.com/MacPaw/Fixel/tree/514fd02ea7d70668ed3dd09fb2674ba6f70d61ee/fonts/webfonts",
+          "notes": "MacPaw/Fixel has no GitHub Releases; fetch WOFF2 files directly from fonts/webfonts/ or variable TTF from fonts/variable/FixelVariable.ttf."
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/MacPaw/Fixel/blob/main/AUTHORS.txt",
+        "foundry": "https://github.com/MacPaw/Fixel/blob/main/OFL.txt",
+        "country_of_origin": "https://github.com/MacPaw/Fixel/blob/main/README.md",
+        "year": "https://github.com/MacPaw/Fixel/blob/main/OFL.txt",
+        "ukrainian_features": "https://github.com/MacPaw/Fixel/blob/main/README.md",
+        "license": "https://github.com/MacPaw/Fixel/blob/main/OFL.txt"
+      },
+      "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+      "styles": ["normal"],
+      "is_variable": true,
+      "fallback_stack": "'Fixel Text', 'Fixel Display', -apple-system, BlinkMacSystemFont, sans-serif",
+      "pairs_with": ["ibm-plex-mono", "kharkiv-tone", "ermilov", "playpen-sans", "nyght-serif"],
+      "notes": "Geometric-humanist grotesque created by MacPaw with AlfaBravo. Important glyph check finding on v1.000: all 33/33 uppercase and 33/33 lowercase Ukrainian letters, guillemets, dashes, U+2019 (’), and ₴ are present, but U+02BC (ʼ) and U+0301 stress mark are absent—use U+2019 (’) or ensure fallback covers U+02BC.",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:MacPaw/Fixel@514fd02ea7d70668ed3dd09fb2674ba6f70d61ee:fonts/webfonts/FixelText-Regular.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
+      },
+      "preview": {
+        "mode": "jsdelivr_github",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/MacPaw/Fixel@514fd02ea7d70668ed3dd09fb2674ba6f70d61ee/fonts/webfonts/FixelDisplay-SemiBold.woff2",
+        "font_family_css": "'Fixel Display', sans-serif"
+      }
+    },
+    {
+      "id": "nyght-serif",
+      "family": "Nyght Serif",
+      "source_url": "https://www.tunera.xyz/fonts/nyght-serif/",
+      "designers": ["Maksym Kobuzan"],
+      "foundry": "Tunera Type Foundry",
+      "country_of_origin": "Ukraine",
+      "year": 2021,
+      "category": "serif",
+      "moods": ["editorial", "expressive", "identity", "fashion", "dramatic", "literary"],
+      "best_for": [
+        "cultural posters and exhibition sites",
+        "editorial headlines",
+        "fashion and artisan branding",
+        "literary magazines"
+      ],
+      "avoid_for": [
+        "small dense UI labels",
+        "financial spreadsheets"
+      ],
+      "ukrainian_features": [
+        "Designed in Kyiv by Maksym Kobuzan with dedicated Ukrainian Cyrillic",
+        "Sharp blade serifs and spurs with sweeping high-contrast italics",
+        "Type Directors Club (TDC 69, 2023) Typographic Excellence award winner"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://www.tunera.xyz/fonts/nyght-serif/",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Tunera Type Foundry page lists SIL Open Font License; binary glyph check pending download from Tunera or GitLab."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://www.tunera.xyz/fonts/nyght-serif/",
+          "notes": "Official Tunera Type Foundry distribution page (v0.5 includes Light through Dark with italics)."
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://www.tunera.xyz/fonts/nyght-serif/",
+        "foundry": "https://www.tunera.xyz/fonts/nyght-serif/",
+        "country_of_origin": "https://www.tunera.xyz/fonts/nyght-serif/",
+        "year": "https://github.com/google/fonts/issues/8807",
+        "ukrainian_features": "https://www.tunera.xyz/fonts/nyght-serif/",
+        "license": "https://www.tunera.xyz/fonts/nyght-serif/"
+      },
+      "weights": [300, 400, 500, 700, 900],
+      "styles": ["normal", "italic"],
+      "is_variable": false,
+      "fallback_stack": "'Nyght Serif', Georgia, 'Times New Roman', serif",
+      "pairs_with": ["fixel", "arsenal", "e-ukraine"],
+      "notes": "High-contrast contemporary serif with blade serifs and spiky spurs. Draft until binary archive from Tunera/GitLab is checked with check_glyphs.py.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'Nyght Serif', Georgia, serif"
+      }
+    },
+    {
+      "id": "zakon-text",
+      "family": "Zakon Text",
+      "source_url": "https://www.work.ua/en/news/site/4204/",
+      "designers": [
+        "Oleksii Chekal",
+        "Hennadii Zarechniuk",
+        "Dmytro Rastvortsev",
+        "Andrii Shevchenko"
+      ],
+      "foundry": "Ministry of Culture of Ukraine (project lead Taras Ishchyk)",
+      "country_of_origin": "Ukraine",
+      "year": 2026,
+      "category": "serif",
+      "moods": ["formal", "civic", "official", "authoritative", "heritage", "bookish"],
+      "best_for": [
+        "government and legal documents",
+        "official correspondence and decrees",
+        "institutional websites",
+        "book typesetting"
+      ],
+      "avoid_for": [
+        "playful children's apps",
+        "cyberpunk or neon startups"
+      ],
+      "ukrainian_features": [
+        "Ukraine's national antiqua typeface unveiled October 29, 2026 to replace Russian-origin state fonts",
+        "Rooted in the lettering heritage of Heorhii Narbut, Vasyl Krychevskyi, Yakiv Hnizdovskyi, Robert Lisovskyi, Vasyl Khomenko, and Vasyl Chebanyk",
+        "Asymmetrical serifs, diamond-shaped dots over і and ї, Narbut-inspired breve over й"
+      ],
+      "license": {
+        "spdx": "Custom-Public-Beta",
+        "commercial_use": "verify",
+        "license_url": "https://www.work.ua/en/news/site/4204/",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Only Zakon Text is open for free public use (beta testing); Zakon Decor and Zakon Letterpress carry closed restricted licenses. Human must verify the exact LICENSE text inside the official Ministry of Culture download folder."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://www.work.ua/en/news/site/4204/",
+          "notes": "Public announcement with links to the official Ministry of Culture Zakon Text folder and installation guide; replace with permanent mcsc.gov.ua canonical URL once indexed."
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://www.work.ua/en/news/site/4204/",
+        "foundry": "https://www.work.ua/en/news/site/4204/",
+        "country_of_origin": "https://www.work.ua/en/news/site/4204/",
+        "year": "https://www.work.ua/en/news/site/4204/",
+        "ukrainian_features": "https://www.work.ua/en/news/site/4204/",
+        "license": "https://www.work.ua/en/news/site/4204/"
+      },
+      "weights": [400, 700],
+      "styles": ["normal", "italic"],
+      "is_variable": false,
+      "fallback_stack": "'Zakon Text', Georgia, 'Times New Roman', serif",
+      "pairs_with": ["arsenal", "arsenal-sc", "e-ukraine"],
+      "notes": "Classic Ukrainian antiqua (Regular, Italic, Bold, Bold Italic). Currently in public beta testing (extended multilingual characters scheduled for 2027). Draft pending direct binary check and official Ministry of Culture license file verification.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'Zakon Text', Georgia, serif"
+      }
+    },
+    {
+      "id": "e-ukraine",
+      "family": "e-Ukraine",
+      "source_url": "https://thedigital.gov.ua/news/technologies/diia_design",
+      "designers": ["Dmytro Rastvortsev"],
+      "foundry": "Fedoriv Agency / Ministry of Digital Transformation of Ukraine",
+      "country_of_origin": "Ukraine",
+      "year": 2019,
+      "category": "sans",
+      "moods": ["civic", "formal", "clean", "modern", "accessible", "minimal"],
+      "best_for": [
+        "public service portals",
+        "civic tech and government UI",
+        "accessible interfaces",
+        "documentation and forms"
+      ],
+      "avoid_for": [
+        "warm artisanal or handcrafted branding",
+        "decorative poetry layouts"
+      ],
+      "ukrainian_features": [
+        "Official typeface of Ukraine's Diia digital state design system",
+        "Designed for high legibility and accessibility for users with visual impairments",
+        "Paired with e-Ukraine Head carrying early 20th-century Ukrainian graphic alternate glyphs"
+      ],
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "commercial_use": "verify",
+        "license_url": "https://rentafont.com/fonts/e-ukraine",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Rentafont and Ministry download notices state CC BY 4.0, whereas Dmytro Rastvortsev's 2022 Medium article describes free use for government and non-commercial charitable purposes. Human legal check required before commercial use."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://thedigital.gov.ua/news/technologies/diia_design",
+          "notes": "Official Diia Design System announcement by the Ministry of Digital Transformation of Ukraine."
+        },
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/e-ukraine",
+          "notes": "Official Rentafont listing for free download."
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/e-ukraine",
+        "foundry": "https://rentafont.com/fonts/e-ukraine",
+        "country_of_origin": "https://thedigital.gov.ua/news/technologies/diia_design",
+        "year": "https://thedigital.gov.ua/news/technologies/diia_design",
+        "ukrainian_features": "https://rentafont.com/fonts/e-ukraine",
+        "license": "https://rentafont.com/fonts/e-ukraine"
+      },
+      "weights": [100, 200, 300, 400, 500, 700],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'e-Ukraine', 'Helvetica Neue', Arial, sans-serif",
+      "pairs_with": ["e-ukraine-head", "zakon-text", "ibm-plex-mono", "volja"],
+      "notes": "Neo-grotesque ('Ukrainian Helvetica') powering Diia. Draft pending human resolution of CC-BY-4.0 vs charitable-use wording and check_glyphs.py run on the official OTF archive.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'e-Ukraine', sans-serif"
+      }
+    },
+    {
+      "id": "e-ukraine-head",
+      "family": "e-Ukraine Head",
+      "source_url": "https://rentafont.com/fonts/e-ukraine",
+      "designers": ["Dmytro Rastvortsev"],
+      "foundry": "Fedoriv Agency / Ministry of Digital Transformation of Ukraine",
+      "country_of_origin": "Ukraine",
+      "year": 2019,
+      "category": "display",
+      "moods": ["identity", "civic", "modern", "editorial", "confident"],
+      "best_for": [
+        "hero headlines",
+        "cultural and civic posters",
+        "institution websites",
+        "infographics"
+      ],
+      "avoid_for": [
+        "dense small-size paragraphs"
+      ],
+      "ukrainian_features": [
+        "Display sibling of e-Ukraine with alternative Ukrainian letterforms",
+        "Draws on early 20th-century Ukrainian graphic culture and Ukrainian Baroque echoes"
+      ],
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "commercial_use": "verify",
+        "license_url": "https://rentafont.com/fonts/e-ukraine",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Same licensing clarification needed as e-Ukraine (CC BY 4.0 vs non-commercial note)."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://thedigital.gov.ua/news/technologies/diia_design"
+        },
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/e-ukraine"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/e-ukraine",
+        "foundry": "https://rentafont.com/fonts/e-ukraine",
+        "country_of_origin": "https://thedigital.gov.ua/news/technologies/diia_design",
+        "year": "https://thedigital.gov.ua/news/technologies/diia_design",
+        "ukrainian_features": "https://rentafont.com/fonts/e-ukraine",
+        "license": "https://rentafont.com/fonts/e-ukraine"
+      },
+      "weights": [100, 200, 300, 400, 500, 700],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'e-Ukraine Head', 'e-Ukraine', sans-serif",
+      "pairs_with": ["e-ukraine", "arsenal", "fixel"],
+      "notes": "Display companion to e-Ukraine with distinctive Ukrainian alternate letters. Draft pending official archive glyph and license verification.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'e-Ukraine Head', sans-serif"
+      }
+    },
+    {
+      "id": "kyiv-type-sans",
+      "family": "KyivType Sans",
+      "source_url": "https://rentafont.com/fonts/kyiv-type-sans",
+      "designers": ["Dmytro Rastvortsev"],
+      "foundry": "DR Types",
+      "country_of_origin": "Ukraine",
+      "year": 2020,
+      "category": "sans",
+      "moods": ["expressive", "modern", "urban", "identity", "tech", "sharp"],
+      "best_for": [
+        "brand identities and landing pages",
+        "tech startups wanting personality",
+        "city and cultural campaigns",
+        "variable typography experiments"
+      ],
+      "avoid_for": [
+        "traditional conservative legal filings"
+      ],
+      "ukrainian_features": [
+        "Created as part of the Kyiv*Type superfamily for Kyiv's visual identity (#newkyivlogo)",
+        "Variable axes (weight and contrast/midline) with sharp, dynamic Ukrainian Cyrillic forms"
+      ],
+      "license": {
+        "spdx": "Custom-Freeware",
+        "commercial_use": true,
+        "license_url": "https://rastvortsev.medium.com/rastvortsev-to-western-partners-e7d50d3bc320",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Author's Medium post and MyFonts/Rentafont listings state free for personal and commercial use (Freeware). Human must verify the exact EULA in the official download package."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/kyiv-type-sans"
+        },
+        {
+          "type": "official_site",
+          "url": "https://www.myfonts.com/collections/kyivtype-sans-font-dmitry-rastvortsev/"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/kyiv-type-sans",
+        "foundry": "https://www.myfonts.com/collections/kyivtype-sans-font-dmitry-rastvortsev/",
+        "country_of_origin": "https://rastvortsev.medium.com/rastvortsev-to-western-partners-e7d50d3bc320",
+        "year": "https://v-fonts.com/fonts/kyivtype",
+        "ukrainian_features": "https://rentafont.com/fonts/kyiv-type-sans",
+        "license": "https://rastvortsev.medium.com/rastvortsev-to-western-partners-e7d50d3bc320"
+      },
+      "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+      "styles": ["normal"],
+      "is_variable": true,
+      "fallback_stack": "'KyivType Sans', 'Helvetica Neue', Arial, sans-serif",
+      "pairs_with": ["kyiv-type-serif", "ibm-plex-mono", "fixel"],
+      "notes": "Expressive variable sans with a sharp urban temper; part of the Kyiv*Type superfamily (Sans, Serif, Titling). Draft pending binary check_glyphs.py verification.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'KyivType Sans', sans-serif"
+      }
+    },
+    {
+      "id": "kyiv-type-serif",
+      "family": "KyivType Serif",
+      "source_url": "https://rentafont.com/fonts/kyiv-type-serif",
+      "designers": ["Dmytro Rastvortsev"],
+      "foundry": "DR Types",
+      "country_of_origin": "Ukraine",
+      "year": 2020,
+      "category": "serif",
+      "moods": ["editorial", "expressive", "identity", "sharp", "cultural"],
+      "best_for": [
+        "editorial headlines",
+        "cultural posters and event sites",
+        "modern Ukrainian brand identities"
+      ],
+      "avoid_for": [
+        "tiny 11px UI captions"
+      ],
+      "ukrainian_features": [
+        "Serif companion in the Kyiv*Type superfamily with variable weight and contrast",
+        "Distinctive pointed serifs echoing Kyiv architectural and graphic motifs"
+      ],
+      "license": {
+        "spdx": "Custom-Freeware",
+        "commercial_use": true,
+        "license_url": "https://rastvortsev.medium.com/rastvortsev-to-western-partners-e7d50d3bc320",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Listed at $0.00 on MyFonts and free on Rentafont; human should inspect the bundled EULA."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/kyiv-type-serif"
+        },
+        {
+          "type": "official_site",
+          "url": "https://www.myfonts.com/collections/kyivtype-serif-font-dmitry-rastvortsev/"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/kyiv-type-serif",
+        "foundry": "https://www.myfonts.com/collections/kyivtype-serif-font-dmitry-rastvortsev/",
+        "country_of_origin": "https://rastvortsev.medium.com/rastvortsev-to-western-partners-e7d50d3bc320",
+        "year": "https://v-fonts.com/fonts/kyivtype",
+        "ukrainian_features": "https://rentafont.com/fonts/kyiv-type-serif",
+        "license": "https://rastvortsev.medium.com/rastvortsev-to-western-partners-e7d50d3bc320"
+      },
+      "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+      "styles": ["normal"],
+      "is_variable": true,
+      "fallback_stack": "'KyivType Serif', Georgia, serif",
+      "pairs_with": ["kyiv-type-sans", "fixel", "arsenal"],
+      "notes": "Variable serif sibling of KyivType Sans. Draft pending check_glyphs.py verification on official font files.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'KyivType Serif', Georgia, serif"
+      }
+    },
+    {
+      "id": "kobzar-ks",
+      "family": "Kobzar KS",
+      "source_url": "https://rentafont.com/fonts/kobzarks",
+      "designers": [
+        "Hennadii Zarechniuk",
+        "Dmytro Rastvortsev",
+        "Lukian Turetskyi"
+      ],
+      "foundry": "Kyivstar / 2D Studio",
+      "country_of_origin": "Ukraine",
+      "year": 2014,
+      "category": "handwriting",
+      "moods": ["poetic", "heritage", "warm", "artisanal", "literary", "romantic"],
+      "best_for": [
+        "poetic quotes and heritage accents",
+        "artisanal bakeries and cultural packaging",
+        "invitations, book covers, and museum exhibitions"
+      ],
+      "avoid_for": [
+        "UI buttons and navigation menus",
+        "long paragraphs of small body copy"
+      ],
+      "ukrainian_features": [
+        "Digitized directly from Taras Shevchenko's authentic 19th-century handwriting",
+        "Rich OpenType ligatures, contextual alternates, ornaments, and elongated word-final strokes",
+        "Created for Taras Shevchenko's 200th birth anniversary"
+      ],
+      "license": {
+        "spdx": "Custom-Freeware",
+        "commercial_use": "verify",
+        "license_url": "https://rentafont.com/fonts/kobzarks",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Free to download and use under the Kyivstar Kobzar KS license agreement; human must verify commercial redistribution/web-embedding clauses in the original OTF archive."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/kobzarks",
+          "notes": "Official Rentafont free download page (OTF recommended for full OpenType ligatures)."
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/kobzarks",
+        "foundry": "https://rentafont.com/fonts/kobzarks",
+        "country_of_origin": "https://rentafont.com/fonts/kobzarks",
+        "year": "https://rentafont.com/fonts/kobzarks",
+        "ukrainian_features": "https://rentafont.com/fonts/kobzarks",
+        "license": "https://rentafont.com/fonts/kobzarks"
+      },
+      "weights": [400],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Kobzar KS', Georgia, cursive",
+      "pairs_with": ["arsenal", "zakon-text", "bitter"],
+      "notes": "Expressive historical handwritten script modeled on Taras Shevchenko's manuscripts. Best used as an accent or display quote paired with a crisp text face. Draft pending binary glyph check and license audit.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'Kobzar KS', cursive"
+      }
+    },
+    {
+      "id": "bandera-text",
+      "family": "Bandera Text",
+      "source_url": "https://www.myfonts.com/collections/bandera-text-cyrillic-font-andrijtype",
+      "designers": ["Andrij Shevchenko"],
+      "foundry": "AndrijType",
+      "country_of_origin": "Ukraine",
+      "year": 2014,
+      "category": "serif",
+      "moods": ["editorial", "confident", "heritage", "bookish", "authoritative"],
+      "best_for": [
+        "editorial long-form reading",
+        "books and journalism",
+        "authoritative Ukrainian brand systems"
+      ],
+      "avoid_for": [
+        "zero-budget commercial projects needing full 12-style family (only Medium & Medium Italic are free)"
+      ],
+      "ukrainian_features": [
+        "Designed by Andrij Shevchenko (author of Arsenal) with historical Ukrainian book-typography echoes of Robert Lisovskyi",
+        "True Cyrillic italics designed specifically for editorial rhythm"
+      ],
+      "license": {
+        "spdx": "Commercial-Freemium",
+        "commercial_use": "verify",
+        "license_url": "https://www.myfonts.com/collections/bandera-text-cyrillic-font-andrijtype",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "IMPORTANT: Bandera Text Cyrillic is a commercial family on MyFonts ($21/style), with ONLY Medium and Medium Italic listed at $0.00 USD. Do not assume the full family is free; verify MyFonts webfont license before use."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://www.myfonts.com/collections/bandera-text-cyrillic-font-andrijtype",
+          "notes": "Official MyFonts foundry page by AndrijType."
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://www.myfonts.com/collections/bandera-text-cyrillic-font-andrijtype",
+        "foundry": "https://www.myfonts.com/collections/bandera-text-cyrillic-font-andrijtype",
+        "country_of_origin": "https://luc.devroye.org/ukraine.html",
+        "year": "https://www.myfonts.com/collections/bandera-text-font-andrijtype/",
+        "ukrainian_features": "https://dtp.obzor.com.ua/en/fonts/literopad/",
+        "license": "https://www.myfonts.com/collections/bandera-text-cyrillic-font-andrijtype"
+      },
+      "weights": [500],
+      "styles": ["normal", "italic"],
+      "is_variable": false,
+      "fallback_stack": "'Bandera Text', Georgia, serif",
+      "pairs_with": ["arsenal", "fixel"],
+      "notes": "Included because Bandera is frequently requested for Ukrainian typography; only Medium & Medium Italic are offered at $0.00 on MyFonts while the rest of the 12-style family is paid. Draft pending human license & glyph check.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'Bandera Text', Georgia, serif"
+      }
+    },
+    {
+      "id": "volja",
+      "family": "Volja",
+      "source_url": "https://rentafont.com/fonts/volja",
+      "designers": ["Marchela Mozhyna"],
+      "foundry": "Marymo",
+      "country_of_origin": "Ukraine",
+      "year": 2022,
+      "category": "display",
+      "moods": ["identity", "bold", "ceremonial", "heritage", "poster", "dramatic"],
+      "best_for": [
+        "posters and event playbills",
+        "ceremonial headers and diplomas",
+        "Ukrainian identity campaigns",
+        "cover art and bold titles"
+      ],
+      "avoid_for": [
+        "body copy",
+        "small UI labels or forms"
+      ],
+      "ukrainian_features": [
+        "Based on woodcut lettering by Nil Khasevych (1905–1952), chief graphic artist of the UPA",
+        "Adopted in 2023 as the official ceremonial typeface of the Armed Forces of Ukraine",
+        "Intentionally omits Russian letters ы and ё, placing a Tryzub glyph in their positions"
+      ],
+      "license": {
+        "spdx": "Custom-Freeware",
+        "commercial_use": "verify",
+        "license_url": "https://rentafont.com/fonts/volja",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Released free by designer Marchela Mozhyna (available on Rentafont); human should verify exact commercial/webfont license terms in the official archive."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/volja",
+          "notes": "Official Rentafont page (Regular & Stencil cuts)."
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/volja",
+        "foundry": "https://rentafont.com/fonts/volja",
+        "country_of_origin": "https://dtp.obzor.com.ua/en/fonts/literopad/",
+        "year": "https://rentafont.com/fonts/volja",
+        "ukrainian_features": "https://dtp.obzor.com.ua/en/fonts/literopad/",
+        "license": "https://rentafont.com/fonts/volja"
+      },
+      "weights": [400],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Volja', Impact, 'Arial Narrow', sans-serif",
+      "pairs_with": ["arsenal", "fixel", "e-ukraine"],
+      "notes": "Sharp, woodcut-inspired display typeface with unmistakable Ukrainian graphic identity. Draft pending binary glyph check and license audit.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'Volja', sans-serif"
+      }
+    },
+    {
+      "id": "namu",
+      "family": "NAMU",
+      "source_url": "https://rentafont.com/fonts/namu-pro",
+      "designers": ["Dmytro Rastvortsev"],
+      "foundry": "Banda Agency / National Art Museum of Ukraine",
+      "country_of_origin": "Ukraine",
+      "year": 2018,
+      "category": "display",
+      "moods": ["identity", "cultural", "artistic", "avant-garde", "poster", "editorial"],
+      "best_for": [
+        "museum and cultural exhibition posters",
+        "editorial display headlines",
+        "Ukrainian identity projects",
+        "creative agency portfolios"
+      ],
+      "avoid_for": [
+        "dense multi-paragraph body text",
+        "projects needing modified/subsetted font binaries (CC BY-ND forbids derivative font edits)"
+      ],
+      "ukrainian_features": [
+        "Created for the National Art Museum of Ukraine (Red Dot 2019 Corporate Design winner)",
+        "9 historical styles (1770–1990) and 20 stylistic sets derived from Ukrainian archival lettering"
+      ],
+      "license": {
+        "spdx": "CC-BY-ND-4.0",
+        "commercial_use": true,
+        "license_url": "https://rentafont.com/fonts/namu-pro",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Rentafont specifies CC BY-ND 4.0: free for commercial and non-commercial use, no decompiling or modifying font files. Human should verify archive license."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/namu-pro",
+          "notes": "Official Rentafont page for NAMU Pro and historical subfamilies."
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/namu-pro",
+        "foundry": "https://rentafont.com/fonts/namu-pro",
+        "country_of_origin": "https://rentafont.com/fonts/namu-pro",
+        "year": "https://rentafont.com/fonts/namu-pro",
+        "ukrainian_features": "https://rentafont.com/fonts/namu-pro",
+        "license": "https://rentafont.com/fonts/namu-pro"
+      },
+      "weights": [400],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'NAMU', 'Helvetica Neue', Arial, sans-serif",
+      "pairs_with": ["arsenal", "fixel", "e-ukraine"],
+      "notes": "Experimental geometric sans with historical Ukrainian stylistic layers (NAMU 1770 through 1990). Note CC BY-ND 4.0 prohibits modifying the font binaries. Draft pending check_glyphs.py run.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'NAMU', sans-serif"
+      }
+    },
+    {
+      "id": "ermilov",
+      "family": "Ermilov",
+      "source_url": "https://rentafont.com/fonts/ermilov",
+      "designers": ["Kyrylo Tkachov"],
+      "foundry": "AlfaBravo / Banda Agency",
+      "country_of_origin": "Ukraine",
+      "year": 2018,
+      "category": "display",
+      "moods": ["bold", "modern", "tech", "identity", "constructivist", "energetic"],
+      "best_for": [
+        "bold hero headlines and campaign posters",
+        "brand logotypes",
+        "startup and event display typography"
+      ],
+      "avoid_for": [
+        "body copy or paragraphs",
+        "small UI labels"
+      ],
+      "ukrainian_features": [
+        "Created for Ukraine NOW national brand (Red Dot 2018 winner)",
+        "Dedicated to Kharkiv constructivist artist and designer Vasyl Yermilov, featuring beveled geometric corners"
+      ],
+      "license": {
+        "spdx": "Custom-Freeware",
+        "commercial_use": "verify",
+        "license_url": "https://rentafont.com/fonts/ermilov",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Ermilov Bold was released publicly for free; note that Ermilov Pro (6 styles) is a separate paid family. Human should confirm commercial webfont terms."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/ermilov",
+          "notes": "Official Rentafont page for free Ermilov Bold."
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/ermilov",
+        "foundry": "https://rentafont.com/fonts/ermilov",
+        "country_of_origin": "https://www.village.com.ua/village/culture/culture-news/274281-shrift-brendu-ukraine-now-viklali-u-vilniy-dostup",
+        "year": "https://rentafont.com/fonts/ermilov",
+        "ukrainian_features": "https://rentafont.com/fonts/ermilov",
+        "license": "https://rentafont.com/fonts/ermilov"
+      },
+      "weights": [700],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Ermilov', 'Arial Black', sans-serif",
+      "pairs_with": ["fixel", "e-ukraine", "ibm-plex-mono"],
+      "notes": "Massive constructivist bold display sans (single Bold weight in the free release). Draft pending binary check_glyphs.py verification.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'Ermilov', sans-serif"
+      }
+    },
+    {
+      "id": "kharkiv-tone",
+      "family": "Kharkiv Tone",
+      "source_url": "https://rentafont.com/fonts/kharkiv-tone",
+      "designers": ["Kateryna Drozd"],
+      "foundry": null,
+      "country_of_origin": "Ukraine",
+      "year": 2020,
+      "category": "display",
+      "moods": ["urban", "tech", "experimental", "bold", "youthful", "poster"],
+      "best_for": [
+        "tech startup display titles",
+        "music and youth event posters",
+        "urban branding and bold landing heroes"
+      ],
+      "avoid_for": [
+        "body copy",
+        "formal government or legal documents"
+      ],
+      "ukrainian_features": [
+        "Created as the visual voice of Kharkiv, blending industrial signs, graffiti, and technical lettering",
+        "Includes expressive Ukrainian alternate glyphs"
+      ],
+      "license": {
+        "spdx": "Custom-Freeware",
+        "commercial_use": "verify",
+        "license_url": "https://rentafont.com/fonts/kharkiv-tone",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Listed as free on Rentafont; human should verify exact commercial webfont license in the official archive."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/kharkiv-tone"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/kharkiv-tone",
+        "foundry": "https://rentafont.com/fonts/kharkiv-tone",
+        "country_of_origin": "https://rentafont.com/fonts/kharkiv-tone",
+        "year": "https://rentafont.com/fonts/kharkiv-tone",
+        "ukrainian_features": "https://rentafont.com/fonts/kharkiv-tone",
+        "license": "https://rentafont.com/fonts/kharkiv-tone"
+      },
+      "weights": [400],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Kharkiv Tone', 'Arial Black', sans-serif",
+      "pairs_with": ["fixel", "ibm-plex-mono", "mariupol"],
+      "notes": "Eclectic industrial display typeface inspired by Kharkiv street typography. Draft pending binary glyph and license verification.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'Kharkiv Tone', sans-serif"
+      }
+    },
+    {
+      "id": "misto",
+      "family": "Misto",
+      "source_url": "https://rentafont.com/fonts/misto-font",
+      "designers": ["Kateryna Korolevtseva"],
+      "foundry": null,
+      "country_of_origin": "Ukraine",
+      "year": 2019,
+      "category": "display",
+      "moods": ["identity", "artistic", "architectural", "expressive", "poster", "modern"],
+      "best_for": [
+        "cultural posters and festivals",
+        "architectural and city identity projects",
+        "packaging and oversized hero statements"
+      ],
+      "avoid_for": [
+        "body copy",
+        "small UI text"
+      ],
+      "ukrainian_features": [
+        "Reverse-contrast wide display typeface inspired by Slavutych, Ukraine's youngest city",
+        "Distinctive round diacritic over й inspired by Slavutych's 'МУЗЕЙ' signage"
+      ],
+      "license": {
+        "spdx": "Custom-Freeware-Restricted",
+        "commercial_use": true,
+        "license_url": "https://rentafont.com/fonts/misto-font",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Free for personal and commercial use per Rentafont, with an explicit author license restriction forbidding any use in Russia. Human must confirm exact EULA text."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/misto-font"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/misto-font",
+        "foundry": "https://rentafont.com/fonts/misto-font",
+        "country_of_origin": "https://rentafont.com/fonts/misto-font",
+        "year": "https://rentafont.com/fonts/misto-font",
+        "ukrainian_features": "https://rentafont.com/fonts/misto-font",
+        "license": "https://rentafont.com/fonts/misto-font"
+      },
+      "weights": [400],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Misto', Georgia, serif",
+      "pairs_with": ["fixel", "arsenal", "mariupol"],
+      "notes": "Memorable reverse-contrast display typeface with wide architectural proportions. Draft pending check_glyphs.py verification on official font file.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'Misto', serif"
+      }
+    },
+    {
+      "id": "mariupol",
+      "family": "Mariupol",
+      "source_url": "https://rentafont.com/fonts/mariupol",
+      "designers": ["Andrij Shevchenko", "Serhii Rodionov"],
+      "foundry": "AndrijType",
+      "country_of_origin": "Ukraine",
+      "year": 2017,
+      "category": "sans",
+      "moods": ["civic", "clean", "modern", "wayfinding", "friendly", "geometric"],
+      "best_for": [
+        "city wayfinding and civic portals",
+        "clean web UI and navigation",
+        "transport and public information systems"
+      ],
+      "avoid_for": [
+        "ornate or calligraphic designs"
+      ],
+      "ukrainian_features": [
+        "Designed as Mariupol's official civic wayfinding typeface with Ukrainian, Latin, and Greek support",
+        "Includes companion Symbols cut for signage"
+      ],
+      "license": {
+        "spdx": "Custom-Freeware",
+        "commercial_use": "verify",
+        "license_url": "https://rentafont.com/fonts/mariupol",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Listed with a free license on Rentafont; human should verify exact commercial webfont terms in the archive."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/mariupol"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/mariupol",
+        "foundry": "https://rentafont.com/fonts/mariupol",
+        "country_of_origin": "https://rentafont.com/fonts/mariupol",
+        "year": "https://rentafont.com/fonts/mariupol",
+        "ukrainian_features": "https://rentafont.com/fonts/mariupol",
+        "license": "https://rentafont.com/fonts/mariupol"
+      },
+      "weights": [400, 500, 700],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Mariupol', 'Helvetica Neue', Arial, sans-serif",
+      "pairs_with": ["kharkiv-tone", "misto", "volja", "ibm-plex-mono"],
+      "notes": "Clean Swiss-inspired civic geometric sans created for Mariupol. Draft pending binary glyph check and license audit.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'Mariupol', sans-serif"
+      }
+    },
+    {
+      "id": "irpin-type",
+      "family": "Irpin Type",
+      "source_url": "https://rentafont.com/fonts/irpin-type",
+      "designers": ["Oleksii Popovtsev"],
+      "foundry": "Aronetiv",
+      "country_of_origin": "Ukraine",
+      "year": 2022,
+      "category": "slab",
+      "moods": ["confident", "identity", "editorial", "avant-garde", "bold"],
+      "best_for": [
+        "corporate identity and presentations",
+        "confident headlines and posters",
+        "book covers and editorial decks"
+      ],
+      "avoid_for": [
+        "projects requiring font modification without author permission"
+      ],
+      "ukrainian_features": [
+        "Dedicated to the Hero City of Irpin, inspired by 20th-century Ukrainian avant-garde",
+        "Original distinctive Ukrainian graphemes for д, т, ф, ч, and у"
+      ],
+      "license": {
+        "spdx": "Commercial-Freemium",
+        "commercial_use": true,
+        "license_url": "https://rentafont.com/fonts/irpin-type",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Rentafont description states Regular and Bold are free for any purpose except reselling or modifying glyphs; remaining weights are paid (50% donated to AFU). Human should verify archive EULA."
+      },
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://rentafont.com/fonts/irpin-type"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://rentafont.com/fonts/irpin-type",
+        "foundry": "https://rentafont.com/fonts/irpin-type",
+        "country_of_origin": "https://rentafont.com/fonts/irpin-type",
+        "year": "https://rentafont.com/fonts/irpin-type",
+        "ukrainian_features": "https://rentafont.com/fonts/irpin-type",
+        "license": "https://rentafont.com/fonts/irpin-type"
+      },
+      "weights": [400, 700],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Irpin Type', Rockwell, Georgia, serif",
+      "pairs_with": ["fixel", "arsenal"],
+      "notes": "Geometric Ukrainian avant-garde slab serif with free Regular and Bold cuts. Draft pending binary glyph check.",
+      "status": "draft",
+      "preview": {
+        "mode": "manual_only",
+        "font_family_css": "'Irpin Type', Georgia, serif"
+      }
+    },
+    {
+      "id": "playpen-sans",
+      "family": "Playpen Sans",
+      "source_url": "https://fonts.google.com/specimen/Playpen+Sans",
+      "designers": [
+        "TypeTogether",
+        "Laura Meseguer",
+        "Veronika Burian",
+        "José Scaglione",
+        "Kostas Bartsokas",
+        "Vera Evstafieva",
+        "Tom Grace",
+        "Yorlmar Campos"
+      ],
+      "foundry": "TypeTogether",
+      "country_of_origin": null,
+      "year": 2023,
+      "category": "handwriting",
+      "moods": ["playful", "school", "warm", "friendly", "children", "casual"],
+      "best_for": [
+        "children's educational sites and worksheets",
+        "school notebook interfaces",
+        "friendly handmade packaging and comic bubbles"
+      ],
+      "avoid_for": [
+        "formal legal or financial documents",
+        "minimalist luxury branding"
+      ],
+      "ukrainian_features": [
+        "Designed from 2+ years of primary school handwriting research with full Cyrillic support",
+        "Built-in OpenType shuffler cycles 7 alternate forms per glyph for organic handwriting feel",
+        "Passed check_glyphs.py 100%: all 33/33 upper & lower, U+02BC (ʼ), U+0301 stress mark, and ₴"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/google/fonts/blob/main/ofl/playpensans/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from google/fonts and Fontsource; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/playpen-sans",
+          "url": "https://fontsource.org/fonts/playpen-sans"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Playpen+Sans"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/google/fonts/blob/main/ofl/playpensans/METADATA.pb",
+        "foundry": "https://fonts.google.com/specimen/Playpen+Sans",
+        "country_of_origin": "https://fonts.google.com/specimen/Playpen+Sans",
+        "year": "https://github.com/google/fonts/blob/main/ofl/playpensans/METADATA.pb",
+        "ukrainian_features": "https://fonts.google.com/specimen/Playpen+Sans",
+        "license": "https://github.com/google/fonts/blob/main/ofl/playpensans/OFL.txt"
+      },
+      "weights": [100, 200, 300, 400, 500, 600, 700, 800],
+      "styles": ["normal"],
+      "is_variable": true,
+      "fallback_stack": "'Playpen Sans', 'Comic Sans MS', cursive",
+      "pairs_with": ["fixel", "arsenal", "pangolin"],
+      "notes": "Best-in-class variable handwritten sans (100–800) for Ukrainian children's sites, education, and notebook aesthetics. Passed check_glyphs.py 100% on PlaypenSans[wght].ttf v2.000.",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/playpensans/PlaypenSans[wght].ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/playpen-sans@latest/index.css",
+        "font_family_css": "'Playpen Sans', cursive"
+      }
+    },
+    {
+      "id": "caveat",
+      "family": "Caveat",
+      "source_url": "https://fonts.google.com/specimen/Caveat",
+      "designers": ["Impallari Type"],
+      "foundry": "Impallari Type",
+      "country_of_origin": null,
+      "year": 2015,
+      "category": "handwriting",
+      "moods": ["warm", "artisanal", "casual", "friendly", "bakery", "personal"],
+      "best_for": [
+        "bakery menus and artisanal callouts",
+        "handwritten annotations and margin notes",
+        "pull quotes and warm personal accents"
+      ],
+      "avoid_for": [
+        "long blocks of body text",
+        "dense UI controls"
+      ],
+      "ukrainian_features": [
+        "Variable weight 400–700 with smooth Cyrillic handwriting joins",
+        "Passed check_glyphs.py 100%: all 33/33 upper & lower, U+02BC (ʼ), U+0301 stress mark, and ₴"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/google/fonts/blob/main/ofl/caveat/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from google/fonts and Fontsource; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/caveat",
+          "url": "https://fontsource.org/fonts/caveat"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Caveat"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/google/fonts/blob/main/ofl/caveat/METADATA.pb",
+        "foundry": "https://github.com/google/fonts/blob/main/ofl/caveat/METADATA.pb",
+        "country_of_origin": "https://github.com/google/fonts/blob/main/ofl/caveat/METADATA.pb",
+        "year": "https://github.com/google/fonts/blob/main/ofl/caveat/METADATA.pb",
+        "ukrainian_features": "https://fonts.google.com/specimen/Caveat",
+        "license": "https://github.com/google/fonts/blob/main/ofl/caveat/OFL.txt"
+      },
+      "weights": [400, 500, 600, 700],
+      "styles": ["normal"],
+      "is_variable": true,
+      "fallback_stack": "'Caveat', cursive",
+      "pairs_with": ["arsenal", "bitter", "fixel"],
+      "notes": "Versatile variable handwritten script that pairs effortlessly with Arsenal or Bitter for bakeries, cafés, and editorial notes. Passed check_glyphs.py 100% on Caveat[wght].ttf v2.000.",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/caveat/Caveat[wght].ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/caveat@latest/index.css",
+        "font_family_css": "'Caveat', cursive"
+      }
+    },
+    {
+      "id": "pacifico",
+      "family": "Pacifico",
+      "source_url": "https://fonts.google.com/specimen/Pacifico",
+      "designers": [
+        "Vernon Adams",
+        "Jacques Le Bailly",
+        "Botjo Nikoltchev",
+        "Ani Petrova"
+      ],
+      "foundry": null,
+      "country_of_origin": null,
+      "year": 2011,
+      "category": "handwriting",
+      "moods": ["warm", "retro", "bakery", "playful", "artisanal", "bold"],
+      "best_for": [
+        "artisan bakery and café logotypes",
+        "retro signage and hero stamps",
+        "warm festive banners"
+      ],
+      "avoid_for": [
+        "paragraphs or UI navigation",
+        "all-caps text"
+      ],
+      "ukrainian_features": [
+        "Connected retro brush script with complete Ukrainian Cyrillic by Botjo Nikoltchev & Ani Petrova",
+        "Passed check_glyphs.py 100%: all 33/33 upper & lower, U+02BC (ʼ), U+0301 stress mark, and ₴"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/google/fonts/blob/main/ofl/pacifico/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from google/fonts and Fontsource; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/pacifico",
+          "url": "https://fontsource.org/fonts/pacifico"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Pacifico"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/google/fonts/blob/main/ofl/pacifico/METADATA.pb",
+        "foundry": "https://github.com/google/fonts/blob/main/ofl/pacifico/METADATA.pb",
+        "country_of_origin": "https://github.com/google/fonts/blob/main/ofl/pacifico/METADATA.pb",
+        "year": "https://github.com/google/fonts/blob/main/ofl/pacifico/METADATA.pb",
+        "ukrainian_features": "https://fonts.google.com/specimen/Pacifico",
+        "license": "https://github.com/google/fonts/blob/main/ofl/pacifico/OFL.txt"
+      },
+      "weights": [400],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Pacifico', cursive",
+      "pairs_with": ["arsenal", "fixel", "bitter"],
+      "notes": "Bold connected brush script; use sparingly for short titles or stamps so it stays fresh. Passed check_glyphs.py 100% on Pacifico-Regular.ttf v3.001.",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/pacifico/Pacifico-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/pacifico@latest/index.css",
+        "font_family_css": "'Pacifico', cursive"
+      }
+    },
+    {
+      "id": "amatic-sc",
+      "family": "Amatic SC",
+      "source_url": "https://fonts.google.com/specimen/Amatic+SC",
+      "designers": ["Vernon Adams", "Ben Nathan", "Thomas Jockin"],
+      "foundry": null,
+      "country_of_origin": null,
+      "year": 2011,
+      "category": "handwriting",
+      "moods": ["artisanal", "bakery", "poster", "casual", "playful", "handmade"],
+      "best_for": [
+        "chalkboard menus and craft labels",
+        "condensed hand-drawn headings",
+        "indie festival posters"
+      ],
+      "avoid_for": [
+        "small body text below 18px",
+        "formal documents"
+      ],
+      "ukrainian_features": [
+        "Narrow hand-drawn small caps with full Ukrainian Cyrillic",
+        "Passed check_glyphs.py 100%: all 33/33 upper & lower, U+02BC (ʼ), U+0301 stress mark, and ₴"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/google/fonts/blob/main/ofl/amaticsc/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from google/fonts and Fontsource; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/amatic-sc",
+          "url": "https://fontsource.org/fonts/amatic-sc"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Amatic+SC"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/google/fonts/blob/main/ofl/amaticsc/METADATA.pb",
+        "foundry": "https://github.com/google/fonts/blob/main/ofl/amaticsc/METADATA.pb",
+        "country_of_origin": "https://github.com/google/fonts/blob/main/ofl/amaticsc/METADATA.pb",
+        "year": "https://github.com/google/fonts/blob/main/ofl/amaticsc/METADATA.pb",
+        "ukrainian_features": "https://fonts.google.com/specimen/Amatic+SC",
+        "license": "https://github.com/google/fonts/blob/main/ofl/amaticsc/OFL.txt"
+      },
+      "weights": [400, 700],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Amatic SC', cursive",
+      "pairs_with": ["arsenal", "bitter", "fixel"],
+      "notes": "Condensed hand-lettered small-caps display face; works best at 28px+ in Bold (700). Passed check_glyphs.py 100% on AmaticSC-Regular.ttf v2.505.",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/amaticsc/AmaticSC-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/amatic-sc@latest/index.css",
+        "font_family_css": "'Amatic SC', cursive"
+      }
+    },
+    {
+      "id": "pangolin",
+      "family": "Pangolin",
+      "source_url": "https://fonts.google.com/specimen/Pangolin",
+      "designers": ["Kevin Burke"],
+      "foundry": null,
+      "country_of_origin": null,
+      "year": 2017,
+      "category": "handwriting",
+      "moods": ["school", "children", "playful", "friendly", "casual"],
+      "best_for": [
+        "children's websites and games",
+        "school notebook worksheets",
+        "comics and illustrated stories"
+      ],
+      "avoid_for": [
+        "serious legal or corporate reports"
+      ],
+      "ukrainian_features": [
+        "Clear unjoined print-handwriting letterforms easy for young Ukrainian readers",
+        "Passed check_glyphs.py 100%: all 33/33 upper & lower, U+02BC (ʼ), U+0301 stress mark, and ₴"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/google/fonts/blob/main/ofl/pangolin/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from google/fonts and Fontsource; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/pangolin",
+          "url": "https://fontsource.org/fonts/pangolin"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Pangolin"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/google/fonts/blob/main/ofl/pangolin/METADATA.pb",
+        "foundry": "https://github.com/google/fonts/blob/main/ofl/pangolin/METADATA.pb",
+        "country_of_origin": "https://github.com/google/fonts/blob/main/ofl/pangolin/METADATA.pb",
+        "year": "https://github.com/google/fonts/blob/main/ofl/pangolin/METADATA.pb",
+        "ukrainian_features": "https://fonts.google.com/specimen/Pangolin",
+        "license": "https://github.com/google/fonts/blob/main/ofl/pangolin/OFL.txt"
+      },
+      "weights": [400],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Pangolin', cursive",
+      "pairs_with": ["playpen-sans", "fixel", "arsenal"],
+      "notes": "Readable print-style marker font for playful interfaces and children's education. Passed check_glyphs.py 100% on Pangolin-Regular.ttf v1.101.",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/pangolin/Pangolin-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/pangolin@latest/index.css",
+        "font_family_css": "'Pangolin', cursive"
+      }
+    },
+    {
+      "id": "bad-script",
+      "family": "Bad Script",
+      "source_url": "https://fonts.google.com/specimen/Bad+Script",
+      "designers": ["Gaslight"],
+      "foundry": "Gaslight",
+      "country_of_origin": null,
+      "year": 2011,
+      "category": "handwriting",
+      "moods": ["warm", "personal", "poetic", "bakery", "casual", "airy"],
+      "best_for": [
+        "personal letters and recipe cards",
+        "bakery taglines and menu notes",
+        "delicate handwritten callouts"
+      ],
+      "avoid_for": [
+        "bold heavy signage",
+        "small UI buttons"
+      ],
+      "ukrainian_features": [
+        "Airy monoline handwritten script with natural Cyrillic proportions",
+        "Passed check_glyphs.py 100%: all 33/33 upper & lower, U+02BC (ʼ), U+0301 stress mark, and ₴"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/google/fonts/blob/main/ofl/badscript/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from google/fonts and Fontsource; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/bad-script",
+          "url": "https://fontsource.org/fonts/bad-script"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Bad+Script"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/google/fonts/blob/main/ofl/badscript/METADATA.pb",
+        "foundry": "https://github.com/google/fonts/blob/main/ofl/badscript/METADATA.pb",
+        "country_of_origin": "https://github.com/google/fonts/blob/main/ofl/badscript/METADATA.pb",
+        "year": "https://github.com/google/fonts/blob/main/ofl/badscript/METADATA.pb",
+        "ukrainian_features": "https://fonts.google.com/specimen/Bad+Script",
+        "license": "https://github.com/google/fonts/blob/main/ofl/badscript/OFL.txt"
+      },
+      "weights": [400],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Bad Script', cursive",
+      "pairs_with": ["arsenal", "bitter", "nyght-serif"],
+      "notes": "Light, unhurried pen script ideal for recipe notes, bakery accents, and invitations. Passed check_glyphs.py 100% on BadScript-Regular.ttf v2.000.",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/badscript/BadScript-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/bad-script@latest/index.css",
+        "font_family_css": "'Bad Script', cursive"
+      }
+    },
+    {
+      "id": "marck-script",
+      "family": "Marck Script",
+      "source_url": "https://fonts.google.com/specimen/Marck+Script",
+      "designers": ["Denis Masharov"],
+      "foundry": null,
+      "country_of_origin": null,
+      "year": 2011,
+      "category": "handwriting",
+      "moods": ["warm", "romantic", "artisanal", "bakery", "casual"],
+      "best_for": [
+        "bakery quotes and hospitality menus",
+        "greeting cards and warm accents"
+      ],
+      "avoid_for": [
+        "texts requiring U+02BC (ʼ), U+0301 stress mark, or ₴ without fallback",
+        "UI body text"
+      ],
+      "ukrainian_features": [
+        "Felt-tip cursive script covering all 33/33 uppercase and 33/33 lowercase Ukrainian letters",
+        "Caveat: lacks U+02BC (ʼ), U+0301 stress mark, and ₴ (use U+2019 ’ or fallback)"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/google/fonts/blob/main/ofl/marckscript/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from google/fonts and Fontsource; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/marck-script",
+          "url": "https://fontsource.org/fonts/marck-script"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Marck+Script"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/google/fonts/blob/main/ofl/marckscript/METADATA.pb",
+        "foundry": "https://github.com/google/fonts/blob/main/ofl/marckscript/METADATA.pb",
+        "country_of_origin": "https://github.com/google/fonts/blob/main/ofl/marckscript/METADATA.pb",
+        "year": "https://github.com/google/fonts/blob/main/ofl/marckscript/METADATA.pb",
+        "ukrainian_features": "https://fonts.google.com/specimen/Marck+Script",
+        "license": "https://github.com/google/fonts/blob/main/ofl/marckscript/OFL.txt"
+      },
+      "weights": [400],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Marck Script', cursive",
+      "pairs_with": ["arsenal", "bitter"],
+      "notes": "Warm felt-tip cursive. Glyph check on v1.002 confirmed all 33/33 Ukrainian letters and U+2019 (’), but missing U+02BC (ʼ), U+0301, and ₴; prefer Caveat or Bad Script when strict U+02BC/₴ support is needed.",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/marckscript/MarckScript-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": false
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/marck-script@latest/index.css",
+        "font_family_css": "'Marck Script', cursive"
+      }
+    },
+    {
+      "id": "neucha",
+      "family": "Neucha",
+      "source_url": "https://fonts.google.com/specimen/Neucha",
+      "designers": ["Jovanny Lemonad"],
+      "foundry": null,
+      "country_of_origin": null,
+      "year": 2010,
+      "category": "handwriting",
+      "moods": ["casual", "school", "friendly", "children", "handmade"],
+      "best_for": [
+        "casual notes and comics",
+        "playful informal headings"
+      ],
+      "avoid_for": [
+        "texts requiring U+02BC (ʼ), U+0301 stress mark, or ₴ without fallback",
+        "formal corporate pages"
+      ],
+      "ukrainian_features": [
+        "Unjoined casual marker handwriting covering all 33/33 Ukrainian letters",
+        "Caveat: lacks U+02BC (ʼ), U+0301 stress mark, and ₴ (use U+2019 ’ or prefer Playpen Sans / Pangolin)"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/google/fonts/blob/main/ofl/neucha/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from google/fonts and Fontsource; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/neucha",
+          "url": "https://fontsource.org/fonts/neucha"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Neucha"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/google/fonts/blob/main/ofl/neucha/METADATA.pb",
+        "foundry": "https://github.com/google/fonts/blob/main/ofl/neucha/METADATA.pb",
+        "country_of_origin": "https://github.com/google/fonts/blob/main/ofl/neucha/METADATA.pb",
+        "year": "https://github.com/google/fonts/blob/main/ofl/neucha/METADATA.pb",
+        "ukrainian_features": "https://fonts.google.com/specimen/Neucha",
+        "license": "https://github.com/google/fonts/blob/main/ofl/neucha/OFL.txt"
+      },
+      "weights": [400],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Neucha', cursive",
+      "pairs_with": ["fixel", "arsenal"],
+      "notes": "Informal rounded marker lettering. Glyph check on v001.001 confirmed all 33/33 Ukrainian letters and U+2019 (’), but missing U+02BC (ʼ), U+0301, and ₴.",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/neucha/Neucha.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": false
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/neucha@latest/index.css",
+        "font_family_css": "'Neucha', cursive"
+      }
+    },
+    {
+      "id": "comforter",
+      "family": "Comforter",
+      "source_url": "https://fonts.google.com/specimen/Comforter",
+      "designers": ["Robert Leuschke"],
+      "foundry": "TypeSETit",
+      "country_of_origin": null,
+      "year": 2021,
+      "category": "handwriting",
+      "moods": ["expressive", "warm", "artisanal", "bakery", "dramatic", "calligraphic"],
+      "best_for": [
+        "artisan bakery brand marks and hero accents",
+        "invitations and greeting headlines",
+        "expressive brush-script pull quotes"
+      ],
+      "avoid_for": [
+        "body paragraphs",
+        "small sizes under 24px",
+        "price lists requiring ₴ (missing U+20B4)"
+      ],
+      "ukrainian_features": [
+        "Expressive wide-stroke brush calligraphy with stylistic sets ss01–ss06",
+        "Passed check_glyphs.py on all required letters & punctuation including U+02BC (ʼ) and U+0301 stress mark (missing only optional ₴)"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/google/fonts/blob/main/ofl/comforter/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from google/fonts and Fontsource; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/comforter",
+          "url": "https://fontsource.org/fonts/comforter"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Comforter"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/google/fonts/blob/main/ofl/comforter/METADATA.pb",
+        "foundry": "https://fonts.google.com/specimen/Comforter",
+        "country_of_origin": "https://github.com/google/fonts/blob/main/ofl/comforter/METADATA.pb",
+        "year": "https://github.com/google/fonts/blob/main/ofl/comforter/METADATA.pb",
+        "ukrainian_features": "https://fonts.google.com/specimen/Comforter",
+        "license": "https://github.com/google/fonts/blob/main/ofl/comforter/OFL.txt"
+      },
+      "weights": [400],
+      "styles": ["normal"],
+      "is_variable": false,
+      "fallback_stack": "'Comforter', cursive",
+      "pairs_with": ["arsenal", "bitter", "fixel"],
+      "notes": "Dramatic brush script for large hero words and bakery accents. Passed check_glyphs.py on Comforter-Regular.ttf v1.013 (all 33/33 letters, 8/8 punctuation, U+0301; missing optional ₴).",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/comforter/Comforter-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": false
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/comforter@latest/index.css",
+        "font_family_css": "'Comforter', cursive"
+      }
+    },
+    {
+      "id": "ibm-plex-mono",
+      "family": "IBM Plex Mono",
+      "source_url": "https://github.com/IBM/plex",
+      "designers": ["Mike Abbink", "Bold Monday"],
+      "foundry": "IBM",
+      "country_of_origin": null,
+      "year": 2017,
+      "category": "mono",
+      "moods": ["tech", "clean", "modern", "editorial", "data", "precise"],
+      "best_for": [
+        "tech startup dashboards and KPI tables",
+        "code snippets and CLI docs in Ukrainian",
+        "metadata badges and timestamps"
+      ],
+      "avoid_for": [
+        "long narrative articles",
+        "romantic or handcrafted brands"
+      ],
+      "ukrainian_features": [
+        "Complete Ukrainian Cyrillic with true italics across weights 100–700",
+        "Passed check_glyphs.py 100%: all 33/33 upper & lower, U+02BC (ʼ), U+0301 stress mark, and ₴"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/IBM/plex/blob/master/LICENSE.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from IBM/plex and Fontsource; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/ibm-plex-mono",
+          "url": "https://fontsource.org/fonts/ibm-plex-mono"
+        },
+        {
+          "type": "github",
+          "repo": "IBM/plex",
+          "path": "packages/plex-mono/fonts/complete/woff2",
+          "ref": "master",
+          "url": "https://github.com/IBM/plex"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/IBM+Plex+Mono"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://fonts.google.com/specimen/IBM+Plex+Mono",
+        "foundry": "https://github.com/IBM/plex",
+        "country_of_origin": "https://github.com/IBM/plex",
+        "year": "https://github.com/IBM/plex",
+        "ukrainian_features": "https://github.com/IBM/plex",
+        "license": "https://github.com/IBM/plex/blob/master/LICENSE.txt"
+      },
+      "weights": [100, 200, 300, 400, 500, 600, 700],
+      "styles": ["normal", "italic"],
+      "is_variable": false,
+      "fallback_stack": "'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace",
+      "pairs_with": ["fixel", "e-ukraine", "kharkiv-tone", "ermilov"],
+      "notes": "High-craft monospace companion for Ukrainian tech dashboards, metrics, and developer tools. Passed check_glyphs.py 100% on IBMPlexMono-Regular.ttf v2.3.",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/ibmplexmono/IBMPlexMono-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@latest/index.css",
+        "font_family_css": "'IBM Plex Mono', monospace"
+      }
+    },
+    {
+      "id": "bitter",
+      "family": "Bitter",
+      "source_url": "https://fonts.google.com/specimen/Bitter",
+      "designers": ["Sol Matas"],
+      "foundry": "Huerta Tipográfica",
+      "country_of_origin": null,
+      "year": 2011,
+      "category": "slab",
+      "moods": ["warm", "editorial", "bakery", "bookish", "artisanal", "confident"],
+      "best_for": [
+        "long-form screen reading",
+        "artisanal food and bakery body copy",
+        "editorial blogs and recipe sites"
+      ],
+      "avoid_for": [
+        "ultra-minimalist brutalist dashboards"
+      ],
+      "ukrainian_features": [
+        "Variable slab serif (100–900, upright & italic) engineered for comfortable screen reading",
+        "Passed check_glyphs.py 100%: all 33/33 upper & lower, U+02BC (ʼ), U+0301 stress mark, and ₴"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/google/fonts/blob/main/ofl/bitter/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "OFL-1.1 verified from google/fonts and Fontsource; awaiting human sign-off."
+      },
+      "sources": [
+        {
+          "type": "npm",
+          "package": "@fontsource/bitter",
+          "url": "https://fontsource.org/fonts/bitter"
+        },
+        {
+          "type": "google_fonts",
+          "url": "https://fonts.google.com/specimen/Bitter"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://fonts.google.com/specimen/Bitter",
+        "foundry": "https://fonts.google.com/specimen/Bitter",
+        "country_of_origin": "https://fonts.google.com/specimen/Bitter",
+        "year": "https://github.com/google/fonts/blob/main/ofl/bitter/METADATA.pb",
+        "ukrainian_features": "https://fonts.google.com/specimen/Bitter",
+        "license": "https://github.com/google/fonts/blob/main/ofl/bitter/OFL.txt"
+      },
+      "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+      "styles": ["normal", "italic"],
+      "is_variable": true,
+      "fallback_stack": "'Bitter', Georgia, serif",
+      "pairs_with": ["caveat", "pacifico", "bad-script", "arsenal-sc", "kobzar-ks"],
+      "notes": "Warm, legible slab serif companion that pairs beautifully with Caveat, Bad Script, or Kobzar KS on artisanal landing pages. Passed check_glyphs.py 100% on Bitter[wght].ttf v3.021.",
+      "status": "verified",
+      "glyph_check": {
+        "checked_date": "2026-12-01",
+        "checked_source": "github:google/fonts:ofl/bitter/Bitter[wght].ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
+      },
+      "preview": {
+        "mode": "fontsource_cdn",
+        "css_url": "https://cdn.jsdelivr.net/npm/@fontsource/bitter@latest/index.css",
+        "font_family_css": "'Bitter', serif"
+      }
+    }
+  ]
+}
