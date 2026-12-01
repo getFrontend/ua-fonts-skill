@@ -669,7 +669,7 @@
     renderComparator('tech');
 
     try {
-      const res = await fetch('./data/fonts.json');
+      const res = await fetch('./data/fonts.json?v=2.0.1');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const catalog = await res.json();
       state.fonts = catalog.fonts || [];

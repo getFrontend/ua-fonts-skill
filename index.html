@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/arsenal@latest/index.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/arsenal@latest/700.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@latest/index.css" />
-  <link rel="stylesheet" href="gallery/styles.css" />
+  <link rel="stylesheet" href="gallery/styles.css?v=2.0.1" />
 </head>
 <body>
   <header class="masthead">
@@ -211,15 +211,15 @@
 
         <div class="filter-bar">
           <div class="category-tabs" role="tablist" aria-label="Категорії шрифтів">
-            <button type="button" class="cat-tab is-active" role="tab" aria-selected="true" data-tab="all">Усі <span class="tab-count" data-tab-count="all"></span></button>
-            <button type="button" class="cat-tab cat-tab--ua" role="tab" aria-selected="false" data-tab="ukrainian">Українські <span class="tab-count" data-tab-count="ukrainian"></span></button>
-            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="ukrainian-free">Повні UA <span class="tab-count" data-tab-count="ukrainian-free"></span></button>
-            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="ukrainian-weights">Окремі ваги UA <span class="tab-count" data-tab-count="ukrainian-weights"></span></button>
-            <button type="button" class="cat-tab cat-tab--highlight" role="tab" aria-selected="false" data-tab="handwriting">Рукописні <span class="tab-count" data-tab-count="handwriting"></span></button>
-            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="sans">Гротески <span class="tab-count" data-tab-count="sans"></span></button>
-            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="serif">Антикви <span class="tab-count" data-tab-count="serif"></span></button>
-            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="mono">Моно <span class="tab-count" data-tab-count="mono"></span></button>
-            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="display">Акцидентні <span class="tab-count" data-tab-count="display"></span></button>
+            <button type="button" class="cat-tab is-active" role="tab" aria-selected="true" data-tab="all">Усі <span class="tab-count" data-tab-count="all">(147)</span></button>
+            <button type="button" class="cat-tab cat-tab--ua" role="tab" aria-selected="false" data-tab="ukrainian">Українські <span class="tab-count" data-tab-count="ukrainian">(62)</span></button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="ukrainian-free">Повні UA <span class="tab-count" data-tab-count="ukrainian-free">(39)</span></button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="ukrainian-weights">Окремі ваги UA <span class="tab-count" data-tab-count="ukrainian-weights">(23)</span></button>
+            <button type="button" class="cat-tab cat-tab--highlight" role="tab" aria-selected="false" data-tab="handwriting">Рукописні <span class="tab-count" data-tab-count="handwriting">(7)</span></button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="sans">Гротески <span class="tab-count" data-tab-count="sans">(44)</span></button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="serif">Антикви <span class="tab-count" data-tab-count="serif">(31)</span></button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="mono">Моно <span class="tab-count" data-tab-count="mono">(17)</span></button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-tab="display">Акцидентні <span class="tab-count" data-tab-count="display">(48)</span></button>
           </div>
 
           <div class="filter-bar__right">
@@ -320,6 +320,6 @@ python3 scripts/check_glyphs.py path/to/font.woff2</code></pre>
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="gallery/app.js" defer></script>
+  <script src="gallery/app.js?v=2.0.1" defer></script>
 </body>
 </html>
