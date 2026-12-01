@@ -723,6 +723,14 @@ code, pre {
   border-color: var(--ink);
 }
 
+.tab-count {
+  font-family: var(--font-mono);
+  font-size: 0.78em;
+  font-weight: 600;
+  opacity: 0.72;
+  margin-left: 0.15rem;
+}
+
 .filter-bar__right {
   display: flex;
   align-items: center;

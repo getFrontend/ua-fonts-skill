@@ -271,17 +271,20 @@
     return `Офіційне джерело ↗`;
   }
 
-  function matchesFilters(font) {
-    if (state.verifiedOnly && font.status !== 'verified') return false;
+  function matchesTab(font, tabKey) {
+    if (tabKey === 'ukrainian') return font.country_of_origin === 'Ukraine';
+    if (tabKey === 'ukrainian-free') return font.origin_group === 'ukrainian_free';
+    if (tabKey === 'ukrainian-weights') return font.origin_group === 'ukrainian_free_weights';
+    if (tabKey === 'handwriting') return font.category === 'handwriting';
+    if (tabKey === 'sans') return font.category === 'sans';
+    if (tabKey === 'serif') return ['serif', 'slab'].includes(font.category);
+    if (tabKey === 'mono') return font.category === 'mono';
+    if (tabKey === 'display') return font.category === 'display';
+    return true;
+  }
 
-    if (state.activeTab === 'ukrainian' && font.country_of_origin !== 'Ukraine') return false;
-    if (state.activeTab === 'ukrainian-free' && font.origin_group !== 'ukrainian_free') return false;
-    if (state.activeTab === 'ukrainian-weights' && font.origin_group !== 'ukrainian_free_weights') return false;
-    if (state.activeTab === 'handwriting' && font.category !== 'handwriting') return false;
-    if (state.activeTab === 'sans' && font.category !== 'sans') return false;
-    if (state.activeTab === 'serif' && !['serif', 'slab'].includes(font.category)) return false;
-    if (state.activeTab === 'mono' && font.category !== 'mono') return false;
-    if (state.activeTab === 'display' && font.category !== 'display') return false;
+  function matchesNonTabFilters(font) {
+    if (state.verifiedOnly && font.status !== 'verified') return false;
 
     if (state.searchQuery) {
       const q = state.searchQuery.toLowerCase();
@@ -300,6 +303,19 @@
     }
 
     return true;
+  }
+
+  function matchesFilters(font) {
+    return matchesNonTabFilters(font) && matchesTab(font, state.activeTab);
+  }
+
+  function renderTabCounts() {
+    const baseFonts = state.fonts.filter(matchesNonTabFilters);
+    document.querySelectorAll('[data-tab-count]').forEach((el) => {
+      const tabKey = el.dataset.tabCount || 'all';
+      const n = baseFonts.filter((f) => matchesTab(f, tabKey)).length;
+      el.textContent = `(${n})`;
+    });
   }
 
   function renderChart() {
@@ -362,6 +378,7 @@
   }
 
   function renderCards() {
+    renderTabCounts();
     const listEl = document.getElementById('specimen-list');
     const countEl = document.getElementById('result-count');
     if (!listEl) return;
