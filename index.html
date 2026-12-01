@@ -158,15 +158,16 @@
           </div>
 
           <div class="filter-bar__right">
+            <select id="mood-select" class="mood-select" aria-label="Фільтр за настроєм">
+              <option value="all">Настрій: усі</option>
+            </select>
             <label class="toggle-check">
               <input type="checkbox" id="verified-only" />
-              <span>Лише перевірені скриптом</span>
+              <span>Лише перевірені</span>
             </label>
             <span class="result-count" id="result-count" aria-live="polite">Завантаження…</span>
           </div>
         </div>
-
-        <div class="mood-bar" id="mood-bar" aria-label="Фільтр за настроєм"></div>
       </div>
     </section>
 

@@ -604,34 +604,22 @@ code, pre {
   color: var(--ink-muted);
 }
 
-.mood-bar {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  flex-wrap: wrap;
-  margin-top: 0.7rem;
-}
-
-.mood-pill {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  padding: 0.24rem 0.62rem;
-  border: 1px solid var(--rule);
+.mood-select {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.86rem;
+  padding: 0.42rem 0.7rem;
+  border: 1.5px solid var(--rule);
   border-radius: var(--radius-sm);
-  background: transparent;
-  color: var(--ink-muted);
+  background: var(--surface);
+  color: var(--ink);
   cursor: pointer;
 }
 
-.mood-pill:hover {
+.mood-select:hover,
+.mood-select:focus {
   border-color: var(--rule-strong);
-  color: var(--ink);
-}
-
-.mood-pill.is-active {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--accent-ink);
+  outline: none;
 }
 
 /* Specimen Ledger — Asymmetric Editorial Layout */

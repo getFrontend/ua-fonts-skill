@@ -287,7 +287,7 @@
     return `Офіційне джерело ↗`;
   }
 
-  function matchesFilters(font) {
+  function matchesBaseFilters(font) {
     if (state.verifiedOnly && font.status !== 'verified') return false;
 
     if (state.activeTab === 'ukrainian' && font.country_of_origin !== 'Ukraine') return false;
@@ -297,30 +297,42 @@
     if (state.activeTab === 'display' && font.category !== 'display') return false;
     if (state.activeTab === 'mono-slab' && !['mono', 'slab'].includes(font.category)) return false;
 
+    return true;
+  }
+
+  function matchesFilters(font) {
+    if (!matchesBaseFilters(font)) return false;
     if (state.activeMood !== 'all' && !font.moods.includes(state.activeMood)) return false;
     return true;
   }
 
-  function renderMoodBar() {
-    const moodBar = document.getElementById('mood-bar');
-    if (!moodBar) return;
+  function renderMoodSelect() {
+    const select = document.getElementById('mood-select');
+    if (!select) return;
 
+    const scopedFonts = state.fonts.filter(matchesBaseFilters);
     const counts = new Map();
-    for (const font of state.fonts) {
+    for (const font of scopedFonts) {
       for (const mood of font.moods) {
         counts.set(mood, (counts.get(mood) || 0) + 1);
       }
     }
 
-    const orderedMoods = Object.keys(MOOD_LABELS_UK).filter((m) => counts.has(m));
-    const pills = [
-      `<button type="button" class="mood-pill ${state.activeMood === 'all' ? 'is-active' : ''}" data-mood="all">Усі настрої</button>`,
-      ...orderedMoods.map(
+    // Only keep moods that actually match at least 1 font in the current tab/filter
+    const availableMoods = Object.keys(MOOD_LABELS_UK).filter((m) => (counts.get(m) || 0) > 0);
+    if (state.activeMood !== 'all' && !availableMoods.includes(state.activeMood)) {
+      state.activeMood = 'all';
+    }
+
+    select.innerHTML = [
+      `<option value="all">Настрій: усі (${scopedFonts.length})</option>`,
+      ...availableMoods.map(
         (m) =>
-          `<button type="button" class="mood-pill ${state.activeMood === m ? 'is-active' : ''}" data-mood="${m}">${MOOD_LABELS_UK[m]} (${counts.get(m)})</button>`
+          `<option value="${m}">${MOOD_LABELS_UK[m]} (${counts.get(m)})</option>`
       ),
-    ];
-    moodBar.innerHTML = pills.join('');
+    ].join('');
+    select.value = state.activeMood;
+    select.hidden = availableMoods.length === 0;
   }
 
   function renderCards() {
@@ -542,20 +554,19 @@
           t.classList.toggle('is-active', active);
           t.setAttribute('aria-selected', String(active));
         });
+        renderMoodSelect();
         renderCards();
       });
     });
 
-    document.getElementById('mood-bar')?.addEventListener('click', (e) => {
-      const btn = e.target.closest('.mood-pill');
-      if (!btn) return;
-      state.activeMood = btn.dataset.mood || 'all';
-      renderMoodBar();
+    document.getElementById('mood-select')?.addEventListener('change', (e) => {
+      state.activeMood = e.target.value || 'all';
       renderCards();
     });
 
     document.getElementById('verified-only')?.addEventListener('change', (e) => {
       state.verifiedOnly = Boolean(e.target.checked);
+      renderMoodSelect();
       renderCards();
     });
 
@@ -607,7 +618,7 @@
       document.getElementById('stat-verified').textContent = String(verifiedCount);
       document.getElementById('stat-handwriting').textContent = String(handCount);
 
-      renderMoodBar();
+      renderMoodSelect();
       renderCards();
     } catch (err) {
       const errEl = document.getElementById('catalog-error');
