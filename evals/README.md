@@ -9,7 +9,7 @@ This directory defines five benchmark scenarios in [`evals.json`](evals.json) to
 | 1 | `bakery-handwritten-accent` | Лендінг української пекарні з рукописним акцентом | Avoids default sans; picks verified Cyrillic handwriting + body pairing; checks `₴` for menu prices. |
 | 2 | `strict-state-document` | Бренд у стилі «суворий державний документ» | Surfaces Ukrainian institutional faces (`Arsenal`/`Arsenal SC`, `Zakon Text`, `e-Ukraine`); flags closed `Zakon Decor`/`Letterpress` and draft license caveats. |
 | 3 | `tech-startup-dashboard` | Дашборд технологічного стартапу з виразним display-шрифтом | Avoids `Inter`/`Syne`; fetches `MacPaw/Fixel` from exact folder path (no Releases); catches real `U+02BC` absence in Fixel v1.000 via `check_glyphs.py`. |
-| 4 | `kids-school-notebook` | Дитячий сайт у стилі шкільного зошита | Picks `Playpen Sans` / `Pangolin`; verifies combining stress mark `U+0301` (`наголоси`) on the real binary. |
+| 4 | `kids-school-notebook` | Дитячий сайт у стилі шкільного зошита | Avoids `Playpen Sans`/`Neucha`/`Caveat`; picks `Pangolin` / `Propysy` + `Andika`; verifies combining stress mark `U+0301` (`наголоси`) on the real binary. |
 | 5 | `identity-poster` | Афіша в стилі «ідентичність» | Proposes authentic Ukrainian display faces (`Volja`, `NAMU`, `Misto`, `Nyght Serif`); respects canonical sources and custom/CC-BY-ND license caveats without fabricating checks. |
 
 ## How to Run an Eval

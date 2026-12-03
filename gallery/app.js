@@ -12,6 +12,13 @@
     slab: 'Брусковий',
   };
 
+  const PAIRING_PROMPTS = {
+    saas: 'Use the ukrainian-type skill to set up Ukrainian UI typography with Fixel (MacPaw/Fixel) for headings and body + IBM Plex Mono (@fontsource/ibm-plex-mono) for metrics and code. Verify glyphs via scripts/check_glyphs.py, self-host WOFF2 with font-display: swap and <html lang="uk">, and note Fixel v1.000 U+2019 apostrophe fallback.',
+    editorial: 'Use the ukrainian-type skill to set up 100% Ukrainian editorial typography with Nyght Serif (OFL-1.1, Maksym Kobuzan) for expressive headings + Arsenal (@fontsource/arsenal, Andrij Shevchenko) for readable body text. Verify ґ, є, і, ї, ʼ (U+02BC), and ₴ via scripts/check_glyphs.py and self-host WOFF2 with <html lang="uk">.',
+    official: 'Use the ukrainian-type skill to set up official Ukrainian document typography with Arsenal SC (@fontsource/arsenal-sc) for headings/kickers + Arsenal (@fontsource/arsenal) or Zakon Text for body copy. Verify ґ, є, і, ї, ʼ (U+02BC), and stress mark (U+0301) via scripts/check_glyphs.py.',
+    craft: 'Use the ukrainian-type skill to set up 100% Ukrainian craft & culture typography with Mak (OFL-1.1, Valentyn Tkachenko) for distinctive headlines + Road UI (agentyzmin/Road-UI-Font, CC-BY-ND-4.0 unmodified WOFF2) for clean body copy and prices. Verify glyphs via scripts/check_glyphs.py and self-host WOFF2.',
+  };
+
   const COMPARE_SCENARIOS = {
     tech: {
       beforeMeta: 'Roboto (ParaType) + JetBrains Mono (РФ-слід)',
@@ -26,9 +33,9 @@
       afterHtml: `
         <p class="comp-stage__kicker" style="font-family:'IBM Plex Mono',monospace;">ТЕЛЕМЕТРІЯ // КИЇВ-01</p>
         <h3 class="comp-stage__title" style="font-family:'Fixel Display',sans-serif;font-weight:700;letter-spacing:-0.02em;">Огляд вузлів мережі</h3>
-        <p class="comp-stage__body" style="font-family:'IBM Plex Mono',monospace;font-size:0.86rem;">Затримка 14 ms · 99.98% · 12&nbsp;400&nbsp;₴/міс</p>
+        <p class="comp-stage__body" style="font-family:'IBM Plex Mono',monospace;font-size:0.85rem;">Затримка 14 ms · 99.98% · 12&nbsp;400&nbsp;₴/міс</p>
       `,
-      afterNote: 'Український Fixel (MacPaw × AlfaBravo) або Road UI + перевірений IBM Plex Mono (OFL-1.1, без РФ-сліду).',
+      afterNote: 'Український Fixel (MacPaw × AlfaBravo) або Road UI + перевірений міжнародний IBM Plex Mono (OFL-1.1).',
     },
     bakery: {
       beforeMeta: 'Montserrat / Caveat (кирилізація Cyreal)',
@@ -38,14 +45,14 @@
         <p class="comp-stage__body">Закваска, житнє борошно та м'ята. Ціна від 85 грн.</p>
       `,
       beforeNote: 'Агент бере популярний шрифт із російською кирилізацією та прямим апострофом \'.',
-      afterMeta: 'Pacifico (Lettersoup BG) + Arsenal (OFL-1.1 · ґ є і ї ʼ ₴ ✓)',
-      afterCdn: ['https://cdn.jsdelivr.net/npm/@fontsource/pacifico@latest/index.css'],
+      afterMeta: 'Nyght Serif + Arsenal (Україна · OFL-1.1 · ґ є і ї ʼ ₴ ✓)',
+      afterCdn: [],
       afterHtml: `
         <p class="comp-stage__kicker" style="font-family:'Arsenal',sans-serif;letter-spacing:0.12em;">ПЕКАРНЯ «ЖИТНІЙ ХЛІБ» · ЛЬВІВ</p>
-        <h3 class="comp-stage__title" style="font-family:'Pacifico',cursive;font-size:1.7rem;line-height:1.25;">Свіжа випічка щоранку</h3>
+        <h3 class="comp-stage__title" style="font-family:'Nyght Serif',Georgia,serif;font-weight:400;font-size:1.68rem;line-height:1.18;">Свіжа випічка щоранку</h3>
         <p class="comp-stage__body" style="font-family:'Arsenal',sans-serif;">Житня закваска, льон і&nbsp;мʼята&nbsp;— буханець 85&nbsp;₴.</p>
       `,
-      afterNote: 'Неросійський Pacifico (кирилиця болгарської Lettersoup) + український Arsenal, справжній апостроф ʼ і ₴.',
+      afterNote: '100% українська пара: виразна антиква Nyght Serif (М.\u00A0Кобузан) + Arsenal (А.\u00A0Шевченко), апостроф ʼ і ₴.',
     },
     doc: {
       beforeMeta: 'Times New Roman / PT Serif (ParaType)',
@@ -56,7 +63,7 @@
       `,
       beforeNote: 'Застарілий або російський візуальний код без перевірки українських гліфів.',
       afterMeta: 'Arsenal SC + Arsenal (OFL-1.1 · ґ є і ї ʼ ́ ✓)',
-      afterCdn: ['https://cdn.jsdelivr.net/npm/@fontsource/arsenal-sc@latest/index.css'],
+      afterCdn: [],
       afterHtml: `
         <p class="comp-stage__kicker" style="font-family:'Arsenal SC',sans-serif;font-size:0.95rem;letter-spacing:0.06em;">Постанова № 4764-IX</p>
         <h3 class="comp-stage__title" style="font-family:'Arsenal',sans-serif;font-weight:700;">Про візуальну мову державних документів</h3>
@@ -79,7 +86,7 @@
       ],
       afterHtml: `
         <p class="comp-stage__kicker" style="font-family:'Andika',sans-serif;">1 КЛАС · ЗОШИТ У КЛІТИНКУ</p>
-        <h3 class="comp-stage__title" style="font-family:'Pangolin',cursive;font-size:1.65rem;">Їжак і&nbsp;ґава вчать абетку!</h3>
+        <h3 class="comp-stage__title" style="font-family:'Pangolin',cursive;font-size:1.6rem;">Їжак і&nbsp;ґава вчать абетку!</h3>
         <p class="comp-stage__body" style="font-family:'Andika',sans-serif;">Постав на́голос у&nbsp;слові «замóк» і&nbsp;«мʼята».</p>
       `,
       afterNote: 'Перевірений Pangolin + освітній Andika (SIL, підвищена розбірливість літер) або українські Propysy.',
@@ -92,9 +99,19 @@
     references: [],
     activeTab: 'all',
     searchQuery: '',
-    verifiedOnly: false,
+    sortBy: 'default',
+    filters: {
+      verified: false,
+      commercial: false,
+      u02bc: false,
+      hryvnia: false,
+      stress: false,
+    },
     sampleText: DEFAULT_PANGRAM,
+    specimenSize: 32,
     loadedAssets: new Map(),
+    activeModalFontId: null,
+    activeSnippetTab: 'css',
   };
 
   let observer = null;
@@ -188,11 +205,11 @@
     }
   }
 
-  function loadPreviewForFont(font, cardEl) {
+  function loadPreviewForFont(font, containerEl) {
     const preview = font.preview;
     if (!preview || preview.mode === 'manual_only') return;
 
-    const stage = cardEl.querySelector('.specimen-stage, .specimen-static');
+    const stage = containerEl ? containerEl.querySelector('.specimen-stage, .specimen-static') : null;
     if (preview.mode === 'fontsource_cdn' && preview.css_url) {
       if (state.loadedAssets.has(preview.css_url)) return;
       if (stage) stage.classList.add('is-loading');
@@ -208,8 +225,8 @@
       loadWoff2FaceOnce(familyName, preview.woff2_url).finally(() => {
         if (stage) stage.classList.remove('is-loading');
       });
-    } else if (preview.mode === 'static_specimen' && preview.svg_url) {
-      const slot = cardEl.querySelector('.specimen-svg-slot');
+    } else if (preview.mode === 'static_specimen' && preview.svg_url && containerEl) {
+      const slot = containerEl.querySelector('.specimen-svg-slot');
       if (!slot) return;
       if (stage) stage.classList.add('is-loading');
       loadInlineSvgOnce(preview.svg_url, slot).finally(() => {
@@ -231,7 +248,7 @@
           observer.unobserve(card);
         }
       },
-      { rootMargin: '240px 0px' }
+      { rootMargin: '260px 0px' }
     );
   }
 
@@ -291,7 +308,7 @@
       return `<span class="badge badge--draft" title="Запустіть scripts/check_glyphs.py на офіційному файлі">Перевірити гліфи</span>`;
     }
     if (!gc.has_all_ukrainian_letters) {
-      return `<span class="badge badge--glyph-fail" title="check_glyphs.py виявив відсутні українські літери у WOFF2 Fontsource — див. примітку">Увага: неповна укр. кирилиця</span>`;
+      return `<span class="badge badge--glyph-fail" title="check_glyphs.py виявив відсутні українські літери">Неповна кирилиця</span>`;
     }
     if (gc.has_u02bc_apostrophe) {
       const extras = [
@@ -302,7 +319,7 @@
         .join(' ');
       return `<span class="badge badge--glyph-ok" title="Перевірено check_glyphs.py: 33/33 + 33/33, ґ є і ї, U+02BC ʼ${extras ? ', ' + extras : ''}">ґ є і ї ʼ ✓${extras ? ' ' + extras : ''}</span>`;
     }
-    return `<span class="badge badge--glyph-warn" title="Усі 33/33 літери ґ є і ї та апостроф U+2019 (’) присутні, але U+02BC (ʼ) відсутній">ґ є і ї · ’ ✓ (без U+02BC)</span>`;
+    return `<span class="badge badge--glyph-warn" title="Усі 33/33 літери ґ є і ї та апостроф U+2019 (’) присутні, але U+02BC (ʼ) відсутній">ґ є і ї · ’ ✓</span>`;
   }
 
   function renderSourceLabel(font) {
@@ -326,7 +343,14 @@
   }
 
   function matchesNonTabFilters(font) {
-    if (state.verifiedOnly && font.status !== 'verified') return false;
+    const f = state.filters;
+    const gc = font.glyph_check || {};
+
+    if (f.verified && font.status !== 'verified') return false;
+    if (f.commercial && font.license.commercial_use !== true) return false;
+    if (f.u02bc && !gc.has_u02bc_apostrophe) return false;
+    if (f.hryvnia && !gc.has_hryvnia_u20b4) return false;
+    if (f.stress && !gc.has_stress_mark_u0301) return false;
 
     if (state.searchQuery) {
       const q = state.searchQuery.toLowerCase();
@@ -337,6 +361,7 @@
         font.country_of_origin || '',
         font.notes,
         font.best_for.join(' '),
+        (font.moods || []).join(' '),
         font.license.spdx,
       ]
         .join(' ')
@@ -351,12 +376,34 @@
     return matchesNonTabFilters(font) && matchesTab(font, state.activeTab);
   }
 
+  function hasAnyActiveFilter() {
+    return (
+      state.activeTab !== 'all' ||
+      Boolean(state.searchQuery) ||
+      state.sortBy !== 'default' ||
+      Object.values(state.filters).some(Boolean)
+    );
+  }
+
+  function sortFonts(list) {
+    if (state.sortBy === 'alpha') {
+      return [...list].sort((a, b) => a.family.localeCompare(b.family, 'uk'));
+    }
+    if (state.sortBy === 'newest') {
+      return [...list].sort((a, b) => (b.year || 0) - (a.year || 0));
+    }
+    if (state.sortBy === 'weights') {
+      return [...list].sort((a, b) => (b.weights?.length || 0) - (a.weights?.length || 0));
+    }
+    return list;
+  }
+
   function renderTabCounts() {
     const baseFonts = state.fonts.filter(matchesNonTabFilters);
     document.querySelectorAll('[data-tab-count]').forEach((el) => {
       const tabKey = el.dataset.tabCount || 'all';
       const n = baseFonts.filter((f) => matchesTab(f, tabKey)).length;
-      el.textContent = `(${n})`;
+      el.textContent = String(n);
     });
   }
 
@@ -364,6 +411,7 @@
     const container = document.getElementById('category-chart');
     if (!container) return;
 
+    const total = Math.max(state.fonts.length, 1);
     const uaFree = state.fonts.filter((f) => f.origin_group === 'ukrainian_free').length;
     const uaWeights = state.fonts.filter((f) => f.origin_group === 'ukrainian_free_weights').length;
     const globalFonts = state.fonts.filter((f) => f.origin_group === 'global_non_russian');
@@ -374,26 +422,27 @@
 
     const bars = [
       { label: 'Українські (повністю безкоштовні)', count: uaFree, cls: 'chart-row__fill--ua', tab: 'ukrainian-free' },
-      { label: 'Неросійські Sans-Serif / Variable', count: gSans, cls: 'chart-row__fill--global', tab: 'sans' },
-      { label: 'Українські (безкоштовні окремі ваги)', count: uaWeights, cls: 'chart-row__fill--ua-soft', tab: 'ukrainian-weights' },
-      { label: 'Неросійські Serif / Editorial / Slab', count: gSerif, cls: 'chart-row__fill--global-soft', tab: 'serif' },
-      { label: 'Неросійські Monospace (код і таблиці)', count: gMono, cls: 'chart-row__fill--global', tab: 'mono' },
-      { label: 'Неросійські Display / Pixel / Script', count: gDisplay, cls: 'chart-row__fill--global-soft', tab: 'display' },
+      { label: 'Міжнародні Sans-Serif / Variable', count: gSans, cls: 'chart-row__fill--global', tab: 'sans' },
+      { label: 'Українські (окремі безкоштовні ваги)', count: uaWeights, cls: 'chart-row__fill--ua-soft', tab: 'ukrainian-weights' },
+      { label: 'Міжнародні Serif / Editorial / Slab', count: gSerif, cls: 'chart-row__fill--global-soft', tab: 'serif' },
+      { label: 'Міжнародні Monospace (код і таблиці)', count: gMono, cls: 'chart-row__fill--global', tab: 'mono' },
+      { label: 'Міжнародні Display / Pixel / Script', count: gDisplay, cls: 'chart-row__fill--global-soft', tab: 'display' },
     ];
     const maxVal = Math.max(...bars.map((b) => b.count), 1);
 
     container.innerHTML = bars
-      .map(
-        (b) => `
+      .map((b) => {
+        const pct = Math.round((b.count / total) * 100);
+        return `
           <button type="button" class="chart-row" data-chart-tab="${b.tab}" title="Показати цю категорію в каталозі">
             <span class="chart-row__label">${escapeHtml(b.label)}</span>
+            <span class="chart-row__val">${b.count} · ${pct}%</span>
             <span class="chart-row__track">
               <span class="chart-row__fill ${b.cls}" style="width: ${(b.count / maxVal * 100).toFixed(1)}%; display: block;"></span>
             </span>
-            <span class="chart-row__val">${b.count}</span>
           </button>
-        `
-      )
+        `;
+      })
       .join('');
   }
 
@@ -423,28 +472,37 @@
     renderTabCounts();
     const listEl = document.getElementById('specimen-list');
     const countEl = document.getElementById('result-count');
+    const resetBtn = document.getElementById('reset-filters-btn');
     if (!listEl) return;
 
-    const filtered = state.fonts.filter(matchesFilters);
+    const filtered = sortFonts(state.fonts.filter(matchesFilters));
     if (countEl) {
       countEl.textContent = `Показано ${filtered.length} із ${state.fonts.length}`;
     }
+    if (resetBtn) {
+      resetBtn.hidden = !hasAnyActiveFilter();
+    }
 
     if (!filtered.length) {
-      listEl.innerHTML = `<div class="specimen-card specimen-card--featured"><p class="sample-md">За запитом нічого не знайдено. Спробуйте змінити пошук або перемкнути вкладку.</p></div>`;
+      listEl.innerHTML = `
+        <div class="specimen-card specimen-card--featured">
+          <p class="sample-markers">За обраними фільтрами нічого не знайдено. Спробуйте змінити запит або натисніть «Скинути фільтри».</p>
+        </div>`;
       return;
     }
 
     initObserver();
-    const featuredIds = new Set(['fixel', 'road-ui', 'arsenal', 'unbounded']);
+    const featuredIds = new Set(['fixel', 'road-ui']);
+    const showFeatured =
+      state.activeTab === 'all' &&
+      !state.searchQuery &&
+      state.sortBy === 'default' &&
+      !Object.values(state.filters).some(Boolean);
 
     listEl.innerHTML = '';
     filtered.forEach((font, idx) => {
       const card = document.createElement('article');
-      const isFeatured =
-        featuredIds.has(font.id) &&
-        state.activeTab === 'all' &&
-        !state.searchQuery;
+      const isFeatured = showFeatured && featuredIds.has(font.id);
       const previewMode = font.preview ? font.preview.mode : 'manual_only';
       const isManual = previewMode === 'manual_only';
       const isStaticSvg = previewMode === 'static_specimen';
@@ -470,7 +528,7 @@
 
       const uaBadge =
         font.country_of_origin === 'Ukraine'
-          ? `<span class="badge badge--ua">Україна</span>`
+          ? `<span class="badge badge--ua">UA</span>`
           : '';
       const weightsBadge =
         font.origin_group === 'ukrainian_free_weights'
@@ -484,42 +542,41 @@
             ? ' · перевірити'
             : '';
       const licBadge = `<span class="badge badge--license">${escapeHtml(font.license.spdx)}${licSuffix}</span>`;
+      const svgBadge = isStaticSvg
+        ? `<span class="badge badge--svg" title="Векторний зразок для закритої ліцензії">SVG</span>`
+        : '';
 
       const familyCss = font.preview && font.preview.font_family_css ? font.preview.font_family_css : font.fallback_stack;
-      const sampleBody = isManual
+      const sampleBody = isStaticSvg
         ? `
-          <div class="specimen-dossier">
-            <p class="specimen-dossier__title">Самохостинг WOFF2 · Файли не розміщуються на сторонньому CDN</p>
-            ${font.free_weights_note ? `<p class="specimen-dossier__weights">Безкоштовно: ${escapeHtml(font.free_weights_note)}</p>` : ''}
-            <p class="specimen-dossier__text">${escapeHtml(font.notes)}</p>
+          <div class="specimen-static">
+            <div
+              class="specimen-svg-slot"
+              role="img"
+              aria-label="${escapeAttr(`Векторний зразок шрифту ${font.family}: ${font.preview.specimen_text || DEFAULT_PANGRAM}`)}"
+              data-specimen-alt="${escapeAttr(`Зразок шрифту ${font.family}`)}"
+            ></div>
+            <div class="specimen-static__caption">
+              <span>Векторний SVG-зразок · Локальний самохостинг</span>
+              ${font.free_weights_note ? `<span class="specimen-static__weights">Безкоштовно: ${escapeHtml(font.free_weights_note)}</span>` : ''}
+            </div>
           </div>
         `
-        : isStaticSvg
-          ? `
-            <div class="specimen-static">
-              <div
-                class="specimen-svg-slot"
-                role="img"
-                aria-label="${escapeAttr(`Векторний зразок шрифту ${font.family}: ${font.preview.specimen_text || DEFAULT_PANGRAM}`)}"
-                data-specimen-alt="${escapeAttr(`Зразок шрифту ${font.family}`)}"
-              ></div>
-              <div class="specimen-static__caption">
-                <span>Векторний зразок (SVG) · Ліцензія вимагає самохостинг із офіційного джерела</span>
-                ${font.free_weights_note ? `<span class="specimen-static__weights">Безкоштовно: ${escapeHtml(font.free_weights_note)}</span>` : ''}
-              </div>
-            </div>
-          `
-          : `
-            <div class="specimen-stage" style="font-family: ${escapeAttr(familyCss)};">
-              <p class="sample-xl" data-sample-text>${escapeHtml(state.sampleText)}</p>
-              <p class="sample-md" data-sample-text>${escapeHtml(state.sampleText)}</p>
-              <p class="sample-sm">Аа Бб Вв Гг Ґґ Дд Ее Єє Жж Зз Ии Іі Її Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш Щщ Ьь Юю Яя · ʼ ’ «» — ₴</p>
-            </div>
-          `;
+        : `
+          <div class="specimen-stage" style="font-family: ${escapeAttr(familyCss)};">
+            <p class="sample-xl" data-sample-text>${escapeHtml(state.sampleText)}</p>
+            <p class="sample-markers">Ґґ Єє Іі Її · ʼ ’ «» — ₴ · 0123456789</p>
+          </div>
+        `;
 
-      const pairNames = font.pairs_with
-        .map((pid) => state.fonts.find((f) => f.id === pid)?.family || pid)
-        .join(', ');
+      const pairButtons = (font.pairs_with || [])
+        .slice(0, 4)
+        .map((pid) => {
+          const target = state.fonts.find((f) => f.id === pid);
+          const label = target ? target.family : pid;
+          return `<button type="button" class="pair-pill" data-inspect-font="${escapeAttr(pid)}" title="Відкрити інспектор «${escapeAttr(label)}»">${escapeHtml(label)}</button>`;
+        })
+        .join('');
 
       card.innerHTML = `
         <div>
@@ -527,7 +584,7 @@
             <div>
               <div class="specimen-card__id-line">
                 <span class="specimen-num">${indexLabel}</span>
-                <h2 class="specimen-name">${escapeHtml(font.family)}</h2>
+                <button type="button" class="specimen-name-btn" data-inspect-font="${escapeAttr(font.id)}">${escapeHtml(font.family)}</button>
                 ${uaBadge}
                 ${weightsBadge}
               </div>
@@ -537,24 +594,28 @@
               ${catBadge}
               ${renderGlyphBadge(font)}
               ${licBadge}
+              ${svgBadge}
             </div>
           </div>
 
           ${sampleBody}
 
           <div class="specimen-meta">
-            <span><strong>Найкраще для:</strong> ${escapeHtml(font.best_for.slice(0, 2).join(', '))}</span>
-            ${pairNames ? `<span><strong>Пари:</strong> ${escapeHtml(pairNames)}</span>` : ''}
+            <span><strong>Для чого:</strong> ${escapeHtml(font.best_for.slice(0, 2).join(', '))}</span>
+            ${pairButtons ? `<div class="specimen-pairs"><strong>Пари:</strong> ${pairButtons}</div>` : ''}
           </div>
         </div>
 
         <div class="specimen-card__footer">
           <div class="specimen-actions">
+            <button type="button" class="btn btn--ghost btn--small" data-inspect-font="${escapeAttr(font.id)}">
+              Деталі й гліфи
+            </button>
             <button type="button" class="btn btn--secondary btn--small" data-copy-css="${escapeAttr(font.id)}">
-              Скопіювати CSS
+              CSS
             </button>
             <button type="button" class="btn btn--ghost btn--small" data-copy-prompt="${escapeAttr(font.id)}">
-              Підказка для агента
+              Промпт
             </button>
           </div>
           <a
@@ -580,6 +641,201 @@
     });
   }
 
+  function openInspector(fontId) {
+    const font = state.fonts.find((f) => f.id === fontId);
+    const dialog = document.getElementById('font-modal');
+    if (!font || !dialog) return;
+
+    state.activeModalFontId = font.id;
+    state.activeSnippetTab = 'css';
+
+    document.getElementById('inspector-title').textContent = font.family;
+
+    const designerLine = [
+      font.designers.join(', '),
+      font.foundry || null,
+      font.country_of_origin || null,
+      font.year ? String(font.year) : null,
+      font.weights?.length ? `Ваги: ${font.weights.join(', ')}` : null,
+    ]
+      .filter(Boolean)
+      .join(' · ');
+    document.getElementById('inspector-byline').textContent = designerLine;
+
+    const badgesEl = document.getElementById('inspector-badges');
+    const uaBadge = font.country_of_origin === 'Ukraine' ? `<span class="badge badge--ua">Україна</span>` : '';
+    const catBadge = `<span class="badge badge--license">${CATEGORY_LABELS_UK[font.category] || font.category}</span>`;
+    const licBadge = `<span class="badge badge--license">${escapeHtml(font.license.spdx)}</span>`;
+    badgesEl.innerHTML = `${uaBadge}${catBadge}${renderGlyphBadge(font)}${licBadge}`;
+
+    const preview = font.preview || {};
+    const isStaticSvg = preview.mode === 'static_specimen';
+    const familyCss = preview.font_family_css || font.fallback_stack;
+
+    const gc = font.glyph_check;
+    const glyphRows = gc
+      ? [
+          {
+            label: '33+33 літер (ҐЄІЇ)',
+            ok: gc.has_all_ukrainian_letters,
+            val: gc.has_all_ukrainian_letters ? 'Так ✓' : 'Неповні ✕',
+            cls: gc.has_all_ukrainian_letters ? 'glyph-cell--ok' : 'glyph-cell--fail',
+          },
+          {
+            label: 'Апостроф ʼ (U+02BC)',
+            ok: gc.has_u02bc_apostrophe,
+            val: gc.has_u02bc_apostrophe ? 'Є ✓' : 'Немає',
+            cls: gc.has_u02bc_apostrophe ? 'glyph-cell--ok' : 'glyph-cell--warn',
+          },
+          {
+            label: 'Апостроф ’ (U+2019)',
+            ok: gc.has_u2019_apostrophe,
+            val: gc.has_u2019_apostrophe ? 'Є ✓' : 'Немає',
+            cls: gc.has_u2019_apostrophe ? 'glyph-cell--ok' : 'glyph-cell--warn',
+          },
+          {
+            label: 'Гривня ₴ (U+20B4)',
+            ok: gc.has_hryvnia_u20b4,
+            val: gc.has_hryvnia_u20b4 ? 'Є ✓' : 'Немає',
+            cls: gc.has_hryvnia_u20b4 ? 'glyph-cell--ok' : 'glyph-cell--muted',
+          },
+          {
+            label: 'Наголос ́ (U+0301)',
+            ok: gc.has_stress_mark_u0301,
+            val: gc.has_stress_mark_u0301 ? 'Є ✓' : 'Немає',
+            cls: gc.has_stress_mark_u0301 ? 'glyph-cell--ok' : 'glyph-cell--muted',
+          },
+          {
+            label: 'Статус каталогу',
+            ok: font.status === 'verified',
+            val: font.status === 'verified' ? 'verified' : 'draft',
+            cls: font.status === 'verified' ? 'glyph-cell--ok' : 'glyph-cell--warn',
+          },
+        ]
+      : [];
+
+    const commercialText =
+      font.license.commercial_use === true
+        ? 'Дозволено (підтвердити перед продом)'
+        : font.license.commercial_use === false
+          ? 'Лише некомерційне використання'
+          : 'Потребує перевірки ліцензії в архіві';
+
+    const pairButtons = (font.pairs_with || [])
+      .map((pid) => {
+        const target = state.fonts.find((f) => f.id === pid);
+        const label = target ? target.family : pid;
+        return `<button type="button" class="pair-pill" data-inspect-font="${escapeAttr(pid)}">${escapeHtml(label)}</button>`;
+      })
+      .join('');
+
+    const bodyEl = document.getElementById('inspector-body');
+    bodyEl.innerHTML = `
+      <div class="inspector__stage">
+        ${
+          isStaticSvg
+            ? `
+              <div class="specimen-static">
+                <div class="specimen-svg-slot" data-specimen-alt="${escapeAttr(`Зразок шрифту ${font.family}`)}"></div>
+                <div class="specimen-static__caption">
+                  <span>Векторний SVG-зразок (ліцензія забороняє сторонній CDN — підключайте локально WOFF2)</span>
+                  ${font.free_weights_note ? `<span class="specimen-static__weights">Безкоштовно: ${escapeHtml(font.free_weights_note)}</span>` : ''}
+                </div>
+              </div>
+            `
+            : `
+              <textarea
+                class="inspector__live-input"
+                id="inspector-live-input"
+                style="font-family: ${escapeAttr(familyCss)};"
+                aria-label="Редагувати зразок тексту"
+                spellcheck="false"
+              >${escapeHtml(state.sampleText)}</textarea>
+              <p class="inspector__alphabet" style="font-family: ${escapeAttr(familyCss)};">
+                Аа Бб Вв Гг Ґґ Дд Ее Єє Жж Зз Ии Іі Її Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш Щщ Ьь Юю Яя<br />
+                0123456789 · ʼ ’ «» „“ — – ₴ · на́голос, мʼята, ґанок
+              </p>
+            `
+        }
+      </div>
+
+      <div class="inspector__grid">
+        <div class="inspector__panel">
+          <h3>Бінарна перевірка check_glyphs.py</h3>
+          <div class="glyph-matrix">
+            ${glyphRows
+              .map(
+                (r) =>
+                  `<div class="glyph-cell ${r.cls}"><span>${escapeHtml(r.label)}</span><strong>${escapeHtml(r.val)}</strong></div>`
+              )
+              .join('')}
+          </div>
+          ${
+            gc
+              ? `<p><small>Перевірено: ${escapeHtml(gc.checked_date || '—')} · <code>${escapeHtml(gc.checked_source || '—')}</code></small></p>`
+              : `<p>Запустіть <code>python3 scripts/check_glyphs.py</code> на офіційному файлі шрифту.</p>`
+          }
+        </div>
+
+        <div class="inspector__panel">
+          <h3>Ліцензія та примітки</h3>
+          <p><strong>Ліцензія:</strong> ${escapeHtml(font.license.spdx)} — ${escapeHtml(commercialText)}.</p>
+          ${font.free_weights_note ? `<p><strong>Безкоштовні ваги:</strong> ${escapeHtml(font.free_weights_note)}</p>` : ''}
+          <p>${escapeHtml(font.license.notes || font.notes)}</p>
+          ${font.notes && font.notes !== font.license.notes ? `<p>${escapeHtml(font.notes)}</p>` : ''}
+        </div>
+      </div>
+
+      <div class="inspector__panel">
+        <h3>Призначення та поєднання</h3>
+        <p><strong>Найкраще для:</strong> ${escapeHtml(font.best_for.join(', '))}</p>
+        ${font.avoid_for?.length ? `<p><strong>Краще уникати для:</strong> ${escapeHtml(font.avoid_for.join(', '))}</p>` : ''}
+        ${pairButtons ? `<div class="specimen-pairs"><strong>Рекомендовані пари:</strong> ${pairButtons}</div>` : ''}
+      </div>
+
+      <div class="inspector__snippet-box">
+        <div class="inspector__snippet-bar">
+          <div class="inspector__snippet-tabs" role="tablist">
+            <button type="button" class="comp-tab is-active" data-snippet-tab="css" role="tab" aria-selected="true">@font-face CSS</button>
+            <button type="button" class="comp-tab" data-snippet-tab="prompt" role="tab" aria-selected="false">Промпт для агента</button>
+          </div>
+          <button type="button" class="code-box__copy" id="inspector-copy-snippet">Скопіювати</button>
+        </div>
+        <pre class="inspector__snippet-pre"><code id="inspector-snippet-code">${escapeHtml(buildCssSnippet(font))}</code></pre>
+      </div>
+
+      <div class="inspector__links">
+        <a class="source-link" href="${escapeAttr(font.sources[0].url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(renderSourceLabel(font))}</a>
+        ${
+          font.license.license_url
+            ? `<a class="source-link" href="${escapeAttr(font.license.license_url)}" target="_blank" rel="noopener noreferrer">Сторінка ліцензії ↗</a>`
+            : ''
+        }
+      </div>
+    `;
+
+    loadPreviewForFont(font, bodyEl);
+
+    if (!dialog.open) {
+      dialog.showModal();
+    }
+  }
+
+  function updateInspectorSnippet(tab) {
+    const font = state.fonts.find((f) => f.id === state.activeModalFontId);
+    if (!font) return;
+    state.activeSnippetTab = tab;
+    const codeEl = document.getElementById('inspector-snippet-code');
+    if (codeEl) {
+      codeEl.textContent = tab === 'prompt' ? buildAgentPrompt(font) : buildCssSnippet(font);
+    }
+    document.querySelectorAll('[data-snippet-tab]').forEach((btn) => {
+      const active = btn.dataset.snippetTab === tab;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-selected', String(active));
+    });
+  }
+
   function selectTab(tabKey) {
     state.activeTab = tabKey || 'all';
     document.querySelectorAll('.cat-tab').forEach((t) => {
@@ -590,11 +846,37 @@
     renderCards();
   }
 
+  function resetAllFilters() {
+    state.activeTab = 'all';
+    state.searchQuery = '';
+    state.sortBy = 'default';
+    Object.keys(state.filters).forEach((k) => {
+      state.filters[k] = false;
+    });
+
+    const search = document.getElementById('search-input');
+    if (search) search.value = '';
+    const sort = document.getElementById('sort-select');
+    if (sort) sort.value = 'default';
+
+    document.querySelectorAll('.filter-pill').forEach((pill) => {
+      pill.classList.remove('is-active');
+      pill.setAttribute('aria-pressed', 'false');
+    });
+
+    selectTab('all');
+  }
+
   function updateLiveSampleText(newText) {
     state.sampleText = newText.trim() || DEFAULT_PANGRAM;
     document.querySelectorAll('[data-sample-text]').forEach((el) => {
       el.textContent = state.sampleText;
     });
+    const presetSelect = document.getElementById('preset-select');
+    if (presetSelect) {
+      const matching = [...presetSelect.options].some((o) => o.value === state.sampleText);
+      if (matching) presetSelect.value = state.sampleText;
+    }
   }
 
   function renderComparator(scenarioKey) {
@@ -611,7 +893,7 @@
     document.getElementById('after-stage').innerHTML = scenario.afterHtml;
     document.getElementById('after-note').textContent = scenario.afterNote;
 
-    document.querySelectorAll('.comp-tab').forEach((btn) => {
+    document.querySelectorAll('.comparator .comp-tab').forEach((btn) => {
       const active = btn.dataset.scenario === scenarioKey;
       btn.classList.toggle('is-active', active);
       btn.setAttribute('aria-selected', String(active));
@@ -635,7 +917,9 @@
   function applyTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
     const label = document.getElementById('theme-label');
+    const glyph = document.getElementById('theme-glyph');
     if (label) label.textContent = theme === 'dark' ? 'Світла' : 'Темна';
+    if (glyph) glyph.textContent = theme === 'dark' ? '☀' : '☾';
   }
 
   function escapeHtml(str) {
@@ -654,6 +938,10 @@
   function bindEvents() {
     const input = document.getElementById('sample-input');
     const search = document.getElementById('search-input');
+    const sizeSlider = document.getElementById('size-slider');
+    const sizeOutput = document.getElementById('size-output');
+    const sortSelect = document.getElementById('sort-select');
+    const dialog = document.getElementById('font-modal');
 
     input?.addEventListener('input', (e) => updateLiveSampleText(e.target.value));
     search?.addEventListener('input', (e) => {
@@ -661,22 +949,40 @@
       renderCards();
     });
 
-    document.getElementById('reset-sample')?.addEventListener('click', () => {
-      if (input) input.value = DEFAULT_PANGRAM;
-      updateLiveSampleText(DEFAULT_PANGRAM);
+    sizeSlider?.addEventListener('input', (e) => {
+      const px = Number(e.target.value) || 32;
+      state.specimenSize = px;
+      document.documentElement.style.setProperty('--specimen-size', `${px}px`);
+      if (sizeOutput) sizeOutput.textContent = `${px}px`;
     });
 
-    document.querySelectorAll('.preset-chip').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const text = btn.dataset.text || DEFAULT_PANGRAM;
-        if (input) input.value = text;
-        updateLiveSampleText(text);
-      });
+    sortSelect?.addEventListener('change', (e) => {
+      state.sortBy = e.target.value || 'default';
+      renderCards();
+    });
+
+    document.getElementById('preset-select')?.addEventListener('change', (e) => {
+      const text = e.target.value || DEFAULT_PANGRAM;
+      if (input) input.value = text;
+      updateLiveSampleText(text);
     });
 
     document.querySelectorAll('.cat-tab').forEach((tab) => {
       tab.addEventListener('click', () => selectTab(tab.dataset.tab));
     });
+
+    document.querySelectorAll('.filter-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        const key = pill.dataset.filter;
+        if (!key || !(key in state.filters)) return;
+        state.filters[key] = !state.filters[key];
+        pill.classList.toggle('is-active', state.filters[key]);
+        pill.setAttribute('aria-pressed', String(state.filters[key]));
+        renderCards();
+      });
+    });
+
+    document.getElementById('reset-filters-btn')?.addEventListener('click', resetAllFilters);
 
     document.getElementById('category-chart')?.addEventListener('click', (e) => {
       const row = e.target.closest('[data-chart-tab]');
@@ -687,21 +993,40 @@
       document.getElementById('catalog')?.scrollIntoView({ behavior: 'smooth' });
     });
 
-    document.querySelectorAll('[data-quick-search]').forEach((link) => {
-      link.addEventListener('click', () => {
-        const q = link.dataset.quickSearch || '';
+    document.querySelectorAll('[data-quick-search]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const q = btn.dataset.quickSearch || '';
         state.searchQuery = q;
         if (search) search.value = q;
         selectTab('all');
+        document.getElementById('catalog')?.scrollIntoView({ behavior: 'smooth' });
       });
     });
 
-    document.getElementById('verified-only')?.addEventListener('change', (e) => {
-      state.verifiedOnly = Boolean(e.target.checked);
-      renderCards();
+    document.querySelectorAll('[data-copy-pairing]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const prompt = PAIRING_PROMPTS[btn.dataset.copyPairing];
+        if (prompt) copyText(prompt, 'Промпт для пари скопійовано');
+      });
     });
 
-    document.getElementById('specimen-list')?.addEventListener('click', (e) => {
+    document.querySelectorAll('[data-copy-raw]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const raw = btn.dataset.copyRaw;
+        if (raw) copyText(raw, 'Команду скопійовано');
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      const inspectBtn = e.target.closest('[data-inspect-font]');
+      if (inspectBtn) {
+        const id = inspectBtn.dataset.inspectFont;
+        if (state.fonts.some((f) => f.id === id)) {
+          openInspector(id);
+        }
+        return;
+      }
+
       const cssBtn = e.target.closest('[data-copy-css]');
       if (cssBtn) {
         const font = state.fonts.find((f) => f.id === cssBtn.dataset.copyCss);
@@ -712,11 +1037,32 @@
       const promptBtn = e.target.closest('[data-copy-prompt]');
       if (promptBtn) {
         const font = state.fonts.find((f) => f.id === promptBtn.dataset.copyPrompt);
-        if (font) copyText(buildAgentPrompt(font), `Підказку для агента («${font.family}») скопійовано`);
+        if (font) copyText(buildAgentPrompt(font), `Промпт для «${font.family}» скопійовано`);
+        return;
+      }
+
+      const snippetTab = e.target.closest('[data-snippet-tab]');
+      if (snippetTab) {
+        updateInspectorSnippet(snippetTab.dataset.snippetTab);
+        return;
+      }
+
+      if (e.target.closest('#inspector-copy-snippet')) {
+        const codeEl = document.getElementById('inspector-snippet-code');
+        const font = state.fonts.find((f) => f.id === state.activeModalFontId);
+        if (codeEl && font) {
+          const label = state.activeSnippetTab === 'prompt' ? 'Промпт' : 'CSS';
+          copyText(codeEl.textContent, `${label} для «${font.family}» скопійовано`);
+        }
       }
     });
 
-    document.querySelectorAll('.comp-tab').forEach((btn) => {
+    document.getElementById('inspector-close')?.addEventListener('click', () => dialog?.close());
+    dialog?.addEventListener('click', (e) => {
+      if (e.target === dialog) dialog.close();
+    });
+
+    document.querySelectorAll('.comparator .comp-tab').forEach((btn) => {
       btn.addEventListener('click', () => renderComparator(btn.dataset.scenario));
     });
 
@@ -734,7 +1080,7 @@
     renderComparator('tech');
 
     try {
-      const res = await fetch('./data/fonts.json?v=2.3.0');
+      const res = await fetch('./data/fonts.json?v=2.4.1');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const catalog = await res.json();
       state.fonts = catalog.fonts || [];
