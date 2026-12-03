@@ -670,10 +670,20 @@
         "ibm-plex-mono"
       ],
       "notes": "Варіативний гротеск із супергарнітури Києва для сайтів, UI та айдентики (WOFF2 локально; CC BY-ND 4.0 — не змінювати файли).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Kyiv*Type Sans', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/kyiv-type-sans/KyivTypeSans-Regular.woff2",
+        "font_family_css": "'Kyiv*Type Sans', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:KyivTypeSans-Regular.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -751,10 +761,20 @@
         "road-ui"
       ],
       "notes": "Варіативна антиква з осями Weight/Contrast для медіа та брендингу (WOFF2 локально; CC BY-ND 4.0).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Kyiv*Type Serif', Georgia, 'Times New Roman', serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/kyiv-type-serif/KyivTypeSerif-Regular.woff2",
+        "font_family_css": "'Kyiv*Type Serif', serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:KyivTypeSerif-Regular.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -833,10 +853,20 @@
         "fixel"
       ],
       "notes": "Заголовкова підродина для hero-екранів, афіш та акцентних цифр (WOFF2 локально; CC BY-ND 4.0).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Kyiv*Type Titling', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/kyiv-type-titling/KyivTypeTitling-Regular.woff2",
+        "font_family_css": "'Kyiv*Type Titling', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:KyivTypeTitling-Regular.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -907,10 +937,20 @@
         "volja"
       ],
       "notes": "12+ накреслень (текстові + акцидентний Head); чистий стиль для сервісів і платформ (OTF→WOFF2 локально; перевіряйте умови CC BY 4.0 у завантаженому архіві).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'e-Ukraine (та Head)', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/e-ukraine/e-Ukraine-Regular.woff2",
+        "font_family_css": "'e-Ukraine (та Head)', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:e-Ukraine-Regular.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -980,10 +1020,20 @@
         "nyght-serif"
       ],
       "notes": "5 ваг, округлений гротеск для UI (не плутати з Google Font австралійця Wei Huang). Безкоштовна комерційна ліцензія — перевірте архів перед продом.",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Work Sans (TsankoType)', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/work-sans-tsanko.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:WorkSans-Regular.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1055,10 +1105,20 @@
         "ibm-plex-mono"
       ],
       "notes": "4 накреслення (Regular–Bold + Symbols) для навігації, UI та коротких текстів (самохостинг WOFF2).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Mariupol', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/mariupol.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Mariupol-Regular.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1203,10 +1263,20 @@
         "arsenal"
       ],
       "notes": "До 10 накреслень; сучасна контрастна антиква для журналів, моди та заголовків (SIL OFL 1.1, готові WOFF2).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Nyght Serif', Georgia, 'Times New Roman', serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/nyght-serif/NyghtSerif-Regular.woff2",
+        "font_family_css": "'Nyght Serif', serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:NyghtSerif-Regular.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1281,10 +1351,20 @@
         "road-ui"
       ],
       "notes": "4 накреслення на спадщині Нарбута й Чебаника; для заголовків і представницьких блоків. Лише Zakon Text у відкритій беті (Decor і Letterpress — закрита ліцензія); уточнюйте комерційний веб у ліцензії архіву.",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Zakon Text (бета)', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/zakon-text.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Zakon-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1357,10 +1437,20 @@
         "ibm-plex-mono"
       ],
       "notes": "Експериментальний модульний шрифт для промолендінгів, афіш та артпроєктів (SIL OFL 1.1, самохостинг).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Murs Memes', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/murs-memes/MursMemes-WideDark.woff2",
+        "font_family_css": "'Murs Memes', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:MursMemes-WideDark.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1590,10 +1680,20 @@
         "ibm-plex-mono"
       ],
       "notes": "692 гліфи, лігатури та стрілки; широкі масивні заголовки й брендинг (SIL OFL 1.1, самохостинг).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Murs Gothic Wide Dark', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/murs-gothic-wide-dark/MursGothic-WideDark.woff2",
+        "font_family_css": "'Murs Gothic Wide Dark', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:MursGothic-WideDark.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1739,10 +1839,20 @@
         "ibm-plex-mono"
       ],
       "notes": "Моноширинний в естетиці 1980-х для геймінгових, IT- і креативних заголовків (SIL OFL 1.1, самохостинг).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Brinky Mono', ui-monospace, SFMono-Regular, Menlo, monospace"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/brinky-mono/BrinkyMono-Basic.woff2",
+        "font_family_css": "'Brinky Mono', monospace"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:BrinkyMono-Basic.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1814,10 +1924,20 @@
         "road-ui"
       ],
       "notes": "20 стилістичних сетів різних епох українського мистецтва для культурних і бренд-сайтів (CC BY-ND 4.0 — без модифікації файлів).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'NAMU Pro', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/namu-pro/NAMU-Pro.woff2",
+        "font_family_css": "'NAMU Pro', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:NAMU-Pro.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1887,10 +2007,20 @@
         "zakon-text"
       ],
       "notes": "4 накреслення (1400–1850) для музейних, видавничих і культурних проєктів (CC BY-ND 4.0).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'NAMU Old Style', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/namu-old-style/NAMU-1750.woff2",
+        "font_family_css": "'NAMU Old Style', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:NAMU-1750.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1960,10 +2090,20 @@
         "nyght-serif"
       ],
       "notes": "Накреслення 1910 у стилі модерн для акцентних заголовків і афіш (CC BY-ND 4.0).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'NAMU Art Nouveau', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/namu-art-nouveau/NAMU-1910.woff2",
+        "font_family_css": "'NAMU Art Nouveau', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:NAMU-1910.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -2033,10 +2173,20 @@
         "arsenal"
       ],
       "notes": "3 накреслення (1930, 1960, 1990) для лендінгів, інфографіки та навігації (CC BY-ND 4.0).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'NAMU Modernism', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/namu-modernism/NAMU-1990.woff2",
+        "font_family_css": "'NAMU Modernism', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:NAMU-1990.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -2107,10 +2257,20 @@
         "arsenal"
       ],
       "notes": "Геометричний гротеск з елементами скоропису для туристичних і бренд-сайтів (SIL OFL, самохостинг).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Kyiv Region Type', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/kyiv-region-type/KyivRegion-Regular.woff2",
+        "font_family_css": "'Kyiv Region Type', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:KyivRegion-Regular.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -2181,10 +2341,20 @@
         "road-ui"
       ],
       "notes": "Смугастий геометричний Black для великих hero-заголовків і постерів (CC BY-ND 4.0, укр. + англ.).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'DR Refunk FREE', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/dr-refunk-free/Refunk-BlackFree.woff2",
+        "font_family_css": "'DR Refunk FREE', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Refunk-BlackFree.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -2556,10 +2726,20 @@
         "mariupol"
       ],
       "notes": "Урбаністичний акцидентний шрифт для обкладинок і креативних промоблоків (безкоштовна комерційна).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Kharkiv Tone', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/kharkiv-tone.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Kharkiv Tone 04.10.2020.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -2632,10 +2812,20 @@
         "mariupol"
       ],
       "notes": "Акцидентний зі зворотним контрастом, натхненний архітектурою Славутича (безкоштовна комерційна, із забороною використання в РФ).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Misto Font', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/misto.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Misto.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": false,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": false
       }
     },
     {
@@ -2708,10 +2898,20 @@
         "ibm-plex-mono"
       ],
       "notes": "Масивний заголовковий шрифт; оновлений Ermilov Pro (2025) є платним.",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Ermilov (Bold)', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/ermilov.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Ermilov.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": false
       }
     },
     {
@@ -3006,10 +3206,20 @@
         "brygada-1918"
       ],
       "notes": "Реконструкція українського скоропису 1718 р. для історичних і музейних сайтів (безкоштовна комерційна, OTF).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Козіяр (Koziyar)', cursive"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/koziyar.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Koziyar.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -3080,10 +3290,20 @@
         "zakon-text"
       ],
       "notes": "Національна абетка в сучасній оцифровці (14+ гарнітур) для культурних і видавничих сайтів (CC BY-SA 4.0).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Rutenia (серія)', Georgia, 'Times New Roman', serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/rutenia/Rutenia2008VasylChebanyk.woff2",
+        "font_family_css": "'Rutenia (серія)', serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Rutenia2008VasylChebanyk.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": false
       }
     },
     {
@@ -3595,10 +3815,20 @@
         "arsenal"
       ],
       "notes": "Естетичні заголовки, мода, культура, креативні студії (4 з 26 ваг під SIL OFL).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Mak', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@abfc5d9c2d739f345a4fee334b18581e5187c412/fonts/mak/MAK-bold.woff2",
+        "font_family_css": "'Mak', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:MAK-bold.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
