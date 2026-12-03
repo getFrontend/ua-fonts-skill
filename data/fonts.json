@@ -1187,10 +1187,20 @@
         "ibm-plex-mono"
       ],
       "notes": "Інтерфейси, навігація, інфографіка та середні текстові блоки (Regular під SIL OFL; версія Pro платна).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Mars Type', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@af52279b02374c9bdade96a101fd96653a946363/fonts/mars-type/marstype_regular_w.woff2",
+        "font_family_css": "'Mars Type', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:marstype_regular_w.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1522,10 +1532,20 @@
         "arsenal"
       ],
       "notes": "Roman, Blueline, Sport, Botanical, Xarkiv — яскраві заголовки й культурні спецпроєкти (безкоштовно для українців; перевіряйте умови ліцензії).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'KTF Metro (5 гарнітур)', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/ktf-metro.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:KTFMetro-Roman.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -3377,8 +3397,18 @@
       "notes": "Шкільні прописи (Regular і Bold) для освітніх платформ і дитячих сайтів.",
       "status": "draft",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Propysy', cursive"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/propysy.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Propysy-Regular.otf",
+        "has_all_ukrainian_letters": false,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
