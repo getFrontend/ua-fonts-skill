@@ -1,6 +1,6 @@
 # Ukrainian Type (`ukrainian-type`)
 
-**Open-source Agent Skill і каталог зі 147 перевірених вебшрифтів (62 українських + 85 неросійських), який вчить ШІ-агентів підбирати, перевіряти й інтегрувати автентичну українську типографіку замість шаблонних або російських кирилізацій.**
+**Open-source Agent Skill і каталог зі 148 перевірених вебшрифтів (63 українських + 85 неросійських), який вчить ШІ-агентів підбирати, перевіряти й інтегрувати автентичну українську типографіку замість шаблонних або російських кирилізацій.**
 
 [English version (README.md)](README.md) · [Інтерактивна галерея (GitHub Pages)](https://getfrontend.github.io/ua-fonts-skill/) · [Специфікація Agent Skills](https://agentskills.io/specification)
 
@@ -13,7 +13,7 @@
 Коли ви просите ШІ-агента створити сайт, бренд, афішу чи документ українською мовою, він зазвичай бере **Roboto, Montserrat, PT Sans, JetBrains Mono, Caveat або Inter**:
 
 - Багато популярних шрифтів Google Fonts мають західного автора латиниці, але їхню кирилицю малювали чи консультували російські студії (**ParaType**, **Cyreal / Alexei Vanyashin**, **CSTM Fonts**, **Jovanny Lemonad**, **Denis Masharov**).
-- Існуючі інструменти не знають про **62 українські шрифти** (**Fixel, Road UI, Road UA, Arsenal, Arsenal SC, Kyiv\*Type, e-Ukraine, Nyght Serif, Zakon Text, KTF Metro, UAF Memory, NAMU, Volja, Kharkiv Tone, Misto, Ermilov, Kobzar KS, Козіяр, Rutenia, Propysy** та 23 сімейства з безкоштовними вагами).
+- Існуючі інструменти не знають про **63 українські шрифти** (**Fixel, Road UI, Road UA, Proba Nav2, Arsenal, Arsenal SC, Kyiv\*Type, e-Ukraine, Nyght Serif, Zakon Text, KTF Metro, UAF Memory, NAMU, Volja, Kharkiv Tone, Misto, Ermilov, Kobzar KS, Козіяр, Rutenia, Propysy** та 23 сімейства з безкоштовними вагами).
 - Навіть серед шрифтів Google Fonts із позначкою «Cyrillic» частина не містить `Є, І, Ї, Ґ` — наш автоматичний бінарний аудит через `check_glyphs.py` виявив 10 таких пакетів WOFF2.
 
 ## Що всередині
@@ -21,10 +21,11 @@
 Репозиторій **не зберігає жодного шрифтового файлу**:
 
 1. **`SKILL.md`** — 9-крокова процедура за стандартом [Agent Skills](https://agentskills.io/specification) із правилами фільтрації РФ-сліду, `CC BY-ND 4.0` та самохостингу WOFF2.
-2. **`data/fonts.json`** — **147 гарнітур** (`39` повністю безкоштовних українських + `23` українські з безкоштовними окремими вагами + `85` перевірених неросійських світових), з яких **80 програмно перевірені** на реальних файлах WOFF2, плюс структуровані `exclusions[]` і `references[]`.
+2. **`data/fonts.json`** — **148 гарнітур** (`40` повністю безкоштовних українських + `23` українські з безкоштовними окремими вагами + `85` перевірених неросійських світових), з яких **81 програмно перевірена** на реальних файлах WOFF2, плюс структуровані `exclusions[]` і `references[]`.
 3. **`scripts/check_glyphs.py`** — перевіряє реальні TTF, OTF, WOFF, WOFF2 і змінні шрифти на всі 33+33 літери української абетки (`Ґ/ґ`, `Є/є`, `І/і`, `Ї/ї`), апострофи (`U+02BC`, `U+2019`), лапки (`«»`, `„“`), тире (`—`, `–`), наголос (`U+0301`) і гривню (`₴`).
 4. **`scripts/validate_catalog.py`** — перевіряє JSON-схему, `source_url`, канонічність джерел, чорний список дзеркал і правило `verified_by_human`.
-5. **`index.html` + `gallery/`** — статична галерея на GitHub Pages із діаграмою розподілу 147 шрифтів, швидкими рекомендаціями на 2026–2027 роки, пошуком, тестером тексту, ледачим CDN-підвантаженням, блоком виключень і джерелами.
+5. **`scripts/build_previews.py`** — генератор превʼю для галереї (Варіант А): готує WOFF2 в окремий відкритий CDN-репо для ліцензій `OFL-1.1` / `CC-BY*` (без модифікації `CC-BY-ND-4.0`), рендерить векторні SVG-зразки для решти ліцензій і проганяє `check_glyphs.py`.
+6. **`index.html` + `gallery/`** — статична галерея на GitHub Pages із діаграмою розподілу 148 шрифтів, швидкими рекомендаціями на 2026–2027 роки, пошуком, тестером тексту, ледачим CDN- та SVG-підвантаженням, блоком виключень і джерелами.
 
 ---
 
@@ -54,12 +55,23 @@ git clone --depth 1 https://github.com/getFrontend/ua-fonts-skill.git .claude/sk
 git clone --depth 1 https://github.com/getFrontend/ua-fonts-skill.git ~/.claude/skills/ukrainian-type
 ```
 
-### Скрипти перевірки (Python)
+### Скрипти перевірки та генерації превʼю (Python)
 
 ```bash
 pip install -r requirements.txt
 python3 scripts/check_glyphs.py path/to/font.woff2
 python3 scripts/validate_catalog.py
+
+# Список 57 шрифтів без превʼю (20 відкритих для CDN + 37 для SVG-зразків)
+python3 scripts/build_previews.py --list-targets
+
+# Обробка локально завантажених офіційних архівів
+python3 scripts/build_previews.py \
+  --input-dir ~/Downloads/ua-fonts \
+  --cdn-dir ../ua-fonts-cdn \
+  --cdn-repo getFrontend/ua-fonts-cdn \
+  --cdn-ref <COMMIT_SHA> \
+  --update-catalog
 ```
 
 ---

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://getfrontend.github.io/ua-fonts-skill/data/fonts.schema.json",
   "title": "Ukrainian Type Catalog Schema",
-  "description": "Curated metadata catalog of 147 Ukrainian-designed and verified non-Russian full-Cyrillic web fonts for AI coding agents. No font binaries are stored in this repository.",
+  "description": "Curated metadata catalog of 148 Ukrainian-designed and verified non-Russian full-Cyrillic web fonts for AI coding agents. No font binaries are stored in this repository.",
   "type": "object",
   "required": ["schema_version", "updated_at", "fonts"],
   "additionalProperties": false,
@@ -140,7 +140,7 @@
         "origin_group": {
           "type": "string",
           "enum": ["ukrainian_free", "ukrainian_free_weights", "global_non_russian"],
-          "description": "Catalog classification matching the 147-font audit (39 Ukrainian fully free, 23 Ukrainian free individual weights, 85 verified non-Russian global)."
+          "description": "Catalog classification matching the 148-font audit (40 Ukrainian fully free, 23 Ukrainian free individual weights, 85 verified non-Russian global)."
         },
         "free_weights_note": {
           "type": ["string", "null"],
@@ -312,11 +312,22 @@
           "properties": {
             "mode": {
               "type": "string",
-              "enum": ["fontsource_cdn", "jsdelivr_github", "manual_only"]
+              "enum": [
+                "fontsource_cdn",
+                "jsdelivr_github",
+                "gallery_cdn",
+                "static_specimen",
+                "manual_only"
+              ]
             },
             "css_url": { "$ref": "#/$defs/httpsUrl" },
             "woff2_url": { "$ref": "#/$defs/httpsUrl" },
-            "font_family_css": { "type": "string", "minLength": 1 }
+            "svg_url": {
+              "type": "string",
+              "pattern": "^(https://[^\\s]+|assets/specimens/[a-z0-9-]+\\.svg)$"
+            },
+            "font_family_css": { "type": "string", "minLength": 1 },
+            "specimen_text": { "type": "string", "minLength": 1 }
           }
         }
       }
