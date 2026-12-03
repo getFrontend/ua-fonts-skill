@@ -1187,10 +1187,20 @@
         "ibm-plex-mono"
       ],
       "notes": "Інтерфейси, навігація, інфографіка та середні текстові блоки (Regular під SIL OFL; версія Pro платна).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Mars Type', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@af52279b02374c9bdade96a101fd96653a946363/fonts/mars-type/marstype_regular_w.woff2",
+        "font_family_css": "'Mars Type', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:marstype_regular_w.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1522,10 +1532,20 @@
         "arsenal"
       ],
       "notes": "Roman, Blueline, Sport, Botanical, Xarkiv — яскраві заголовки й культурні спецпроєкти (безкоштовно для українців; перевіряйте умови ліцензії).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'KTF Metro (5 гарнітур)', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/ktf-metro.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:KTFMetro-Roman.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1605,10 +1625,20 @@
         "fixel"
       ],
       "notes": "Варіативний шрифт (осі Weight, Width, Ukrainity) для урочистих і меморіальних сайтів (CC BY-ND 4.0, самохостинг).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'UAF Memory', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@d1de18bcb8263a223c1297265bc9c14e8fd64b4d/fonts/uaf-memory/UAFMemory-CompactRegular.woff2",
+        "font_family_css": "'UAF Memory', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:UAFMemory-CompactRegular.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -1765,10 +1795,20 @@
         "ibm-plex-mono"
       ],
       "notes": "Трафаретний модульний гротеск (2 накреслення) для плакатів і банерів (SIL OFL 1.1, самохостинг).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'NASTUP (Basic, Soft)', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@d1de18bcb8263a223c1297265bc9c14e8fd64b4d/fonts/nastup/Nastup-Basic.woff2",
+        "font_family_css": "'NASTUP (Basic, Soft)', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Nastup-Basic.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -2428,10 +2468,20 @@
         "road-ui"
       ],
       "notes": "2 накреслення за літерацією Ніла Хасевича (офіційний церемонійний шрифт ЗСУ). Самохостинг WOFF2.",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Volja', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/volja.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:volja-regular_w.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": false
       }
     },
     {
@@ -2502,10 +2552,20 @@
         "fixel"
       ],
       "notes": "Виразний гліптальний Bold для заголовків, буквиць і патріотичних проєктів (без російської мови).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Holos', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/holos.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Holos-Bold.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": false
       }
     },
     {
@@ -2576,10 +2636,20 @@
         "arsenal"
       ],
       "notes": "Емоційні ігрові, театральні та промо-сторінки (безкоштовна ліцензія, укр./англ./нім.).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'IT Gaby Play', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/it-gaby-play.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:IT Gaby Play 2023.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": false
       }
     },
     {
@@ -2650,10 +2720,20 @@
         "road-ui"
       ],
       "notes": "Модульний шрифт на основі паперової аплікації для яскравих банерів і молодіжних сайтів.",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Kavun', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/kavun.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:AK-KAVUN-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": false
       }
     },
     {
@@ -2981,10 +3061,20 @@
         "fixel"
       ],
       "notes": "Декоративний геометричний брусковий шрифт для логотипів і коротких заголовків (лише прописні).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Lutsk Type', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/lutsk-type.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Lutsk-type-14-12-17.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": false
       }
     },
     {
@@ -3053,10 +3143,20 @@
         "arsenal"
       ],
       "notes": "Брусковий заголовковий шрифт для постерів і промо-лендінгів (самохостинг).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Lugatype', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/lugatype.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Tkachev - Lugatype.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": false
       }
     },
     {
@@ -3131,10 +3231,20 @@
         "bitter"
       ],
       "notes": "Імітація почерку Тараса Шевченка з лігатурами для цитат і культурних проєктів (OTF/WOFF2 локально).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Kobzar KS', cursive"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/kobzar-ks.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:KobzarKS_v1-020.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": false
       }
     },
     {
@@ -3377,8 +3487,18 @@
       "notes": "Шкільні прописи (Regular і Bold) для освітніх платформ і дитячих сайтів.",
       "status": "draft",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Propysy', cursive"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/propysy.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Propysy-Regular.otf",
+        "has_all_ukrainian_letters": false,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -3447,10 +3567,20 @@
         "fixel"
       ],
       "notes": "Повноцінна пара для основного тексту й заголовків медіа (безкоштовні 6 з 36 накреслень).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Anglecia Pro', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/anglecia-pro.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:AngleciaProText-Regular.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -3521,10 +3651,20 @@
         "road-ui"
       ],
       "notes": "Широкі виразні заголовки, логотипи й лендінги (безкоштовний 1 з 28: Grand Demi Desktop + Web).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Cy Grotesk Std', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/cy-grotesk-std.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:CyGroteskStd-GrandDemi.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -3595,10 +3735,20 @@
         "road-ui"
       ],
       "notes": "Масивний акцентний гротеск для hero-заголовків (безкоштовний 1 з 31: Grand Dark Desktop + Web).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Cy Grotesk', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/cy-grotesk.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:CyGrotesk-GrandDark.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -3668,10 +3818,20 @@
         "ibm-plex-mono"
       ],
       "notes": "Потужні заголовки, кнопки та великі акцентні цифри (безкоштовний 1 з 15: Display Heavy).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Prostir Sans', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/prostir-sans.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Prostirsans-DisplayHeavy.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -3740,10 +3900,20 @@
         "arsenal"
       ],
       "notes": "Мінімалістичні підзаголовки та контрастні акценти (безкоштовні Light і Bold під SIL OFL; без Regular).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Grunt Grotesk', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "gallery_cdn",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/getFrontend/ua-fonts-cdn@d1de18bcb8263a223c1297265bc9c14e8fd64b4d/fonts/grunt-grotesk/GruntGrotesk-Bold.woff2",
+        "font_family_css": "'Grunt Grotesk', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:GruntGrotesk-Bold.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -3899,10 +4069,20 @@
         "arsenal"
       ],
       "notes": "Стильні заголовки й короткі блоки (безкоштовні Regular і Bold без змін файлів; 50% із платних — на ЗСУ).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Irpin Type', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/irpin-type.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:IrpinType-Bold.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -3971,10 +4151,20 @@
         "road-ui"
       ],
       "notes": "Вишукані журнальні заголовки H1–H2, фешн і преміум-бренди (безкоштовні 2 з 18).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Fiorina Title', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/fiorina-title.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:FiorinaTitle-Light.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4043,10 +4233,20 @@
         "arsenal"
       ],
       "notes": "Делікатні підзаголовки, врізи й редакційні лонгріди (безкоштовні 2 з 18).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Fiorina Text', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/fiorina-text.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:FiorinaText-Light.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4117,10 +4317,20 @@
         "fixel"
       ],
       "notes": "Надконтрастні обкладинки й великі hero-заголовки (безкоштовні 2 з 18).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Fiorina Grande', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/fiorina-grande.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:FiorinaGrande-Light.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4189,10 +4399,20 @@
         "accia-piano"
       ],
       "notes": "Легкі підзаголовки й картки в парі з антиквами Accia (безкоштовні 2 з 16).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Accia Sans', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/accia-sans.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:AcciaSans-Light.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4261,10 +4481,20 @@
         "fixel"
       ],
       "notes": "Преміальний брендинг, заголовки та витончені описи (безкоштовні 2 з 16).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Accia Flare', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/accia-flare.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:AcciaFlare-Light.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4333,10 +4563,20 @@
         "arsenal"
       ],
       "notes": "Медіа, редакційні ліди та великі підписи (безкоштовні 2 з 16).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Accia Piano', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/accia-piano.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:AcciaPiano-Light.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4405,10 +4645,20 @@
         "arsenal"
       ],
       "notes": "Книжкові, освітні й журнальні вебпроєкти (безкоштовні 2 з 16).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Accia Moderato', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/accia-moderato.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:AcciaModerato-Light.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4477,10 +4727,20 @@
         "road-ui"
       ],
       "notes": "Виразні заголовки на культурних і ділових лендінгах (безкоштовні 2 з 16).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Accia Forte', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/accia-forte.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:AcciaForte-Light.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4550,10 +4810,20 @@
         "ibm-plex-mono"
       ],
       "notes": "Мінімалістичні заголовки в 7 ширинах для fashion/tech. Увага: перевіряйте, чи покриває безкоштовна ліцензія Web (позначено як Desktop).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Otoiwo Grotesk', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/otoiwo-grotesk.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:OtoiwoGroteskCompressed-ExtLt.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4622,10 +4892,20 @@
         "road-ui"
       ],
       "notes": "Повітряні заголовки та сучасні промо-блоки (безкоштовні 2 з 16).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Geraldton', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/geraldton.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Geraldton-ExtraLight.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4694,10 +4974,20 @@
         "fixel"
       ],
       "notes": "Технологічні сайти, великі підзаголовки й описи (безкоштовні 2 з 18).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Mazzard M', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/mazzard-m.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:MazzardM-Light.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4766,10 +5056,20 @@
         "arsenal"
       ],
       "notes": "Юридичні, фінансові та преміальні заголовки (безкоштовні 2 з 18).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Zerno', Georgia, 'Times New Roman', serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/zerno.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Zerno-ExtraLight.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4840,10 +5140,20 @@
         "ibm-plex-mono"
       ],
       "notes": "Інфографіка, табло, ігрові й IT-заголовки (5 з 36 безкоштовні).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'DR Krapka Square', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/dr-krapka-square.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:DRKrapkaSquare-ExtraBoldUpSl.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4911,10 +5221,20 @@
         "arsenal"
       ],
       "notes": "Легкі інтерфейсні заголовки та підписи (безкоштовний 1 з 12: Light).",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Alexer Pro', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/alexer-pro.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:alexerpro-light.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -4985,10 +5305,20 @@
         "fixel"
       ],
       "notes": "Культурні проєкти й афіші на основі графіки І. Плесканка. Увага: безкоштовна лише Demo-версія — перевіряйте комерційну ліцензію.",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Epoch YP', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/epoch-yp.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Epoch_YP_Demo.ttf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": false,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
@@ -5059,10 +5389,20 @@
         "zakon-text"
       ],
       "notes": "Меморіальні, історичні та культурні заголовки. Увага: Demo-версія — уточнюйте умови комерційного вебу.",
-      "status": "draft",
+      "status": "verified",
       "preview": {
-        "mode": "manual_only",
-        "font_family_css": "'Vernyhora', 'Helvetica Neue', Arial, sans-serif"
+        "mode": "static_specimen",
+        "svg_url": "assets/specimens/vernyhora.svg",
+        "specimen_text": "«Чуєш їх, доцю, га? Прощайся без ґольфів!»"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "local-official:Vernyhora-Demo-ExtraBold.otf",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
       }
     },
     {
