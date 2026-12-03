@@ -299,8 +299,26 @@ def generate_specimen_svg(font_path: Path, out_svg: Path) -> None:
         font.close()
 
 
-def write_cdn_manifest(cdn_dir: Path, entries: list[dict[str, str]]) -> None:
-    if not entries:
+def write_cdn_manifest(cdn_dir: Path, catalog: dict[str, Any]) -> None:
+    rows: list[dict[str, str]] = []
+    for entry in catalog.get("fonts", []):
+        fid = entry["id"]
+        fdir = cdn_dir / "fonts" / fid
+        if not fdir.is_dir():
+            continue
+        woff2s = sorted(fdir.glob("*.woff2"))
+        if not woff2s:
+            continue
+        rows.append(
+            {
+                "id": fid,
+                "family": entry["family"],
+                "spdx": entry["license"]["spdx"],
+                "rel_path": woff2s[0].relative_to(cdn_dir).as_posix(),
+                "source_url": entry["source_url"],
+            }
+        )
+    if not rows:
         return
     manifest_md = cdn_dir / "MANIFEST.md"
     lines = [
@@ -315,7 +333,7 @@ def write_cdn_manifest(cdn_dir: Path, entries: list[dict[str, str]]) -> None:
         "| Font ID | Family | License | File | Canonical Source |",
         "| --- | --- | --- | --- | --- |",
     ]
-    for item in sorted(entries, key=lambda x: x["id"]):
+    for item in sorted(rows, key=lambda x: x["id"]):
         lines.append(
             f"| `{item['id']}` | {item['family']} | `{item['spdx']}` | "
             f"`{item['rel_path']}` | {item['source_url']} |"
@@ -552,7 +570,7 @@ def main(argv: list[str] | None = None) -> int:
             processed += 1
 
     if args.cdn_dir is not None and cdn_manifest_entries:
-        write_cdn_manifest(args.cdn_dir, cdn_manifest_entries)
+        write_cdn_manifest(args.cdn_dir, catalog)
         print(f"\n[OK] Updated CDN manifest: {args.cdn_dir / 'MANIFEST.md'}")
 
     if args.update_catalog and updated_catalog:
