@@ -157,9 +157,34 @@ def validate_catalog(catalog_path: Path, schema_path: Path) -> tuple[list[str], 
 
         preview = entry.get("preview")
         if isinstance(preview, dict):
+            mode = preview.get("mode")
             for key in ("css_url", "woff2_url"):
                 if isinstance(preview.get(key), str):
                     check_url(preview[key], f"[{fid}].preview.{key}", errors)
+            svg_url = preview.get("svg_url")
+            if isinstance(svg_url, str):
+                if svg_url.startswith("https://"):
+                    check_url(svg_url, f"[{fid}].preview.svg_url", errors)
+                else:
+                    local_svg = REPO_ROOT / svg_url
+                    if not local_svg.is_file():
+                        errors.append(
+                            f"[{fid}].preview.svg_url: local specimen SVG not found at {svg_url!r}"
+                        )
+            if mode in ("jsdelivr_github", "gallery_cdn"):
+                if not preview.get("woff2_url"):
+                    errors.append(
+                        f"[{fid}].preview: mode '{mode}' requires 'woff2_url'"
+                    )
+                if not preview.get("font_family_css"):
+                    errors.append(
+                        f"[{fid}].preview: mode '{mode}' requires 'font_family_css'"
+                    )
+            elif mode == "static_specimen":
+                if not preview.get("svg_url"):
+                    errors.append(
+                        f"[{fid}].preview: mode 'static_specimen' requires 'svg_url'"
+                    )
 
         # 4. Status vs glyph_check & license_url
         status = entry.get("status")

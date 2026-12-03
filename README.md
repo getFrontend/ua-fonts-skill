@@ -1,6 +1,6 @@
 # Ukrainian Type (`ukrainian-type`)
 
-**An open-source Agent Skill and 147-font catalog teaching AI coding agents to choose, verify, and integrate authentic Ukrainian (62) and non-Russian full-Cyrillic (85) web fonts instead of generic or Russian-Cyrillicized defaults.**
+**An open-source Agent Skill and 148-font catalog teaching AI coding agents to choose, verify, and integrate authentic Ukrainian (63) and non-Russian full-Cyrillic (85) web fonts instead of generic or Russian-Cyrillicized defaults.**
 
 [Українська версія (README.uk.md)](README.uk.md) · [Interactive Gallery (GitHub Pages)](https://getfrontend.github.io/ua-fonts-skill/) · [Agent Skills Standard](https://agentskills.io/specification)
 
@@ -13,7 +13,7 @@
 When asked to build a Ukrainian website, document, poster, or app, AI agents almost always fall back to **Roboto, Montserrat, PT Sans, JetBrains Mono, Caveat, or Inter**:
 
 - Many popular Google Fonts have Western Latin designers, yet their Cyrillic glyphs were drawn or consulted by Russian studios (**ParaType**, **Cyreal / Alexei Vanyashin**, **CSTM Fonts**, **Jovanny Lemonad**, **Denis Masharov**).
-- Existing tools filter only by *"supports Cyrillic"* — they do not know about **62 Ukrainian-designed typefaces** (**Fixel, Road UI, Road UA, Arsenal, Arsenal SC, Kyiv\*Type, e-Ukraine, Nyght Serif, Zakon Text, KTF Metro, UAF Memory, NAMU, Volja, Kharkiv Tone, Misto, Ermilov, Kobzar KS, Koziyar, Rutenia, Propysy** and 23 families with free weights).
+- Existing tools filter only by *"supports Cyrillic"* — they do not know about **63 Ukrainian-designed typefaces** (**Fixel, Road UI, Road UA, Proba Nav2, Arsenal, Arsenal SC, Kyiv\*Type, e-Ukraine, Nyght Serif, Zakon Text, KTF Metro, UAF Memory, NAMU, Volja, Kharkiv Tone, Misto, Ermilov, Kobzar KS, Koziyar, Rutenia, Propysy** and 23 families with free weights).
 - Even fonts listed as "Cyrillic" on Google Fonts sometimes ship Russian-only Cyrillic missing `Є, І, Ї, Ґ` — our automated `check_glyphs.py` binary audit caught 10 such WOFF2 packages directly.
 
 ## What's Inside
@@ -21,10 +21,11 @@ When asked to build a Ukrainian website, document, poster, or app, AI agents alm
 This repository contains **zero font binaries**. It ships:
 
 1. **`SKILL.md`** — A 9-step Agent Skill following the [Agent Skills open specification](https://agentskills.io/specification), including Russian-trace exclusions, `CC BY-ND 4.0` no-subsetting rules, and Rentafont self-hosting tips.
-2. **`data/fonts.json`** — **147 vetted fonts** (`39` Ukrainian fully free + `23` Ukrainian free individual weights + `85` verified non-Russian global fonts), with **80 programmatically verified** on real WOFF2 binaries, structured `exclusions[]`, and `references[]`, validated against `data/fonts.schema.json`.
+2. **`data/fonts.json`** — **148 vetted fonts** (`40` Ukrainian fully free + `23` Ukrainian free individual weights + `85` verified non-Russian global fonts), with **81 programmatically verified** on real WOFF2 binaries, structured `exclusions[]`, and `references[]`, validated against `data/fonts.schema.json`.
 3. **`scripts/check_glyphs.py`** — Verifies real TTF, OTF, WOFF, WOFF2, and variable font binaries for all 33+33 Ukrainian letters (`Ґ/ґ`, `Є/є`, `І/і`, `Ї/ї`), apostrophes (`U+02BC` & `U+2019`), guillemets (`«»`), nested quotes (`„“`), dashes (`—`, `–`), and optional stress mark (`U+0301`) & hryvnia (`₴`).
 4. **`scripts/validate_catalog.py`** — Enforces JSON Schema, provenance URLs, canonical source rules, disallowed mirror blocklist, and human license verification rules.
-5. **`index.html` + `gallery/`** — Zero-build GitHub Pages specimen gallery with interactive distribution chart, 2026–2027 quick-start picks, instant search, live Ukrainian pangram tester, lazy `IntersectionObserver` CDN font loading, exclusions audit, and source references.
+5. **`scripts/build_previews.py`** — License-safe gallery preview builder (Variant A): exports open-license (`OFL-1.1` / `CC-BY*`) WOFF2 files into a separate CDN repo (without modifying `CC-BY-ND-4.0`), renders vector SVG specimens (`currentColor`) for restricted licenses, and records `check_glyphs.py` results.
+6. **`index.html` + `gallery/`** — Zero-build GitHub Pages specimen gallery with interactive distribution chart, 2026–2027 quick-start picks, instant search, live Ukrainian pangram tester, lazy `IntersectionObserver` CDN & SVG specimen loading, exclusions audit, and source references.
 
 ---
 
@@ -56,12 +57,13 @@ git clone --depth 1 https://github.com/getFrontend/ua-fonts-skill.git .claude/sk
 git clone --depth 1 https://github.com/getFrontend/ua-fonts-skill.git ~/.claude/skills/ukrainian-type
 ```
 
-### Python Verification Scripts
+### Python Verification & Preview Scripts
 
 ```bash
 pip install -r requirements.txt
 python3 scripts/check_glyphs.py path/to/font.woff2
 python3 scripts/validate_catalog.py
+python3 scripts/build_previews.py --list-targets
 ```
 
 ---

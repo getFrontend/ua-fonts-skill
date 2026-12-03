@@ -1,17 +1,17 @@
 ---
 name: ukrainian-type
-description: Curates, verifies, and integrates 147 Ukrainian-designed (62) and verified non-Russian full-Cyrillic (85) web fonts instead of generic or Russian-Cyrillicized defaults (Roboto, Montserrat, PT Sans, JetBrains Mono, Caveat). Use whenever building Ukrainian UI, websites, brands, posters, documents, or selecting Cyrillic or handwritten fonts for Ukrainian text.
+description: Curates, verifies, and integrates 148 Ukrainian-designed (63) and verified non-Russian full-Cyrillic (85) web fonts instead of generic or Russian-Cyrillicized defaults (Roboto, Montserrat, PT Sans, JetBrains Mono, Caveat). Use whenever building Ukrainian UI, websites, brands, posters, documents, or selecting Cyrillic or handwritten fonts for Ukrainian text.
 license: MIT
 compatibility: Requires Python 3.10+ with fonttools, brotli, and jsonschema (see requirements.txt) to verify real font binaries and validate the catalog. Network access is needed to fetch canonical font files from npm, GitHub, or official foundry pages.
 metadata:
   author: getFrontend
-  version: "2.0.0"
+  version: "2.1.0"
   catalog: data/fonts.json
 ---
 
 # Ukrainian Type — Agent Skill
 
-Teach your project to speak Ukrainian with authentic typography using a catalog of **147 vetted fonts** (**62 Ukrainian** — 39 fully free + 23 free individual weights — and **85 verified non-Russian** global web fonts), instead of falling back to generic defaults or fonts Cyrillicized by Russian studios.
+Teach your project to speak Ukrainian with authentic typography using a catalog of **148 vetted fonts** (**63 Ukrainian** — 40 fully free + 23 free individual weights — and **85 verified non-Russian** global web fonts), instead of falling back to generic defaults or fonts Cyrillicized by Russian studios.
 
 This skill ships **metadata, verification scripts, and procedures only** — it never stores or redistributes font binaries. You fetch font files directly from canonical sources and verify both their license and their real Ukrainian glyph coverage before integrating them.
 
@@ -48,10 +48,10 @@ Ask **at most one** concise clarifying question if critical constraints (such as
 
 ### 3. Select Candidates from the Catalog
 
-Read [data/fonts.json](data/fonts.json) (147 entries across `ukrainian_free`, `ukrainian_free_weights`, and `global_non_russian`).
+Read [data/fonts.json](data/fonts.json) (148 entries across `ukrainian_free`, `ukrainian_free_weights`, and `global_non_russian`).
 
 - Pick **2–3 candidates** matching the requested `category`, `moods`, and `best_for` (checking `avoid_for` and skipping `avoid_as_generic_default: true` unless requested).
-- Prioritize Ukrainian-designed faces first (`Fixel`, `Road UI`, `Road UA`, `Arsenal`, `Arsenal SC`, `Nyght Serif`, `Kyiv*Type`, `Zakon Text`, `e-Ukraine`, `Volja`, `NAMU`, `Misto`, `Ermilov`, `Kharkiv Tone`, `Kobzar KS`, `Козіяр`, `Propysy`), paired with verified non-Russian companions (`Geist Mono`, `IBM Plex Mono`, `Cascadia Code`, `Commissioner`, `Onest`, `Geologica`, `Unbounded`, `Source Serif 4`, `Bitter`, `Spectral`, `Brygada 1918`, `Pacifico`, `Pangolin`, `Andika`, `Handjet`).
+- Prioritize Ukrainian-designed faces first (`Fixel`, `Road UI`, `Road UA`, `Proba Nav2` [non-commercial], `Arsenal`, `Arsenal SC`, `Nyght Serif`, `Kyiv*Type`, `Zakon Text`, `e-Ukraine`, `Volja`, `NAMU`, `Misto`, `Ermilov`, `Kharkiv Tone`, `Kobzar KS`, `Козіяр`, `Propysy`), paired with verified non-Russian companions (`Geist Mono`, `IBM Plex Mono`, `Cascadia Code`, `Commissioner`, `Onest`, `Geologica`, `Unbounded`, `Source Serif 4`, `Bitter`, `Spectral`, `Brygada 1918`, `Pacifico`, `Pangolin`, `Andika`, `Handjet`).
 - Propose a concrete **font pairing** and explain each font in **one sentence**.
 - Check `glyph_check.has_all_ukrainian_letters`: **skip** any `draft` Google Font where `glyph_check` recorded missing `Є І Ї Ґ` in its Fontsource WOFF2 unless verified against a newer upstream binary.
 
@@ -62,7 +62,7 @@ Resolve font binaries strictly from `sources[]` in [data/fonts.json](data/fonts.
 1. **`npm`** (`@fontsource/<pkg>`): install via `npm install @fontsource/<pkg>` and copy the WOFF2 files from `node_modules/@fontsource/<pkg>/files/`.
 2. **`github`** (pinned `repo`, `path`, and `ref`): fetch from the exact repository path:
    - `MacPaw/Fixel` has no GitHub Releases — fetch WOFF2 from `fonts/webfonts/` or variable TTF from `fonts/variable/FixelVariable.ttf`.
-   - `agentyzmin/Road-UI-Font` ships ready WOFF2 in `Road UI/WEB/`; `agentyzmin/Road-UA-Font` ships WOFF2 in `Road UA/WOFF, WOFF2/`.
+   - `agentyzmin/Road-UI-Font` ships ready WOFF2 in `Road UI/WEB/`; `agentyzmin/Road-UA-Font` ships WOFF2 in `Road UA/WOFF, WOFF2/`; `agentyzmin/Proba-Nav-Font` ships WOFF2 in `ProbaNav2/WOFF, WOFF2/` (non-commercial `CC-BY-NC-ND-4.0`).
    - If the GitHub API hits a rate limit, fall back to `https://raw.githubusercontent.com/<repo>/<ref>/<path>` or `git clone --depth 1`.
 3. **`official_site`**: direct the user to download the official archive from the foundry/Rentafont/institution page. **Rentafont tip:** downloading free Ukrainian fonts on Rentafont is free, while Rentafont's hosted Web CDN is paid — always self-host the downloaded files locally as WOFF2.
 
@@ -72,7 +72,7 @@ Before integrating a font:
 - Open the actual `LICENSE`, `OFL.txt`, or EULA file from the **same canonical source** you fetched the font from.
 - Compare it against `license.spdx`, `license.commercial_use`, and `license.notes` in [data/fonts.json](data/fonts.json).
 - Respect special license rules:
-  - **`CC-BY-ND-4.0`** (`Road UI`, `Road UA`, `Kyiv*Type`, `NAMU`, `UAF Memory`, `DR Refunk FREE`): **do NOT modify or subset font files** — ship the original webfont binaries unchanged and include author attribution.
+  - **`CC-BY-ND-4.0` / `CC-BY-NC-ND-4.0`** (`Road UI`, `Road UA`, `Proba Nav2` [non-commercial only], `Kyiv*Type`, `NAMU`, `UAF Memory`, `DR Refunk FREE`): **do NOT modify or subset font files** — ship the original webfont binaries unchanged and include author attribution.
   - **`ukrainian_free_weights` / Demo cuts**: verify whether the free weight covers **Web (`@font-face`)** or Desktop-only (e.g., `Otoiwo Grotesk` Extra Light, `Epoch YP Demo`, `Vernyhora Demo`).
   - **`Zakon Text (2026 beta)`**: only `Zakon Text` is open beta (`Zakon Decor` and `Zakon Letterpress` are closed-license); confirm commercial web terms in the official archive.
 - **Stop and ask for human confirmation** before commercial deployment if `status` is `"draft"`, `commercial_use` is `"verify"`/`false`, or the bundled EULA differs from the catalog.

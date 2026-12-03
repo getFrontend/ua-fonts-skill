@@ -94,7 +94,7 @@
     searchQuery: '',
     verifiedOnly: false,
     sampleText: DEFAULT_PANGRAM,
-    loadedAssets: new Set(),
+    loadedAssets: new Map(),
   };
 
   let observer = null;
@@ -130,7 +130,7 @@
 
   function loadStylesheetOnce(url) {
     if (!url || state.loadedAssets.has(url)) return Promise.resolve();
-    state.loadedAssets.add(url);
+    state.loadedAssets.set(url, true);
     return new Promise((resolve) => {
       const link = document.createElement('link');
       link.rel = 'stylesheet';
@@ -144,7 +144,7 @@
   async function loadWoff2FaceOnce(family, url) {
     const key = `woff2:${family}:${url}`;
     if (!url || state.loadedAssets.has(key)) return;
-    state.loadedAssets.add(key);
+    state.loadedAssets.set(key, true);
     if ('FontFace' in window) {
       try {
         const face = new FontFace(family, `url(${url}) format('woff2')`, {
@@ -158,21 +158,61 @@
     }
   }
 
+  async function loadInlineSvgOnce(url, containerEl) {
+    if (!url || !containerEl) return;
+    try {
+      let svgMarkup = state.loadedAssets.get(`svg:${url}`);
+      if (!svgMarkup) {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        svgMarkup = await res.text();
+        state.loadedAssets.set(`svg:${url}`, svgMarkup);
+      }
+      const parser = new DOMParser();
+      const doc = parser.parseFromString(svgMarkup, 'image/svg+xml');
+      const svgEl = doc.querySelector('svg');
+      if (!svgEl || doc.querySelector('parsererror')) {
+        throw new Error('Invalid SVG');
+      }
+      svgEl.querySelectorAll('script, foreignObject').forEach((el) => el.remove());
+      svgEl.classList.add('specimen-svg__graphic');
+      svgEl.setAttribute('aria-hidden', 'true');
+      containerEl.replaceChildren(document.importNode(svgEl, true));
+    } catch {
+      const img = document.createElement('img');
+      img.src = url;
+      img.alt = containerEl.dataset.specimenAlt || '';
+      img.className = 'specimen-svg__img';
+      img.loading = 'lazy';
+      containerEl.replaceChildren(img);
+    }
+  }
+
   function loadPreviewForFont(font, cardEl) {
     const preview = font.preview;
     if (!preview || preview.mode === 'manual_only') return;
 
-    const stage = cardEl.querySelector('.specimen-stage');
+    const stage = cardEl.querySelector('.specimen-stage, .specimen-static');
     if (preview.mode === 'fontsource_cdn' && preview.css_url) {
       if (state.loadedAssets.has(preview.css_url)) return;
       if (stage) stage.classList.add('is-loading');
       loadStylesheetOnce(preview.css_url).finally(() => {
         if (stage) stage.classList.remove('is-loading');
       });
-    } else if (preview.mode === 'jsdelivr_github' && preview.woff2_url) {
+    } else if (
+      (preview.mode === 'jsdelivr_github' || preview.mode === 'gallery_cdn') &&
+      preview.woff2_url
+    ) {
       const familyName = (preview.font_family_css || font.family).split(',')[0].replace(/['"]/g, '').trim();
       if (stage) stage.classList.add('is-loading');
       loadWoff2FaceOnce(familyName, preview.woff2_url).finally(() => {
+        if (stage) stage.classList.remove('is-loading');
+      });
+    } else if (preview.mode === 'static_specimen' && preview.svg_url) {
+      const slot = cardEl.querySelector('.specimen-svg-slot');
+      if (!slot) return;
+      if (stage) stage.classList.add('is-loading');
+      loadInlineSvgOnce(preview.svg_url, slot).finally(() => {
         if (stage) stage.classList.remove('is-loading');
       });
     }
@@ -207,7 +247,9 @@
     const weight = font.weights.includes(400) ? 400 : font.weights[0];
     const ndWarn = font.license.spdx === 'CC-BY-ND-4.0'
       ? `/* CC BY-ND 4.0: do NOT modify or subset the font binary; include author attribution. */\n`
-      : '';
+      : font.license.spdx === 'CC-BY-NC-ND-4.0'
+        ? `/* CC BY-NC-ND 4.0: NON-COMMERCIAL use only; do NOT modify or subset the font binary; include author attribution. */\n`
+        : '';
     return [
       `/* ${font.family} — License: ${font.license.spdx} (${font.license.license_url || font.source_url}) */`,
       `/* Canonical source: ${primarySource} */`,
@@ -403,7 +445,9 @@
         featuredIds.has(font.id) &&
         state.activeTab === 'all' &&
         !state.searchQuery;
-      const isManual = !font.preview || font.preview.mode === 'manual_only';
+      const previewMode = font.preview ? font.preview.mode : 'manual_only';
+      const isManual = previewMode === 'manual_only';
+      const isStaticSvg = previewMode === 'static_specimen';
 
       card.className = [
         'specimen-card',
@@ -433,7 +477,13 @@
           ? `<span class="badge badge--weights">Окремі ваги</span>`
           : '';
       const catBadge = `<span class="badge badge--license">${CATEGORY_LABELS_UK[font.category] || font.category}</span>`;
-      const licBadge = `<span class="badge badge--license">${escapeHtml(font.license.spdx)}${font.license.commercial_use === 'verify' ? ' · перевірити' : ''}</span>`;
+      const licSuffix =
+        font.license.commercial_use === false
+          ? ' · некомерц.'
+          : font.license.commercial_use === 'verify'
+            ? ' · перевірити'
+            : '';
+      const licBadge = `<span class="badge badge--license">${escapeHtml(font.license.spdx)}${licSuffix}</span>`;
 
       const familyCss = font.preview && font.preview.font_family_css ? font.preview.font_family_css : font.fallback_stack;
       const sampleBody = isManual
@@ -444,13 +494,28 @@
             <p class="specimen-dossier__text">${escapeHtml(font.notes)}</p>
           </div>
         `
-        : `
-          <div class="specimen-stage" style="font-family: ${escapeAttr(familyCss)};">
-            <p class="sample-xl" data-sample-text>${escapeHtml(state.sampleText)}</p>
-            <p class="sample-md" data-sample-text>${escapeHtml(state.sampleText)}</p>
-            <p class="sample-sm">Аа Бб Вв Гг Ґґ Дд Ее Єє Жж Зз Ии Іі Її Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш Щщ Ьь Юю Яя · ʼ ’ «» — ₴</p>
-          </div>
-        `;
+        : isStaticSvg
+          ? `
+            <div class="specimen-static">
+              <div
+                class="specimen-svg-slot"
+                role="img"
+                aria-label="${escapeAttr(`Векторний зразок шрифту ${font.family}: ${font.preview.specimen_text || DEFAULT_PANGRAM}`)}"
+                data-specimen-alt="${escapeAttr(`Зразок шрифту ${font.family}`)}"
+              ></div>
+              <div class="specimen-static__caption">
+                <span>Векторний зразок (SVG) · Ліцензія вимагає самохостинг із офіційного джерела</span>
+                ${font.free_weights_note ? `<span class="specimen-static__weights">Безкоштовно: ${escapeHtml(font.free_weights_note)}</span>` : ''}
+              </div>
+            </div>
+          `
+          : `
+            <div class="specimen-stage" style="font-family: ${escapeAttr(familyCss)};">
+              <p class="sample-xl" data-sample-text>${escapeHtml(state.sampleText)}</p>
+              <p class="sample-md" data-sample-text>${escapeHtml(state.sampleText)}</p>
+              <p class="sample-sm">Аа Бб Вв Гг Ґґ Дд Ее Єє Жж Зз Ии Іі Її Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш Щщ Ьь Юю Яя · ʼ ’ «» — ₴</p>
+            </div>
+          `;
 
       const pairNames = font.pairs_with
         .map((pid) => state.fonts.find((f) => f.id === pid)?.family || pid)
@@ -669,7 +734,7 @@
     renderComparator('tech');
 
     try {
-      const res = await fetch('./data/fonts.json?v=2.0.1');
+      const res = await fetch('./data/fonts.json?v=2.1.0');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const catalog = await res.json();
       state.fonts = catalog.fonts || [];

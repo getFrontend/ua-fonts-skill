@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-03",
   "fonts": [
     {
       "id": "fixel",
@@ -295,6 +295,105 @@
         "checked_source": "github:agentyzmin/Road-UA-Font@ff658c781844b90ff85fb468468552bfbc853c9f:Road UA/WOFF, WOFF2/RoadUA-Regular.woff2",
         "has_all_ukrainian_letters": true,
         "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": false,
+        "has_hryvnia_u20b4": true
+      }
+    },
+    {
+      "id": "proba-nav2",
+      "family": "Proba Nav2",
+      "source_url": "https://probanav.a3.kyiv.ua/",
+      "designers": [
+        "Андрій Константинов"
+      ],
+      "foundry": "Mint Type / «Агенти змін»",
+      "country_of_origin": "Ukraine",
+      "origin_group": "ukrainian_free",
+      "free_weights_note": null,
+      "avoid_as_generic_default": false,
+      "year": 2024,
+      "category": "sans",
+      "moods": [
+        "civic",
+        "wayfinding",
+        "clean",
+        "urban",
+        "modern"
+      ],
+      "best_for": [
+        "міська й транспортна навігація",
+        "схеми, розклади й інформаційні табло",
+        "некомерційні громадські та культурні проєкти"
+      ],
+      "avoid_for": [
+        "комерційні проєкти (ліцензія CC BY-NC-ND 4.0 забороняє комерційне використання)"
+      ],
+      "ukrainian_features": [
+        "7 ваг (Thin–Bold) із готовими WOFF2 на GitHub, транспортні піктограми й табличні цифри",
+        "Стилістичні сети ss01, ss02 і лігатури (на основі Proba Pro)",
+        "Перевірено check_glyphs.py (v2.001): 33/33, ҐЄІЇ, ’ (U+2019) і ₴; U+02BC (ʼ) та U+0301 відсутні"
+      ],
+      "license": {
+        "spdx": "CC-BY-NC-ND-4.0",
+        "commercial_use": false,
+        "license_url": "https://github.com/agentyzmin/Proba-Nav-Font/blob/master/README.md",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Неофіційний шрифт київської навігації (7 ваг, Mint Type × «Агенти змін»). Увага: CC BY-NC-ND 4.0 — лише некомерційне використання, заборонено модифікувати й сабсетити файли, обовʼязково вказувати авторів. Примітка check_glyphs.py (v2.001): усі 33/33 літери, ’ (U+2019) і ₴ присутні, але U+02BC (ʼ) та U+0301 відсутні."
+      },
+      "sources": [
+        {
+          "type": "github",
+          "repo": "agentyzmin/Proba-Nav-Font",
+          "path": "ProbaNav2/WOFF, WOFF2",
+          "ref": "e8629a8ac24e8b518afd24fa072b48ba816048e7",
+          "url": "https://github.com/agentyzmin/Proba-Nav-Font"
+        },
+        {
+          "type": "official_site",
+          "url": "https://probanav.a3.kyiv.ua/"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://github.com/agentyzmin/Proba-Nav-Font/blob/master/README.md",
+        "foundry": "https://github.com/agentyzmin/Proba-Nav-Font/blob/master/README.md",
+        "country_of_origin": "https://github.com/agentyzmin/Proba-Nav-Font/blob/master/README.md",
+        "year": "https://github.com/agentyzmin/Proba-Nav-Font/releases/tag/v.2",
+        "ukrainian_features": "https://github.com/agentyzmin/Proba-Nav-Font/blob/master/README.md",
+        "license": "https://github.com/agentyzmin/Proba-Nav-Font/blob/master/README.md"
+      },
+      "weights": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "styles": [
+        "normal"
+      ],
+      "is_variable": false,
+      "fallback_stack": "'Proba Nav2', 'Helvetica Neue', Arial, sans-serif",
+      "pairs_with": [
+        "road-ui",
+        "ibm-plex-mono",
+        "arsenal"
+      ],
+      "notes": "Неофіційний шрифт київської навігації (7 ваг, транспортні піктограми, табличні цифри). Увага: CC BY-NC-ND 4.0 — лише некомерційне використання, не сабсетити й не модифікувати файли; у v2.001 відсутній U+02BC (використовуйте ’ U+2019).",
+      "status": "verified",
+      "preview": {
+        "mode": "jsdelivr_github",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/agentyzmin/Proba-Nav-Font@e8629a8ac24e8b518afd24fa072b48ba816048e7/ProbaNav2/WOFF,%20WOFF2/ProbaNav2-Regular.woff2",
+        "font_family_css": "'Proba Nav2', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-03",
+        "checked_source": "github:agentyzmin/Proba-Nav-Font@e8629a8ac24e8b518afd24fa072b48ba816048e7:ProbaNav2/WOFF, WOFF2/ProbaNav2-Regular.woff2",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": false,
         "has_u2019_apostrophe": true,
         "has_stress_mark_u0301": false,
         "has_hryvnia_u20b4": true

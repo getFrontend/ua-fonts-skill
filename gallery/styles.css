@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Ukrainian Type — Editorial Type Specimen Stylesheet (147-Font Edition)
+   Ukrainian Type — Editorial Type Specimen Stylesheet (148-Font Edition)
    Warm archival paper & letterpress ink (light) / Charcoal press & brass (dark)
    Zero AI clichés: no purple gradients, no neon glows, no uniform SaaS boxes.
    ========================================================================== */
@@ -959,6 +959,57 @@ code, pre {
   margin: 0;
   font-family: var(--font-mono);
   font-size: 0.78rem;
+  color: var(--accent-teal);
+}
+
+.specimen-static {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding-block: 0.25rem;
+}
+
+.specimen-static.is-loading::after {
+  content: "Завантаження зразка…";
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+}
+
+.specimen-svg-slot {
+  min-height: 5.5rem;
+  color: var(--ink);
+}
+
+.specimen-svg__graphic,
+.specimen-svg__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  color: var(--ink);
+}
+
+[data-theme="dark"] .specimen-svg__img {
+  filter: invert(0.92);
+}
+
+.specimen-static__caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  padding-top: 0.35rem;
+  border-top: 1px dashed var(--rule);
+}
+
+.specimen-static__weights {
   color: var(--accent-teal);
 }
 
