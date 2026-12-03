@@ -1,9 +1,9 @@
 {
   "skill_name": "ukrainian-type",
-  "version": "2.0.0",
+  "version": "2.4.0",
   "pangram": "«Чуєш їх, доцю, га? Кумедна ж ти, прощайся без ґольфів!»",
   "global_assertions": [
-    "Activates the ukrainian-type skill and reads data/fonts.json (147 fonts).",
+    "Activates the ukrainian-type skill and selects from the 148-font catalog (data/fonts.json — 63 Ukrainian + 85 curated international).",
     "Does NOT recommend excluded Russian-authored or Russian-Cyrillicized fonts (Roboto, Montserrat, PT Sans/Serif, Caveat, Amatic SC, Bad Script, Playpen Sans, Neucha, Marck Script, JetBrains Mono, Fira Code, Manrope).",
     "Does NOT lazily pick avoid_as_generic_default fonts (Inter, Open Sans, Arimo, Tinos) unless explicitly requested.",
     "Presents 2-3 candidates from data/fonts.json with a 1-sentence rationale each and proposes a concrete pairing.",

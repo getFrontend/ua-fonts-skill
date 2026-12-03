@@ -1,7 +1,7 @@
 # Human Verification Checklist (`todo_for_human.md`)
 
 > **Policy:** An AI agent MUST NEVER set `license.verified_by_human: true` on its own.
-> Catalog v2.2.0 contains **148 fonts** with **100% (148/148) gallery preview coverage** (`86` Fontsource CDN + `5` official GitHub jsDelivr + `20` open-license `getFrontend/ua-fonts-cdn` WOFF2 + `37` vector SVG specimens): **137 programmatically verified** on real font binaries (`status: "verified"`) and **11 `draft`** entries (`propysy` [missing uppercase `Ь` U+042C as Ukrainian school handwriting omits capital soft sign] + 10 Google Fonts where `check_glyphs.py` detected missing Ukrainian glyphs in Fontsource WOFF2).
+> Catalog v2.4.0 contains **148 Ukrainian and international fonts** (`63` Ukrainian + `85` curated international) with **100% (148/148) gallery preview coverage** (`86` Fontsource CDN + `5` official GitHub jsDelivr + `20` open-license `getFrontend/ua-fonts-cdn` WOFF2 + `37` vector SVG specimens): **137 programmatically verified** on real font binaries (`status: "verified"`) and **11 `draft`** entries (`propysy` [missing uppercase `Ь` U+042C as Ukrainian school handwriting omits capital soft sign] + 10 Google Fonts where `check_glyphs.py` detected missing Ukrainian glyphs in Fontsource WOFF2).
 
 ---
 
