@@ -1,6 +1,6 @@
 ---
 name: ukrainian-type
-description: Curates, verifies, and integrates 148 Ukrainian (63) and curated international (85) web fonts—excluding Russian-origin typefaces, Russian Cyrillicizations, and Russian sources (Roboto, Montserrat, PT Sans, JetBrains Mono, Caveat, Manrope). Use whenever building or styling Ukrainian UI, websites, landing pages, brands, posters, documents, Tailwind/CSS typography, or selecting Cyrillic, monospace, or handwritten fonts for Ukrainian text with verified ґ, є, і, ї, ʼ, and ₴ glyphs.
+description: Curates, verifies, and integrates 149 Ukrainian (63) and curated international (86) web fonts—excluding Russian-origin typefaces, Russian Cyrillicizations, and Russian sources (Roboto, Montserrat, PT Sans, JetBrains Mono, Caveat, Manrope). Use whenever building or styling Ukrainian UI, websites, landing pages, brands, posters, documents, Tailwind/CSS typography, or selecting Cyrillic, monospace, or handwritten fonts for Ukrainian text with verified ґ, є, і, ї, ʼ, and ₴ glyphs.
 license: MIT
 compatibility: Requires Python 3.10+ with fonttools, brotli, and jsonschema (see requirements.txt) to verify real font binaries and validate the catalog. Network access is needed to fetch canonical font files from npm, GitHub, or official foundry pages.
 metadata:
@@ -11,11 +11,11 @@ metadata:
 
 # Ukrainian Type — Agent Skill
 
-Teach your project to speak Ukrainian with authentic typography using a vetted catalog of **148 Ukrainian and international web fonts** (**63 Ukrainian** — 40 fully free + 23 with free individual weights — and **85 curated international** full-Cyrillic fonts), deliberately excluding Russian-origin typefaces, Russian Cyrillicization studios, and Russian sources.
+Teach your project to speak Ukrainian with authentic typography using a vetted catalog of **149 Ukrainian and international web fonts** (**63 Ukrainian** — 40 fully free + 23 with free individual weights — and **86 curated international** full-Cyrillic fonts), deliberately excluding Russian-origin typefaces, Russian Cyrillicization studios, and Russian sources.
 
 This skill ships **metadata, verification scripts, and procedures only** — it never stores or redistributes font binaries. Fetch font files strictly from canonical sources and verify both their license and their real Ukrainian glyph coverage before integrating them.
 
-> **Catalog snapshot (v2.4.0):** **137 of 148** entries are programmatically verified on real binaries (`status: "verified"`, all 33+33 Ukrainian letters). The remaining **11 `draft`** entries are `Propysy` (Ukrainian school handwriting — 32/33 upper + 33/33 lower, intentionally omits uppercase `Ь` `U+042C`) and **10 Google Fonts** where `check_glyphs.py` found missing `Є, І, Ї, Ґ` or Cyrillic subsets in Fontsource WOFF2 — skip those 10 by default.
+> **Catalog snapshot (v2.4.0):** **138 of 149** entries are programmatically verified on real binaries (`status: "verified"`, all 33+33 Ukrainian letters). The remaining **11 `draft`** entries are `Propysy` (Ukrainian school handwriting — 32/33 upper + 33/33 lower, intentionally omits uppercase `Ь` `U+042C`) and **10 Google Fonts** where `check_glyphs.py` found missing `Є, І, Ї, Ґ` or Cyrillic subsets in Fontsource WOFF2 — skip those 10 by default.
 
 ---
 

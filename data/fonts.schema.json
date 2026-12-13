@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://getfrontend.github.io/ua-fonts-skill/data/fonts.schema.json",
   "title": "Ukrainian Type Catalog Schema",
-  "description": "Curated metadata catalog of 148 Ukrainian-designed and verified non-Russian full-Cyrillic web fonts for AI coding agents. No font binaries are stored in this repository.",
+  "description": "Curated metadata catalog of 149 Ukrainian-designed and verified non-Russian full-Cyrillic web fonts for AI coding agents. No font binaries are stored in this repository.",
   "type": "object",
   "required": ["schema_version", "updated_at", "fonts"],
   "additionalProperties": false,

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-13",
   "fonts": [
     {
       "id": "fixel",
@@ -13091,6 +13091,110 @@
         "has_u2019_apostrophe": true,
         "has_stress_mark_u0301": false,
         "has_hryvnia_u20b4": false
+      }
+    },
+    {
+      "id": "allo",
+      "family": "Allo",
+      "source_url": "https://allo.joshpuckett.me/",
+      "designers": [
+        "Josh Puckett"
+      ],
+      "foundry": null,
+      "country_of_origin": "США",
+      "origin_group": "global_non_russian",
+      "free_weights_note": null,
+      "avoid_as_generic_default": false,
+      "year": 2026,
+      "category": "sans",
+      "moods": [
+        "friendly",
+        "clean",
+        "modern",
+        "ui"
+      ],
+      "best_for": [
+        "Дружні сучасні інтерфейси, SaaS, лендинги, таблиці з моноширинними цифрами (tnum) та білінг"
+      ],
+      "avoid_for": [
+        "строгі офіційні державні документи",
+        "класичні книжкові лонгріди"
+      ],
+      "ukrainian_features": [
+        "Повна українська абетка (33+33), апострофи U+02BC і U+2019, наголос U+0301, гривня ₴ (U+20B4)",
+        "3 варіативні осі (wght 100–900, ROND 0–100, opsz 9–32), справжній Oblique, перемальований на базі Inter 4.1"
+      ],
+      "license": {
+        "spdx": "OFL-1.1",
+        "commercial_use": true,
+        "license_url": "https://github.com/joshpuckett/allo/blob/966975b4ea954dcdbb8eabd15e4fbfa313433775/OFL.txt",
+        "verified_by_human": false,
+        "verified_date": null,
+        "notes": "Верифіковано з офіційного архіву Allo-1.2.4.zip та GitHub joshpuckett/allo (OFL-1.1); очікує підпису verified_by_human."
+      },
+      "sources": [
+        {
+          "type": "github",
+          "repo": "joshpuckett/allo",
+          "path": "fonts/webfonts",
+          "ref": "966975b4ea954dcdbb8eabd15e4fbfa313433775",
+          "url": "https://github.com/joshpuckett/allo"
+        },
+        {
+          "type": "npm",
+          "package": "allo-font",
+          "url": "https://www.npmjs.com/package/allo-font"
+        },
+        {
+          "type": "official_site",
+          "url": "https://allo.joshpuckett.me/"
+        }
+      ],
+      "fact_sources": {
+        "designers": "https://allo.joshpuckett.me/",
+        "foundry": "https://allo.joshpuckett.me/",
+        "country_of_origin": "https://github.com/joshpuckett",
+        "year": "https://allo.joshpuckett.me/",
+        "ukrainian_features": "https://allo.joshpuckett.me/",
+        "license": "https://github.com/joshpuckett/allo/blob/966975b4ea954dcdbb8eabd15e4fbfa313433775/OFL.txt"
+      },
+      "weights": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "styles": [
+        "normal",
+        "italic"
+      ],
+      "is_variable": true,
+      "fallback_stack": "'Allo', 'Inter', 'Helvetica Neue', Arial, sans-serif",
+      "pairs_with": [
+        "ibm-plex-mono",
+        "geist-mono",
+        "unbounded"
+      ],
+      "notes": "Дружній варіативний гротеск із віссю округлості (ROND) та оптичним розміром (opsz), перемальований на базі Inter 4.1 (Швеція) американським дизайнером Josh Puckett.",
+      "status": "verified",
+      "preview": {
+        "mode": "jsdelivr_github",
+        "woff2_url": "https://cdn.jsdelivr.net/gh/joshpuckett/allo@966975b4ea954dcdbb8eabd15e4fbfa313433775/fonts/webfonts/Allo-Regular.woff2",
+        "font_family_css": "'Allo', sans-serif"
+      },
+      "glyph_check": {
+        "checked_date": "2026-12-13",
+        "checked_source": "github:joshpuckett/allo@966975b4ea954dcdbb8eabd15e4fbfa313433775 (AlloVariable.woff2)",
+        "has_all_ukrainian_letters": true,
+        "has_u02bc_apostrophe": true,
+        "has_u2019_apostrophe": true,
+        "has_stress_mark_u0301": true,
+        "has_hryvnia_u20b4": true
       }
     }
   ],

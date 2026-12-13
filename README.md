@@ -1,6 +1,6 @@
 # Ukrainian Type (`ukrainian-type`)
 
-**An open-source Agent Skill and interactive 148-font catalog teaching AI coding agents to choose, verify, and integrate authentic Ukrainian (63) and curated international (85) web fonts — excluding Russian-origin typefaces, Russian rightsholders, and Russian sources.**
+**An open-source Agent Skill and interactive 149-font catalog teaching AI coding agents to choose, verify, and integrate authentic Ukrainian (63) and curated international (86) web fonts — excluding Russian-origin typefaces, Russian rightsholders, and Russian sources.**
 
 [Українська версія (README.uk.md)](README.uk.md) · [Interactive Gallery (GitHub Pages)](https://getfrontend.github.io/ua-fonts-skill/) · [Agent Skills Standard](https://agentskills.io/specification)
 
@@ -32,7 +32,7 @@ When asked to build a Ukrainian website, document, poster, or app, AI agents alm
 This repository contains **zero font binaries**. It ships:
 
 1. **`SKILL.md`** — A 9-step Agent Skill (v2.4.0) following the [Agent Skills open specification](https://agentskills.io/specification), complete with a Quick-Pick Pairing Matrix, token-efficient catalog lookup commands, Russian-source exclusions, `CC BY-ND 4.0` no-subsetting rules, and Rentafont self-hosting guidance.
-2. **`data/fonts.json`** — **148 curated fonts** (`40` Ukrainian fully free + `23` Ukrainian free individual weights + `85` curated international fonts), with **137 programmatically verified** on real WOFF2/OTF/TTF binaries and **100% (148/148)** gallery previews (`111` live webfont previews + `37` vector SVG specimens), structured `exclusions[]`, and `references[]`, validated against `data/fonts.schema.json`.
+2. **`data/fonts.json`** — **149 curated fonts** (`40` Ukrainian fully free + `23` Ukrainian free individual weights + `86` curated international fonts), with **138 programmatically verified** on real WOFF2/OTF/TTF binaries and **100% (149/149)** gallery previews (`112` live webfont previews + `37` vector SVG specimens), structured `exclusions[]`, and `references[]`, validated against `data/fonts.schema.json`.
 3. **`scripts/check_glyphs.py`** — Verifies real TTF, OTF, WOFF, WOFF2, and variable font binaries for all 33+33 Ukrainian letters (`Ґ/ґ`, `Є/є`, `І/і`, `Ї/ї`), apostrophes (`U+02BC` & `U+2019`), guillemets (`«»`), nested quotes (`„“`), dashes (`—`, `–`), and optional stress mark (`U+0301`) & hryvnia (`₴`).
 4. **`scripts/validate_catalog.py`** — Enforces JSON Schema, provenance URLs, canonical source rules, disallowed mirror blocklist, and human license verification rules.
 5. **`scripts/build_previews.py`** — License-safe gallery preview builder: exports open-license (`OFL-1.1` / `CC-BY*`) WOFF2 files into [`getFrontend/ua-fonts-cdn`](https://github.com/getFrontend/ua-fonts-cdn) (without modifying `CC-BY-ND-4.0`), renders theme-aware vector SVG specimens (`currentColor`) for restricted licenses, and records `check_glyphs.py` results.
